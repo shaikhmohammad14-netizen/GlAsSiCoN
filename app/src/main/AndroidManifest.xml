@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ZERO unnecessary permissions: no INTERNET, no STORAGE, no AD_ID, no QUERY_ALL_PACKAGES.
+         GlAsSiCoN is 100% offline, ad-free, and privacy-first. -->
+
+    <queries>
+        <!-- Discover supported third-party launchers safely without QUERY_ALL_PACKAGES -->
+        <package android:name="com.teslacoilsw.launcher" />
+        <package android:name="ch.deletescape.lawnchair.plah" />
+        <package android:name="app.lawnchair" />
+        <package android:name="bitpit.launcher" />
+        <package android:name="ginlemon.flowerfree" />
+        <package android:name="ginlemon.flowerpro" />
+        <package android:name="com.anddoes.launcher" />
+        <package android:name="org.adw.launcher" />
+        <package android:name="org.adwfreak.launcher" />
+        <package android:name="com.actionlauncher.playstore" />
+        <package android:name="projekt.launcher" />
+        <package android:name="com.mi.android.globallauncher" />
+        <package android:name="de.mm20.launcher2.release" />
+        <package android:name="com.pearlauncher.pearlauncher" />
+        <package android:name="com.universallauncher.universallauncher" />
+        <package android:name="com.microsoft.launcher" />
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.HOME" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GlAsSiCoN"
+        android:enableOnBackInvokedCallback="true">
+
+        <!-- Standard Icon-Pack Metadata for launcher discovery -->
+        <meta-data
+            android:name="com.novalauncher.THEME"
+            android:resource="@xml/appfilter" />
+        <meta-data
+            android:name="org.adw.launcher.THEMES"
+            android:value="GlAsSiCoN" />
+        <meta-data
+            android:name="com.glassicon.pack.version"
+            android:value="1.0.0" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:resizeableActivity="true"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.GlAsSiCoN">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- Nova Launcher -->
+            <intent-filter>
+                <action android:name="com.novalauncher.THEME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.teslacoilsw.launcher.THEME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+
+            <!-- ADW / Holo Launcher -->
+            <intent-filter>
+                <action android:name="org.adw.launcher.THEMES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+
+            <!-- Apex Launcher -->
+            <intent-filter>
+                <action android:name="com.anddoes.launcher.THEME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+
+            <!-- Action Launcher -->
+            <intent-filter>
+                <action android:name="com.actionlauncher.theme" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+
+            <!-- Smart Launcher -->
+            <intent-filter>
+                <action android:name="ginlemon.smartlauncher.THEMES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+
+            <!-- Lawnchair -->
+            <intent-filter>
+                <action android:name="app.lawnchair.ICONPACK" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="ch.deletescape.lawnchair.ICONPACK" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+
+            <!-- Niagara Launcher -->
+            <intent-filter>
+                <action android:name="bitpit.launcher.THEME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+
+            <!-- Poco / Generic / Atom / Go / LG / Solo / Sony / TSF -->
+            <intent-filter>
+                <action android:name="com.fede.launcher.THEME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.gau.go.launcherex.theme" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.dlto.atom.launcher.THEME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.lge.launcher2.THEME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.grid.launcher.THEME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="home.solo.launcher.free.THEMES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.sonymobile.home.ICON_PACK" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.tsf.shell.themes" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- Standalone Icon Picker Activity so third-party launchers can select individual icons -->
+        <activity
+            android:name=".IconPickerActivity"
+            android:exported="true"
+            android:resizeableActivity="true"
+            android:label="@string/picker_title"
+            android:theme="@style/Theme.GlAsSiCoN">
+            <intent-filter>
+                <action android:name="org.adw.launcher.icons.ACTION_PICK_ICON" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.anddoes.launcher.SET_THEME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.phonemetra.turbo.launcher.icons.ACTION_PICK_ICON" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="net.oneplus.launcher.icons.ACTION_PICK_ICON" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="home.solo.launcher.free.ACTION_ICON" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.GET_CONTENT" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.OPENABLE" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+        </activity>
+
+    </application>
+</manifest>

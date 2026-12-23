@@ -1,0 +1,2925 @@
+{
+  "packName": "GlAsSiCoN",
+  "version": "1.0.0",
+  "targetDevice": "Vivo V70 Elite (V2548) • Android 17 • OriginOS 7",
+  "iconSizePx": 256,
+  "count": 324,
+  "icons": [
+    {
+      "drawable": "ic_phone",
+      "label": "Phone",
+      "category": "System",
+      "keywords": "dialer call telecom vivo phone",
+      "accentHex": "#34D399",
+      "secondaryHex": "#10B981",
+      "components": ["com.android.dialer/com.android.dialer.main.impl.MainActivity", "com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity", "com.vivo.dialer/com.vivo.dialer.DialerActivity", "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity"]
+    },
+    {
+      "drawable": "ic_messages",
+      "label": "Messages",
+      "category": "System",
+      "keywords": "sms mms chat text vivo messages",
+      "accentHex": "#C23BFF",
+      "secondaryHex": "#8B2BFF",
+      "components": ["com.android.mms/com.android.mms.ui.ConversationList", "com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity", "com.vivo.mms/com.vivo.mms.ui.ConversationList"]
+    },
+    {
+      "drawable": "ic_contacts",
+      "label": "Contacts",
+      "category": "System",
+      "keywords": "people address book phonebook",
+      "accentHex": "#2CA3FF",
+      "secondaryHex": "#4E7BFF",
+      "components": ["com.android.contacts/com.android.contacts.activities.PeopleActivity", "com.google.android.contacts/com.android.contacts.activities.PeopleActivity"]
+    },
+    {
+      "drawable": "ic_settings",
+      "label": "Settings",
+      "category": "System",
+      "keywords": "system preferences gear config",
+      "accentHex": "#FFB347",
+      "secondaryHex": "#FF6B35",
+      "components": ["com.android.settings/com.android.settings.Settings"]
+    },
+    {
+      "drawable": "ic_clock",
+      "label": "Clock",
+      "category": "System",
+      "keywords": "time alarm timer stopwatch world clock",
+      "accentHex": "#6366F1",
+      "secondaryHex": "#8B5CF6",
+      "components": ["com.android.deskclock/com.android.deskclock.DeskClock", "com.google.android.deskclock/com.android.deskclock.DeskClock", "com.BBKClock/com.BBKClock.Timer"]
+    },
+    {
+      "drawable": "ic_alarm",
+      "label": "Alarm",
+      "category": "System",
+      "keywords": "wake morning bell reminder",
+      "accentHex": "#FF8A5B",
+      "secondaryHex": "#FF5252",
+      "components": ["com.android.deskclock/com.android.deskclock.AlarmActivity"]
+    },
+    {
+      "drawable": "ic_calendar",
+      "label": "Calendar",
+      "category": "System",
+      "keywords": "date schedule planner event agenda",
+      "accentHex": "#FF5E52",
+      "secondaryHex": "#FF312E",
+      "components": ["com.android.calendar/com.android.calendar.AllInOneActivity", "com.bbk.calendar/com.bbk.calendar.MainActivity"]
+    },
+    {
+      "drawable": "ic_calculator",
+      "label": "Calculator",
+      "category": "System",
+      "keywords": "math compute numbers vivo calc",
+      "accentHex": "#38BDF8",
+      "secondaryHex": "#6366F1",
+      "components": ["com.android.calculator2/com.android.calculator2.Calculator", "com.google.android.calculator/com.android.calculator2.Calculator", "com.android.bbkcalculator/com.android.bbkcalculator.Calculator"]
+    },
+    {
+      "drawable": "ic_files",
+      "label": "Files",
+      "category": "System",
+      "keywords": "folder storage manager explorer vivo",
+      "accentHex": "#29A3FF",
+      "secondaryHex": "#52C2FF",
+      "components": ["com.android.filemanager/com.android.filemanager.FileManagerActivity", "com.vivo.easyshare/com.vivo.easyshare.activity.SplashScreenActivity"]
+    },
+    {
+      "drawable": "ic_gallery",
+      "label": "Gallery",
+      "category": "System",
+      "keywords": "photos albums pictures vivo images",
+      "accentHex": "#FF9329",
+      "secondaryHex": "#FF6A1F",
+      "components": ["com.vivo.gallery/com.android.gallery3d.vivo.GalleryTabActivity", "com.android.gallery3d/com.android.gallery3d.app.GalleryActivity"]
+    },
+    {
+      "drawable": "ic_camera",
+      "label": "Camera",
+      "category": "System",
+      "keywords": "photo video shutter lens vivo camera",
+      "accentHex": "#FF8B84",
+      "secondaryHex": "#FF566E",
+      "components": ["com.android.camera/com.android.camera.Camera", "com.android.camera/com.android.camera.CameraActivity", "com.google.android.GoogleCamera/com.android.camera.CameraLauncher"]
+    },
+    {
+      "drawable": "ic_compass",
+      "label": "Compass",
+      "category": "System",
+      "keywords": "direction north sensors navigation",
+      "accentHex": "#FB7185",
+      "secondaryHex": "#F43F5E",
+      "components": ["com.vivo.compass/com.vivo.compass.CalibrationActivity", "com.vivo.compass/com.vivo.compass.CompassActivity"]
+    },
+    {
+      "drawable": "ic_notes",
+      "label": "Notes",
+      "category": "System",
+      "keywords": "memo text checklist vivo notes",
+      "accentHex": "#FBBF24",
+      "secondaryHex": "#F59E0B",
+      "components": ["com.android.notes/com.android.notes.Notes", "com.vivo.notes/com.vivo.notes.NotesListActivity"]
+    },
+    {
+      "drawable": "ic_recorder",
+      "label": "Recorder",
+      "category": "System",
+      "keywords": "voice audio mic sound memo",
+      "accentHex": "#F43F5E",
+      "secondaryHex": "#FB923C",
+      "components": ["com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorder", "com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.MainActivity"]
+    },
+    {
+      "drawable": "ic_weather",
+      "label": "Weather",
+      "category": "System",
+      "keywords": "forecast sun cloud rain vivo weather",
+      "accentHex": "#FFD43B",
+      "secondaryHex": "#FF961A",
+      "components": ["com.vivo.weather/com.vivo.weather.WeatherMain", "com.vivo.weather/com.vivo.weather.WeatherActivity"]
+    },
+    {
+      "drawable": "ic_flashlight",
+      "label": "Flashlight",
+      "category": "System",
+      "keywords": "torch light lamp beam",
+      "accentHex": "#FDE047",
+      "secondaryHex": "#F59E0B",
+      "components": ["com.android.flashlight/com.android.flashlight.FlashlightActivity"]
+    },
+    {
+      "drawable": "ic_sim_toolkit",
+      "label": "SIM Toolkit",
+      "category": "System",
+      "keywords": "carrier network sim card mobile",
+      "accentHex": "#60A5FA",
+      "secondaryHex": "#3B82F6",
+      "components": ["com.android.stk/com.android.stk.StkMain"]
+    },
+    {
+      "drawable": "ic_vivo_manager",
+      "label": "iManager",
+      "category": "System",
+      "keywords": "vivo security optimizer cleaner",
+      "accentHex": "#22C55E",
+      "secondaryHex": "#0EA5E9",
+      "components": ["com.iqoo.secure/com.iqoo.secure.MainActivity"]
+    },
+    {
+      "drawable": "ic_vivo_themes",
+      "label": "Themes",
+      "category": "System",
+      "keywords": "vivo theme store wallpaper fonts icon",
+      "accentHex": "#EC4899",
+      "secondaryHex": "#8B5CF6",
+      "components": ["com.bbk.theme/com.bbk.theme.Theme"]
+    },
+    {
+      "drawable": "ic_vivo_update",
+      "label": "System Update",
+      "category": "System",
+      "keywords": "originos android 17 firmware ota",
+      "accentHex": "#38BDF8",
+      "secondaryHex": "#2563EB",
+      "components": ["com.bbk.updater/com.bbk.updater.ui.UpdaterActivity"]
+    },
+    {
+      "drawable": "ic_battery",
+      "label": "Battery",
+      "category": "System",
+      "keywords": "power charge energy health",
+      "accentHex": "#34D399",
+      "secondaryHex": "#22C55E",
+      "components": ["com.vivo.abe/com.vivo.abe.battery.BatteryMainActivity"]
+    },
+    {
+      "drawable": "ic_display",
+      "label": "Display",
+      "category": "System",
+      "keywords": "brightness refresh screen color",
+      "accentHex": "#F59E0B",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.android.settings/com.android.settings.DisplaySettings"]
+    },
+    {
+      "drawable": "ic_sound",
+      "label": "Sound",
+      "category": "System",
+      "keywords": "volume audio speaker equalizer",
+      "accentHex": "#A855F7",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.android.settings/com.android.settings.SoundSettings"]
+    },
+    {
+      "drawable": "ic_bluetooth",
+      "label": "Bluetooth",
+      "category": "System",
+      "keywords": "wireless audio buds pairing",
+      "accentHex": "#3B82F6",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.android.settings/com.android.settings.bluetooth.BluetoothSettings"]
+    },
+    {
+      "drawable": "ic_wifi",
+      "label": "Wi-Fi",
+      "category": "System",
+      "keywords": "wireless internet network hotspot",
+      "accentHex": "#0EA5E9",
+      "secondaryHex": "#6366F1",
+      "components": ["com.android.settings/com.android.settings.wifi.WifiSettings"]
+    },
+    {
+      "drawable": "ic_radio",
+      "label": "FM Radio",
+      "category": "System",
+      "keywords": "music broadcast stations vivo radio",
+      "accentHex": "#F97316",
+      "secondaryHex": "#EF4444",
+      "components": ["com.vivo.FMRadio/com.vivo.FMRadio.FMRadio"]
+    },
+    {
+      "drawable": "ic_downloads",
+      "label": "Downloads",
+      "category": "System",
+      "keywords": "files offline saved manager",
+      "accentHex": "#06B6D4",
+      "secondaryHex": "#3B82F6",
+      "components": ["com.android.providers.downloads.ui/com.android.providers.downloads.ui.DownloadList"]
+    },
+    {
+      "drawable": "ic_vivo_easyshare",
+      "label": "EasyShare",
+      "category": "System",
+      "keywords": "transfer clone vivo share wifi",
+      "accentHex": "#38BDF8",
+      "secondaryHex": "#10B981",
+      "components": ["com.vivo.easyshare/com.vivo.easyshare.activity.MainActivity"]
+    },
+    {
+      "drawable": "ic_whatsapp",
+      "label": "WhatsApp",
+      "category": "Communication",
+      "keywords": "chat voice video meta message",
+      "accentHex": "#25D366",
+      "secondaryHex": "#10B981",
+      "components": ["com.whatsapp/com.whatsapp.Main", "com.whatsapp/com.whatsapp.HomeActivity"]
+    },
+    {
+      "drawable": "ic_whatsapp_business",
+      "label": "WA Business",
+      "category": "Communication",
+      "keywords": "whatsapp business chat crm",
+      "accentHex": "#0F9D8A",
+      "secondaryHex": "#14B8A6",
+      "components": ["com.whatsapp.w4b/com.whatsapp.Main"]
+    },
+    {
+      "drawable": "ic_telegram",
+      "label": "Telegram",
+      "category": "Communication",
+      "keywords": "chat channel bot cloud messaging",
+      "accentHex": "#2AABEE",
+      "secondaryHex": "#38BDF8",
+      "components": ["org.telegram.messenger/org.telegram.ui.LaunchActivity", "org.telegram.messenger.web/org.telegram.ui.LaunchActivity"]
+    },
+    {
+      "drawable": "ic_signal",
+      "label": "Signal",
+      "category": "Communication",
+      "keywords": "private encrypted secure chat",
+      "accentHex": "#3A76F0",
+      "secondaryHex": "#60A5FA",
+      "components": ["org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity"]
+    },
+    {
+      "drawable": "ic_discord",
+      "label": "Discord",
+      "category": "Communication",
+      "keywords": "gaming voice server community",
+      "accentHex": "#5865F2",
+      "secondaryHex": "#818CF8",
+      "components": ["com.discord/com.discord.main.MainDefault"]
+    },
+    {
+      "drawable": "ic_slack",
+      "label": "Slack",
+      "category": "Communication",
+      "keywords": "work team channels chat",
+      "accentHex": "#E01E5A",
+      "secondaryHex": "#36C5F0",
+      "components": ["com.Slack/com.Slack.ui.HomeActivity"]
+    },
+    {
+      "drawable": "ic_teams",
+      "label": "Teams",
+      "category": "Communication",
+      "keywords": "microsoft meeting work chat video",
+      "accentHex": "#6264A7",
+      "secondaryHex": "#818CF8",
+      "components": ["com.microsoft.teams/com.microsoft.skype.teams.Launcher"]
+    },
+    {
+      "drawable": "ic_zoom",
+      "label": "Zoom",
+      "category": "Communication",
+      "keywords": "video meeting webinar conference",
+      "accentHex": "#2D8CFF",
+      "secondaryHex": "#60A5FA",
+      "components": ["us.zoom.videomeetings/com.zipow.videobox.LauncherActivity"]
+    },
+    {
+      "drawable": "ic_google_meet",
+      "label": "Google Meet",
+      "category": "Communication",
+      "keywords": "video call conference duo",
+      "accentHex": "#34A853",
+      "secondaryHex": "#4285F4",
+      "components": ["com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity"]
+    },
+    {
+      "drawable": "ic_skype",
+      "label": "Skype",
+      "category": "Communication",
+      "keywords": "call video chat microsoft",
+      "accentHex": "#00AFF0",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.skype.raider/com.skype4life.MainActivity"]
+    },
+    {
+      "drawable": "ic_viber",
+      "label": "Viber",
+      "category": "Communication",
+      "keywords": "chat call sticker violet",
+      "accentHex": "#7360F2",
+      "secondaryHex": "#A855F7",
+      "components": ["com.viber.voip/com.viber.voip.WelcomeActivity"]
+    },
+    {
+      "drawable": "ic_wechat",
+      "label": "WeChat",
+      "category": "Communication",
+      "keywords": "chat pay social green",
+      "accentHex": "#07C160",
+      "secondaryHex": "#34D399",
+      "components": ["com.tencent.mm/com.tencent.mm.ui.LauncherUI"]
+    },
+    {
+      "drawable": "ic_line",
+      "label": "LINE",
+      "category": "Communication",
+      "keywords": "chat sticker japan call",
+      "accentHex": "#06C755",
+      "secondaryHex": "#22C55E",
+      "components": ["jp.naver.line.android/jp.naver.line.android.activity.SplashActivity"]
+    },
+    {
+      "drawable": "ic_kakaotalk",
+      "label": "KakaoTalk",
+      "category": "Communication",
+      "keywords": "chat korea yellow talk",
+      "accentHex": "#FEE500",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.kakao.talk/com.kakao.talk.activity.SplashActivity"]
+    },
+    {
+      "drawable": "ic_messenger",
+      "label": "Messenger",
+      "category": "Communication",
+      "keywords": "facebook meta chat dm",
+      "accentHex": "#0084FF",
+      "secondaryHex": "#A855F7",
+      "components": ["com.facebook.orca/com.facebook.orca.auth.StartScreenActivity"]
+    },
+    {
+      "drawable": "ic_gmessages",
+      "label": "Google Messages",
+      "category": "Communication",
+      "keywords": "rcs sms text google chat",
+      "accentHex": "#1A73E8",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.google.android.apps.messaging/com.google.android.apps.messaging.main.MainActivity"]
+    },
+    {
+      "drawable": "ic_truecaller",
+      "label": "Truecaller",
+      "category": "Communication",
+      "keywords": "caller id spam dialer",
+      "accentHex": "#0087FF",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.truecaller/com.truecaller.ui.TruecallerInit"]
+    },
+    {
+      "drawable": "ic_imo",
+      "label": "imo",
+      "category": "Communication",
+      "keywords": "video call chat voice",
+      "accentHex": "#38BDF8",
+      "secondaryHex": "#0284C7",
+      "components": ["com.imo.android.imoim/com.imo.android.imoim.activities.Home"]
+    },
+    {
+      "drawable": "ic_botim",
+      "label": "BOTIM",
+      "category": "Communication",
+      "keywords": "voip call video chat",
+      "accentHex": "#2563EB",
+      "secondaryHex": "#38BDF8",
+      "components": ["im.thebot.messenger/im.thebot.messenger.ui.activity.SplashActivity"]
+    },
+    {
+      "drawable": "ic_element",
+      "label": "Element",
+      "category": "Communication",
+      "keywords": "matrix encrypted open source chat",
+      "accentHex": "#0DBD8B",
+      "secondaryHex": "#34D399",
+      "components": ["im.vector.app/im.vector.app.features.DefaultVectorActivity"]
+    },
+    {
+      "drawable": "ic_threema",
+      "label": "Threema",
+      "category": "Communication",
+      "keywords": "private secure swiss chat",
+      "accentHex": "#3FE669",
+      "secondaryHex": "#10B981",
+      "components": ["ch.threema.app/ch.threema.app.activities.MainActivity"]
+    },
+    {
+      "drawable": "ic_proton_mail",
+      "label": "Proton Mail",
+      "category": "Communication",
+      "keywords": "encrypted email inbox privacy",
+      "accentHex": "#6D4AFF",
+      "secondaryHex": "#A855F7",
+      "components": ["ch.protonmail.android/ch.protonmail.android.MainActivity"]
+    },
+    {
+      "drawable": "ic_outlook",
+      "label": "Outlook",
+      "category": "Communication",
+      "keywords": "microsoft email calendar inbox",
+      "accentHex": "#0078D4",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity"]
+    },
+    {
+      "drawable": "ic_yahoo_mail",
+      "label": "Yahoo Mail",
+      "category": "Communication",
+      "keywords": "email inbox yahoo",
+      "accentHex": "#6001D2",
+      "secondaryHex": "#A855F7",
+      "components": ["com.yahoo.mobile.client.android.mail/com.yahoo.mobile.client.android.mail.activity.MainActivity"]
+    },
+    {
+      "drawable": "ic_spark_mail",
+      "label": "Spark Mail",
+      "category": "Communication",
+      "keywords": "smart email inbox productivity",
+      "accentHex": "#3B82F6",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.readdle.spark/com.readdle.spark.ui.activity.MainActivity"]
+    },
+    {
+      "drawable": "ic_thunderbird",
+      "label": "Thunderbird",
+      "category": "Communication",
+      "keywords": "open source email imap pop",
+      "accentHex": "#0A84FF",
+      "secondaryHex": "#7C3AED",
+      "components": ["net.thunderbird.android/com.fsck.k9.activity.MessageList"]
+    },
+    {
+      "drawable": "ic_instagram",
+      "label": "Instagram",
+      "category": "Social",
+      "keywords": "photos reels stories meta social",
+      "accentHex": "#F56040",
+      "secondaryHex": "#C13584",
+      "components": ["com.instagram.android/com.instagram.mainactivity.MainActivity", "com.instagram.android/com.instagram.android.activity.MainTabActivity"]
+    },
+    {
+      "drawable": "ic_threads",
+      "label": "Threads",
+      "category": "Social",
+      "keywords": "text social meta microblog",
+      "accentHex": "#6366F1",
+      "secondaryHex": "#EC4899",
+      "components": ["com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaActivity"]
+    },
+    {
+      "drawable": "ic_facebook",
+      "label": "Facebook",
+      "category": "Social",
+      "keywords": "meta feed social friends",
+      "accentHex": "#1877F2",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.facebook.katana/com.facebook.katana.LoginActivity"]
+    },
+    {
+      "drawable": "ic_facebook_lite",
+      "label": "FB Lite",
+      "category": "Social",
+      "keywords": "facebook lightweight social",
+      "accentHex": "#3B82F6",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.facebook.lite/com.facebook.lite.MainActivity"]
+    },
+    {
+      "drawable": "ic_x",
+      "label": "X",
+      "category": "Social",
+      "keywords": "twitter microblog news feed",
+      "accentHex": "#475569",
+      "secondaryHex": "#64748B",
+      "components": ["com.twitter.android/com.twitter.android.StartActivity"]
+    },
+    {
+      "drawable": "ic_tiktok",
+      "label": "TikTok",
+      "category": "Social",
+      "keywords": "short video music reels viral",
+      "accentHex": "#FE2C55",
+      "secondaryHex": "#25F4EE",
+      "components": ["com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity"]
+    },
+    {
+      "drawable": "ic_snapchat",
+      "label": "Snapchat",
+      "category": "Social",
+      "keywords": "camera streaks snap chat",
+      "accentHex": "#FFFC00",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.snapchat.android/com.snapchat.android.LandingPageActivity"]
+    },
+    {
+      "drawable": "ic_reddit",
+      "label": "Reddit",
+      "category": "Social",
+      "keywords": "community forum threads karma",
+      "accentHex": "#FF4500",
+      "secondaryHex": "#FB923C",
+      "components": ["com.reddit.frontpage/com.reddit.frontpage.StartActivity"]
+    },
+    {
+      "drawable": "ic_linkedin",
+      "label": "LinkedIn",
+      "category": "Social",
+      "keywords": "career jobs network resume",
+      "accentHex": "#0A66C2",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity"]
+    },
+    {
+      "drawable": "ic_pinterest",
+      "label": "Pinterest",
+      "category": "Social",
+      "keywords": "ideas boards design pins",
+      "accentHex": "#E60023",
+      "secondaryHex": "#FB7185",
+      "components": ["com.pinterest/com.pinterest.activity.PinterestActivity"]
+    },
+    {
+      "drawable": "ic_tumblr",
+      "label": "Tumblr",
+      "category": "Social",
+      "keywords": "blog art aesthetic fandom",
+      "accentHex": "#35465C",
+      "secondaryHex": "#6366F1",
+      "components": ["com.tumblr/com.tumblr.ui.activity.JumptronActivity"]
+    },
+    {
+      "drawable": "ic_mastodon",
+      "label": "Mastodon",
+      "category": "Social",
+      "keywords": "fediverse open social microblog",
+      "accentHex": "#6364FF",
+      "secondaryHex": "#A855F7",
+      "components": ["org.joinmastodon.android/org.joinmastodon.android.MainActivity"]
+    },
+    {
+      "drawable": "ic_bluesky",
+      "label": "Bluesky",
+      "category": "Social",
+      "keywords": "social atproto microblog sky",
+      "accentHex": "#0085FF",
+      "secondaryHex": "#38BDF8",
+      "components": ["xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_quora",
+      "label": "Quora",
+      "category": "Social",
+      "keywords": "questions answers knowledge",
+      "accentHex": "#B92B27",
+      "secondaryHex": "#F43F5E",
+      "components": ["com.quora.android/com.quora.android.components.activities.LauncherActivity"]
+    },
+    {
+      "drawable": "ic_sharechat",
+      "label": "ShareChat",
+      "category": "Social",
+      "keywords": "india regional social feed",
+      "accentHex": "#F97316",
+      "secondaryHex": "#EC4899",
+      "components": ["in.mohalla.sharechat/in.mohalla.sharechat.home.main.HomeActivity"]
+    },
+    {
+      "drawable": "ic_moj",
+      "label": "Moj",
+      "category": "Social",
+      "keywords": "short video india reels",
+      "accentHex": "#FF512F",
+      "secondaryHex": "#F09819",
+      "components": ["in.mohalla.video/in.mohalla.sharechat.home.main.HomeActivity"]
+    },
+    {
+      "drawable": "ic_josh",
+      "label": "Josh",
+      "category": "Social",
+      "keywords": "short video india creator",
+      "accentHex": "#EC4899",
+      "secondaryHex": "#8B5CF6",
+      "components": ["com.eterno.shortvideos/com.eterno.shortvideos.MainActivity"]
+    },
+    {
+      "drawable": "ic_bereal",
+      "label": "BeReal",
+      "category": "Social",
+      "keywords": "daily photo friends authentic",
+      "accentHex": "#64748B",
+      "secondaryHex": "#94A3B8",
+      "components": ["com.bereal.ft/com.bereal.ft.ui.main.MainActivity"]
+    },
+    {
+      "drawable": "ic_meetup",
+      "label": "Meetup",
+      "category": "Social",
+      "keywords": "events local community group",
+      "accentHex": "#F64060",
+      "secondaryHex": "#FB7185",
+      "components": ["com.meetup/com.meetup.ui.activity.HomeActivity"]
+    },
+    {
+      "drawable": "ic_nextdoor",
+      "label": "Nextdoor",
+      "category": "Social",
+      "keywords": "neighborhood local community",
+      "accentHex": "#8ED500",
+      "secondaryHex": "#22C55E",
+      "components": ["com.nextdoor/com.nextdoor.ui.activity.MainActivity"]
+    },
+    {
+      "drawable": "ic_weibo",
+      "label": "Weibo",
+      "category": "Social",
+      "keywords": "china social news feed",
+      "accentHex": "#E6162D",
+      "secondaryHex": "#F97316",
+      "components": ["com.sina.weibo/com.sina.weibo.SplashActivity"]
+    },
+    {
+      "drawable": "ic_vk",
+      "label": "VK",
+      "category": "Social",
+      "keywords": "vkontakte social music chat",
+      "accentHex": "#0077FF",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.vkontakte.android/com.vkontakte.android.MainActivity"]
+    },
+    {
+      "drawable": "ic_clubhouse",
+      "label": "Clubhouse",
+      "category": "Social",
+      "keywords": "audio rooms live voice social",
+      "accentHex": "#F59E0B",
+      "secondaryHex": "#FDE047",
+      "components": ["com.clubhouse.app/com.clubhouse.android.ui.MainActivity"]
+    },
+    {
+      "drawable": "ic_patreon",
+      "label": "Patreon",
+      "category": "Social",
+      "keywords": "creator membership support",
+      "accentHex": "#FF424D",
+      "secondaryHex": "#FB7185",
+      "components": ["com.patreon.android/com.patreon.android.activity.MainActivity"]
+    },
+    {
+      "drawable": "ic_substack",
+      "label": "Substack",
+      "category": "Social",
+      "keywords": "newsletter writer reading",
+      "accentHex": "#FF6719",
+      "secondaryHex": "#FB923C",
+      "components": ["com.substack.app/com.substack.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_tinder",
+      "label": "Tinder",
+      "category": "Social",
+      "keywords": "dating match swipe heart",
+      "accentHex": "#FF4458",
+      "secondaryHex": "#FF8A5B",
+      "components": ["com.tinder/com.tinder.activities.LoginActivity"]
+    },
+    {
+      "drawable": "ic_google",
+      "label": "Google",
+      "category": "Google",
+      "keywords": "search assistant web discover",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#34A853",
+      "components": ["com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity"]
+    },
+    {
+      "drawable": "ic_chrome",
+      "label": "Chrome",
+      "category": "Google",
+      "keywords": "browser web internet google",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#FBBC05",
+      "components": ["com.android.chrome/com.google.android.apps.chrome.Main"]
+    },
+    {
+      "drawable": "ic_gmail",
+      "label": "Gmail",
+      "category": "Google",
+      "keywords": "google email inbox mail",
+      "accentHex": "#EA4335",
+      "secondaryHex": "#FB7185",
+      "components": ["com.google.android.gm/com.google.android.gm.ConversationListActivityGmail"]
+    },
+    {
+      "drawable": "ic_youtube",
+      "label": "YouTube",
+      "category": "Google",
+      "keywords": "video streaming shorts watch",
+      "accentHex": "#FF2D2D",
+      "secondaryHex": "#FF6B6B",
+      "components": ["com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity", "com.google.android.youtube/com.google.android.youtube.HomeActivity"]
+    },
+    {
+      "drawable": "ic_youtube_music",
+      "label": "YT Music",
+      "category": "Google",
+      "keywords": "youtube audio songs streaming",
+      "accentHex": "#FF2424",
+      "secondaryHex": "#F43F5E",
+      "components": ["com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity"]
+    },
+    {
+      "drawable": "ic_youtube_kids",
+      "label": "YT Kids",
+      "category": "Google",
+      "keywords": "youtube children family video",
+      "accentHex": "#FF4D4D",
+      "secondaryHex": "#FB923C",
+      "components": ["com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.browse.SplashScreenActivity"]
+    },
+    {
+      "drawable": "ic_google_maps",
+      "label": "Google Maps",
+      "category": "Google",
+      "keywords": "navigation gps traffic directions",
+      "accentHex": "#34A853",
+      "secondaryHex": "#4285F4",
+      "components": ["com.google.android.apps.maps/com.google.android.maps.MapsActivity"]
+    },
+    {
+      "drawable": "ic_google_photos",
+      "label": "Google Photos",
+      "category": "Google",
+      "keywords": "gallery backup cloud memories",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#EA4335",
+      "components": ["com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity"]
+    },
+    {
+      "drawable": "ic_google_drive",
+      "label": "Google Drive",
+      "category": "Google",
+      "keywords": "cloud storage backup files",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#34A853",
+      "components": ["com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity"]
+    },
+    {
+      "drawable": "ic_google_docs",
+      "label": "Google Docs",
+      "category": "Google",
+      "keywords": "word document writer editor",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity"]
+    },
+    {
+      "drawable": "ic_google_sheets",
+      "label": "Google Sheets",
+      "category": "Google",
+      "keywords": "spreadsheet table excel data",
+      "accentHex": "#34A853",
+      "secondaryHex": "#10B981",
+      "components": ["com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.NewMainProxyActivity"]
+    },
+    {
+      "drawable": "ic_google_slides",
+      "label": "Google Slides",
+      "category": "Google",
+      "keywords": "presentation deck powerpoint",
+      "accentHex": "#FBBC05",
+      "secondaryHex": "#F59E0B",
+      "components": ["com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.app.NewMainProxyActivity"]
+    },
+    {
+      "drawable": "ic_google_keep",
+      "label": "Google Keep",
+      "category": "Google",
+      "keywords": "notes list memo reminder yellow",
+      "accentHex": "#FBBF24",
+      "secondaryHex": "#FDE047",
+      "components": ["com.google.android.keep/com.google.android.keep.activities.BrowseActivity"]
+    },
+    {
+      "drawable": "ic_google_calendar",
+      "label": "Google Calendar",
+      "category": "Google",
+      "keywords": "schedule agenda planner 31",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#34A853",
+      "components": ["com.google.android.calendar/com.android.calendar.AllInOneActivity"]
+    },
+    {
+      "drawable": "ic_google_tasks",
+      "label": "Google Tasks",
+      "category": "Google",
+      "keywords": "todo checklist reminders",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.google.android.apps.tasks/com.google.android.apps.tasks.ui.TaskListsActivity"]
+    },
+    {
+      "drawable": "ic_google_translate",
+      "label": "Translate",
+      "category": "Google",
+      "keywords": "language translate speech",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity"]
+    },
+    {
+      "drawable": "ic_google_home",
+      "label": "Google Home",
+      "category": "Google",
+      "keywords": "smart home cast iot devices",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#FBBC05",
+      "components": ["com.google.android.apps.chromecast.app/com.google.android.apps.chromecast.app.DiscoveryActivity"]
+    },
+    {
+      "drawable": "ic_google_wallet",
+      "label": "Google Wallet",
+      "category": "Google",
+      "keywords": "nfc tap pay cards pass",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#34A853",
+      "components": ["com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.main.MainActivity"]
+    },
+    {
+      "drawable": "ic_google_pay",
+      "label": "Google Pay",
+      "category": "Google",
+      "keywords": "gpay upi money transfer bank",
+      "accentHex": "#1A73E8",
+      "secondaryHex": "#06B6D4",
+      "components": ["com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.launcher.LauncherActivity"]
+    },
+    {
+      "drawable": "ic_play_store",
+      "label": "Play Store",
+      "category": "Google",
+      "keywords": "apps games download market",
+      "accentHex": "#34A853",
+      "secondaryHex": "#4285F4",
+      "components": ["com.android.vending/com.android.vending.AssetBrowserActivity"]
+    },
+    {
+      "drawable": "ic_play_games",
+      "label": "Play Games",
+      "category": "Google",
+      "keywords": "google achievements gaming",
+      "accentHex": "#34A853",
+      "secondaryHex": "#10B981",
+      "components": ["com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity"]
+    },
+    {
+      "drawable": "ic_play_books",
+      "label": "Play Books",
+      "category": "Google",
+      "keywords": "ebooks reading audio pdf",
+      "accentHex": "#00A1F1",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.google.android.apps.books/com.google.android.apps.books.app.BooksActivity"]
+    },
+    {
+      "drawable": "ic_google_news",
+      "label": "Google News",
+      "category": "Google",
+      "keywords": "headlines articles stories",
+      "accentHex": "#1A73E8",
+      "secondaryHex": "#EA4335",
+      "components": ["com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity"]
+    },
+    {
+      "drawable": "ic_google_tv",
+      "label": "Google TV",
+      "category": "Google",
+      "keywords": "movies streaming remote shows",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#A855F7",
+      "components": ["com.google.android.videos/com.google.android.videos.GoogleTvEntryPoint"]
+    },
+    {
+      "drawable": "ic_google_one",
+      "label": "Google One",
+      "category": "Google",
+      "keywords": "cloud backup storage plan",
+      "accentHex": "#EA4335",
+      "secondaryHex": "#4285F4",
+      "components": ["com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.LauncherActivity"]
+    },
+    {
+      "drawable": "ic_google_auth",
+      "label": "Authenticator",
+      "category": "Google",
+      "keywords": "2fa otp totp security code",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#06B6D4",
+      "components": ["com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"]
+    },
+    {
+      "drawable": "ic_google_files",
+      "label": "Files by Google",
+      "category": "Google",
+      "keywords": "clean share storage manager",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#FBBC05",
+      "components": ["com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity"]
+    },
+    {
+      "drawable": "ic_gemini",
+      "label": "Gemini",
+      "category": "Google",
+      "keywords": "ai assistant chat google llm",
+      "accentHex": "#4F46E5",
+      "secondaryHex": "#C084FC",
+      "components": ["com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity"]
+    },
+    {
+      "drawable": "ic_notion",
+      "label": "Notion",
+      "category": "Productivity",
+      "keywords": "workspace wiki notes docs",
+      "accentHex": "#64748B",
+      "secondaryHex": "#94A3B8",
+      "components": ["notion.id/notion.local.id.MainActivity"]
+    },
+    {
+      "drawable": "ic_obsidian",
+      "label": "Obsidian",
+      "category": "Productivity",
+      "keywords": "markdown notes graph vault",
+      "accentHex": "#7C3AED",
+      "secondaryHex": "#C084FC",
+      "components": ["md.obsidian/md.obsidian.MainActivity"]
+    },
+    {
+      "drawable": "ic_evernote",
+      "label": "Evernote",
+      "category": "Productivity",
+      "keywords": "notes memo notebook green",
+      "accentHex": "#00A82D",
+      "secondaryHex": "#34D399",
+      "components": ["com.evernote/com.evernote.ui.HomeActivity"]
+    },
+    {
+      "drawable": "ic_onenote",
+      "label": "OneNote",
+      "category": "Productivity",
+      "keywords": "microsoft notes notebook purple",
+      "accentHex": "#7719AA",
+      "secondaryHex": "#A855F7",
+      "components": ["com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"]
+    },
+    {
+      "drawable": "ic_todoist",
+      "label": "Todoist",
+      "category": "Productivity",
+      "keywords": "tasks checklist planner red",
+      "accentHex": "#E44332",
+      "secondaryHex": "#FB7185",
+      "components": ["com.todoist/com.todoist.activity.HomeActivity"]
+    },
+    {
+      "drawable": "ic_ticktick",
+      "label": "TickTick",
+      "category": "Productivity",
+      "keywords": "todo pomodoro calendar tasks",
+      "accentHex": "#4772FA",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.ticktick.task/com.ticktick.task.activity.MeTaskActivity"]
+    },
+    {
+      "drawable": "ic_trello",
+      "label": "Trello",
+      "category": "Productivity",
+      "keywords": "kanban board cards project",
+      "accentHex": "#0079BF",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.trello/com.trello.home.HomeActivity"]
+    },
+    {
+      "drawable": "ic_asana",
+      "label": "Asana",
+      "category": "Productivity",
+      "keywords": "team tasks project workflow",
+      "accentHex": "#F06A6A",
+      "secondaryHex": "#FB923C",
+      "components": ["com.asana.app/com.asana.ui.MainActivity"]
+    },
+    {
+      "drawable": "ic_clickup",
+      "label": "ClickUp",
+      "category": "Productivity",
+      "keywords": "workspace tasks docs goals",
+      "accentHex": "#7B68EE",
+      "secondaryHex": "#EC4899",
+      "components": ["co.mangotechnologies.clickup/co.mangotechnologies.clickup.MainActivity"]
+    },
+    {
+      "drawable": "ic_linear",
+      "label": "Linear",
+      "category": "Productivity",
+      "keywords": "issues sprint roadmap dev",
+      "accentHex": "#5E6AD2",
+      "secondaryHex": "#818CF8",
+      "components": ["app.linear/app.linear.MainActivity"]
+    },
+    {
+      "drawable": "ic_jira",
+      "label": "Jira",
+      "category": "Productivity",
+      "keywords": "atlassian agile tickets dev",
+      "accentHex": "#0052CC",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.atlassian.android.jira.core/com.atlassian.android.jira.core.app.LauncherActivity"]
+    },
+    {
+      "drawable": "ic_github",
+      "label": "GitHub",
+      "category": "Productivity",
+      "keywords": "code git repo actions dev",
+      "accentHex": "#334155",
+      "secondaryHex": "#6366F1",
+      "components": ["com.github.android/com.github.android.activities.MainActivity"]
+    },
+    {
+      "drawable": "ic_gitlab",
+      "label": "GitLab",
+      "category": "Productivity",
+      "keywords": "devops ci cd git repo",
+      "accentHex": "#FC6D26",
+      "secondaryHex": "#F59E0B",
+      "components": ["com.gitlab.mobile/com.gitlab.mobile.MainActivity"]
+    },
+    {
+      "drawable": "ic_bitbucket",
+      "label": "Bitbucket",
+      "category": "Productivity",
+      "keywords": "atlassian git repos code",
+      "accentHex": "#0052CC",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.atlassian.bitbucket/com.atlassian.bitbucket.MainActivity"]
+    },
+    {
+      "drawable": "ic_termux",
+      "label": "Termux",
+      "category": "Productivity",
+      "keywords": "linux terminal shell cli bash",
+      "accentHex": "#1E293B",
+      "secondaryHex": "#475569",
+      "components": ["com.termux/com.termux.app.TermuxActivity"]
+    },
+    {
+      "drawable": "ic_acode",
+      "label": "Acode",
+      "category": "Productivity",
+      "keywords": "code editor html css js",
+      "accentHex": "#0EA5E9",
+      "secondaryHex": "#6366F1",
+      "components": ["com.foxdebug.acodefree/com.foxdebug.acodefree.MainActivity"]
+    },
+    {
+      "drawable": "ic_ms_word",
+      "label": "Word",
+      "category": "Productivity",
+      "keywords": "microsoft document docx writer",
+      "accentHex": "#2B579A",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.microsoft.office.word/com.microsoft.office.apphost.LaunchActivity"]
+    },
+    {
+      "drawable": "ic_ms_excel",
+      "label": "Excel",
+      "category": "Productivity",
+      "keywords": "microsoft spreadsheet xlsx data",
+      "accentHex": "#217346",
+      "secondaryHex": "#34D399",
+      "components": ["com.microsoft.office.excel/com.microsoft.office.apphost.LaunchActivity"]
+    },
+    {
+      "drawable": "ic_ms_powerpoint",
+      "label": "PowerPoint",
+      "category": "Productivity",
+      "keywords": "microsoft slides pptx deck",
+      "accentHex": "#D24726",
+      "secondaryHex": "#FB923C",
+      "components": ["com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity"]
+    },
+    {
+      "drawable": "ic_onedrive",
+      "label": "OneDrive",
+      "category": "Productivity",
+      "keywords": "microsoft cloud storage backup",
+      "accentHex": "#0078D4",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.microsoft.skydrive/com.microsoft.skydrive.MainActivity"]
+    },
+    {
+      "drawable": "ic_dropbox",
+      "label": "Dropbox",
+      "category": "Productivity",
+      "keywords": "cloud files sync storage",
+      "accentHex": "#0061FF",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.dropbox.android/com.dropbox.android.activity.DropboxBrowser"]
+    },
+    {
+      "drawable": "ic_box",
+      "label": "Box",
+      "category": "Productivity",
+      "keywords": "enterprise cloud files drive",
+      "accentHex": "#0061D5",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.box.android/com.box.android.activities.login.SplashScreenActivity"]
+    },
+    {
+      "drawable": "ic_acrobat",
+      "label": "Acrobat",
+      "category": "Productivity",
+      "keywords": "adobe pdf reader sign docs",
+      "accentHex": "#EC1C24",
+      "secondaryHex": "#FB7185",
+      "components": ["com.adobe.reader/com.adobe.reader.AdobeReader"]
+    },
+    {
+      "drawable": "ic_camscanner",
+      "label": "CamScanner",
+      "category": "Productivity",
+      "keywords": "pdf scan ocr document camera",
+      "accentHex": "#10B981",
+      "secondaryHex": "#06B6D4",
+      "components": ["com.intsig.camscanner/com.intsig.camscanner.mainmenu.mainactivity.MainActivity"]
+    },
+    {
+      "drawable": "ic_google_lens",
+      "label": "Google Lens",
+      "category": "Productivity",
+      "keywords": "visual search ocr scan camera",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#FBBC05",
+      "components": ["com.google.ar.lens/com.google.vr.apps.ornament.app.lens.LensLauncherActivity"]
+    },
+    {
+      "drawable": "ic_grammarly",
+      "label": "Grammarly",
+      "category": "Productivity",
+      "keywords": "writing spell check keyboard ai",
+      "accentHex": "#15C39A",
+      "secondaryHex": "#34D399",
+      "components": ["com.grammarly.android.keyboard/com.grammarly.android.keyboard.MainActivity"]
+    },
+    {
+      "drawable": "ic_deepl",
+      "label": "DeepL",
+      "category": "Productivity",
+      "keywords": "translate language ai accuracy",
+      "accentHex": "#0F2B46",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity"]
+    },
+    {
+      "drawable": "ic_chatgpt",
+      "label": "ChatGPT",
+      "category": "Productivity",
+      "keywords": "openai ai assistant chat llm",
+      "accentHex": "#10A37F",
+      "secondaryHex": "#34D399",
+      "components": ["com.openai.chatgpt/com.openai.chatgpt.MainActivity"]
+    },
+    {
+      "drawable": "ic_spotify",
+      "label": "Spotify",
+      "category": "Entertainment",
+      "keywords": "music podcast audio streaming",
+      "accentHex": "#1DB954",
+      "secondaryHex": "#34D399",
+      "components": ["com.spotify.music/com.spotify.music.MainActivity"]
+    },
+    {
+      "drawable": "ic_apple_music",
+      "label": "Apple Music",
+      "category": "Entertainment",
+      "keywords": "songs lossless audio stream",
+      "accentHex": "#FA233B",
+      "secondaryHex": "#FB7185",
+      "components": ["com.apple.android.music/com.apple.android.music.onboarding.activities.SplashActivity"]
+    },
+    {
+      "drawable": "ic_soundcloud",
+      "label": "SoundCloud",
+      "category": "Entertainment",
+      "keywords": "indie music audio waveform",
+      "accentHex": "#FF5500",
+      "secondaryHex": "#FB923C",
+      "components": ["com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivity"]
+    },
+    {
+      "drawable": "ic_tidal",
+      "label": "TIDAL",
+      "category": "Entertainment",
+      "keywords": "hifi lossless music stream",
+      "accentHex": "#334155",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.aspiro.tidal/com.aspiro.wamp.LoginFragmentActivity"]
+    },
+    {
+      "drawable": "ic_deezer",
+      "label": "Deezer",
+      "category": "Entertainment",
+      "keywords": "music playlists flow purple",
+      "accentHex": "#A238FF",
+      "secondaryHex": "#EC4899",
+      "components": ["deezer.android.app/com.deezer.android.ui.activity.LauncherActivity"]
+    },
+    {
+      "drawable": "ic_jiosaavn",
+      "label": "JioSaavn",
+      "category": "Entertainment",
+      "keywords": "india music bollywood songs",
+      "accentHex": "#2BC5B4",
+      "secondaryHex": "#14B8A6",
+      "components": ["com.jio.media.jiobeats/com.jio.media.jiobeats.MainActivity"]
+    },
+    {
+      "drawable": "ic_gaana",
+      "label": "Gaana",
+      "category": "Entertainment",
+      "keywords": "india music songs radio",
+      "accentHex": "#E72C30",
+      "secondaryHex": "#FB7185",
+      "components": ["com.gaana/com.gaana.SplashScreenActivity"]
+    },
+    {
+      "drawable": "ic_audible",
+      "label": "Audible",
+      "category": "Entertainment",
+      "keywords": "audiobooks amazon stories",
+      "accentHex": "#F7991C",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.audible.application/com.audible.application.SplashScreen"]
+    },
+    {
+      "drawable": "ic_pocket_casts",
+      "label": "Pocket Casts",
+      "category": "Entertainment",
+      "keywords": "podcast radio audio",
+      "accentHex": "#F43E37",
+      "secondaryHex": "#FB923C",
+      "components": ["au.com.shiftyjelly.pocketcasts/au.com.shiftyjelly.pocketcasts.ui.MainActivity"]
+    },
+    {
+      "drawable": "ic_netflix",
+      "label": "Netflix",
+      "category": "Entertainment",
+      "keywords": "movies series streaming ott",
+      "accentHex": "#E50914",
+      "secondaryHex": "#F43F5E",
+      "components": ["com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity"]
+    },
+    {
+      "drawable": "ic_prime_video",
+      "label": "Prime Video",
+      "category": "Entertainment",
+      "keywords": "amazon movies shows streaming",
+      "accentHex": "#00A8E1",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity"]
+    },
+    {
+      "drawable": "ic_hotstar",
+      "label": "JioHotstar",
+      "category": "Entertainment",
+      "keywords": "disney cricket movies ott",
+      "accentHex": "#0D6EFD",
+      "secondaryHex": "#8B5CF6",
+      "components": ["in.startv.hotstar/com.hotstar.MainActivity"]
+    },
+    {
+      "drawable": "ic_max",
+      "label": "Max",
+      "category": "Entertainment",
+      "keywords": "hbo movies series streaming",
+      "accentHex": "#002BE7",
+      "secondaryHex": "#6366F1",
+      "components": ["com.wbd.stream/com.wbd.beam.BeamActivity"]
+    },
+    {
+      "drawable": "ic_hulu",
+      "label": "Hulu",
+      "category": "Entertainment",
+      "keywords": "tv shows streaming green",
+      "accentHex": "#1CE783",
+      "secondaryHex": "#10B981",
+      "components": ["com.hulu.plus/com.hulu.features.splash.SplashActivity"]
+    },
+    {
+      "drawable": "ic_crunchyroll",
+      "label": "Crunchyroll",
+      "category": "Entertainment",
+      "keywords": "anime manga streaming orange",
+      "accentHex": "#F47521",
+      "secondaryHex": "#FB923C",
+      "components": ["com.crunchyroll.crunchyroid/com.ellation.crunchyroll.presentation.startup.StartupActivity"]
+    },
+    {
+      "drawable": "ic_plex",
+      "label": "Plex",
+      "category": "Entertainment",
+      "keywords": "media server movies home",
+      "accentHex": "#E5A00D",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.plexapp.android/com.plexapp.plex.activities.SplashActivity"]
+    },
+    {
+      "drawable": "ic_vlc",
+      "label": "VLC",
+      "category": "Entertainment",
+      "keywords": "video player media mkv",
+      "accentHex": "#FF8800",
+      "secondaryHex": "#FB923C",
+      "components": ["org.videolan.vlc/org.videolan.vlc.StartActivity"]
+    },
+    {
+      "drawable": "ic_mx_player",
+      "label": "MX Player",
+      "category": "Entertainment",
+      "keywords": "video player movies local",
+      "accentHex": "#0099FF",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.mxtech.videoplayer.ad/com.mxtech.videoplayer.ad.ActivityWelcomeMX"]
+    },
+    {
+      "drawable": "ic_kodi",
+      "label": "Kodi",
+      "category": "Entertainment",
+      "keywords": "media center tv home theater",
+      "accentHex": "#17B2E7",
+      "secondaryHex": "#38BDF8",
+      "components": ["org.xbmc.kodi/org.xbmc.kodi.Splash"]
+    },
+    {
+      "drawable": "ic_twitch",
+      "label": "Twitch",
+      "category": "Entertainment",
+      "keywords": "live stream gaming esports",
+      "accentHex": "#9146FF",
+      "secondaryHex": "#C084FC",
+      "components": ["tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity"]
+    },
+    {
+      "drawable": "ic_kick",
+      "label": "Kick",
+      "category": "Entertainment",
+      "keywords": "live streaming creators green",
+      "accentHex": "#53FC18",
+      "secondaryHex": "#22C55E",
+      "components": ["com.kick.mobile/com.kick.mobile.MainActivity"]
+    },
+    {
+      "drawable": "ic_imdb",
+      "label": "IMDb",
+      "category": "Entertainment",
+      "keywords": "movies ratings cinema reviews",
+      "accentHex": "#F5C518",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.imdb.mobile/com.imdb.mobile.HomeActivity"]
+    },
+    {
+      "drawable": "ic_letterboxd",
+      "label": "Letterboxd",
+      "category": "Entertainment",
+      "keywords": "film diary cinema reviews",
+      "accentHex": "#00E054",
+      "secondaryHex": "#40BCF4",
+      "components": ["com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity"]
+    },
+    {
+      "drawable": "ic_shazam",
+      "label": "Shazam",
+      "category": "Entertainment",
+      "keywords": "music recognition song finder",
+      "accentHex": "#0088FF",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.shazam.android/com.shazam.android.activities.SplashActivity"]
+    },
+    {
+      "drawable": "ic_yt_studio",
+      "label": "YT Studio",
+      "category": "Entertainment",
+      "keywords": "creator analytics youtube",
+      "accentHex": "#FF0000",
+      "secondaryHex": "#FB7185",
+      "components": ["com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.main.MainActivity"]
+    },
+    {
+      "drawable": "ic_bookmyshow",
+      "label": "BookMyShow",
+      "category": "Entertainment",
+      "keywords": "movie tickets events concerts",
+      "accentHex": "#E7384F",
+      "secondaryHex": "#FB7185",
+      "components": ["com.bt.bms/com.movie.bms.splash.SplashScreenActivity"]
+    },
+    {
+      "drawable": "ic_lightroom",
+      "label": "Lightroom",
+      "category": "Photography",
+      "keywords": "adobe photo raw editor",
+      "accentHex": "#31A8FF",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.adobe.lrmobile/com.adobe.lrmobile.StorageCheckActivity"]
+    },
+    {
+      "drawable": "ic_photoshop",
+      "label": "PS Express",
+      "category": "Photography",
+      "keywords": "adobe photo edit layers",
+      "accentHex": "#001E36",
+      "secondaryHex": "#31A8FF",
+      "components": ["com.adobe.psmobile/com.adobe.psmobile.SplashScreen"]
+    },
+    {
+      "drawable": "ic_snapseed",
+      "label": "Snapseed",
+      "category": "Photography",
+      "keywords": "google photo edit leaf filter",
+      "accentHex": "#10B981",
+      "secondaryHex": "#34D399",
+      "components": ["com.niksoftware.snapseed/com.google.android.apps.snapseed.WelcomeScreenActivity"]
+    },
+    {
+      "drawable": "ic_vsco",
+      "label": "VSCO",
+      "category": "Photography",
+      "keywords": "film presets camera aesthetic",
+      "accentHex": "#475569",
+      "secondaryHex": "#94A3B8",
+      "components": ["com.vsco.cam/com.vsco.cam.navigation.LithiumActivity"]
+    },
+    {
+      "drawable": "ic_picsart",
+      "label": "Picsart",
+      "category": "Photography",
+      "keywords": "collage stickers edit design",
+      "accentHex": "#C225F5",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.picsart.studio/com.socialin.android.photo.picsinphoto.MainActivity"]
+    },
+    {
+      "drawable": "ic_canva",
+      "label": "Canva",
+      "category": "Photography",
+      "keywords": "graphic design templates social",
+      "accentHex": "#00C4CC",
+      "secondaryHex": "#7D2AE8",
+      "components": ["com.canva.editor/com.canva.app.editor.splash.SplashActivity"]
+    },
+    {
+      "drawable": "ic_capcut",
+      "label": "CapCut",
+      "category": "Photography",
+      "keywords": "video editor reels transitions",
+      "accentHex": "#334155",
+      "secondaryHex": "#64748B",
+      "components": ["com.lemon.lvoverseas/com.vega.main.MainActivity"]
+    },
+    {
+      "drawable": "ic_inshot",
+      "label": "InShot",
+      "category": "Photography",
+      "keywords": "video photo maker instagram",
+      "accentHex": "#EC4899",
+      "secondaryHex": "#F97316",
+      "components": ["com.camerasideas.instashot/com.camerasideas.instashot.MainActivity"]
+    },
+    {
+      "drawable": "ic_kinemaster",
+      "label": "KineMaster",
+      "category": "Photography",
+      "keywords": "video editing timeline layers",
+      "accentHex": "#E53935",
+      "secondaryHex": "#FB7185",
+      "components": ["com.nexstreaming.app.kinemasterfree/com.nexstreaming.kinemaster.ui.home.HomeActivity"]
+    },
+    {
+      "drawable": "ic_vn_editor",
+      "label": "VN Editor",
+      "category": "Photography",
+      "keywords": "vlog video editor timeline",
+      "accentHex": "#6366F1",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.frontrow.vlog/com.frontrow.vlog.MainActivity"]
+    },
+    {
+      "drawable": "ic_blackmagic",
+      "label": "Blackmagic Cam",
+      "category": "Photography",
+      "keywords": "cinema manual raw video",
+      "accentHex": "#0EA5E9",
+      "secondaryHex": "#6366F1",
+      "components": ["com.blackmagicdesign.android.blackmagiccam/com.blackmagicdesign.android.blackmagiccam.MainActivity"]
+    },
+    {
+      "drawable": "ic_open_camera",
+      "label": "Open Camera",
+      "category": "Photography",
+      "keywords": "manual raw hdr camera oss",
+      "accentHex": "#3B82F6",
+      "secondaryHex": "#60A5FA",
+      "components": ["net.sourceforge.opencamera/net.sourceforge.opencamera.MainActivity"]
+    },
+    {
+      "drawable": "ic_remini",
+      "label": "Remini",
+      "category": "Photography",
+      "keywords": "ai photo enhance upscale",
+      "accentHex": "#F43F5E",
+      "secondaryHex": "#A855F7",
+      "components": ["com.bigwinepot.nwdn.international/com.bigwinepot.nwdn.international.MainActivity"]
+    },
+    {
+      "drawable": "ic_photoroom",
+      "label": "Photoroom",
+      "category": "Photography",
+      "keywords": "background remover product",
+      "accentHex": "#5B21B6",
+      "secondaryHex": "#A855F7",
+      "components": ["com.photoroom.app/com.photoroom.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_polarr",
+      "label": "Polarr",
+      "category": "Photography",
+      "keywords": "photo filter color grading",
+      "accentHex": "#38BDF8",
+      "secondaryHex": "#EC4899",
+      "components": ["photo.editor.polarr/photo.editor.polarr.MainActivity"]
+    },
+    {
+      "drawable": "ic_meitu",
+      "label": "Meitu",
+      "category": "Photography",
+      "keywords": "beauty retouch filter camera",
+      "accentHex": "#FB7185",
+      "secondaryHex": "#F472B6",
+      "components": ["com.mt.mtxx.mtxx/com.mt.mtxx.mtxx.TopViewActivity"]
+    },
+    {
+      "drawable": "ic_afterlight",
+      "label": "Afterlight",
+      "category": "Photography",
+      "keywords": "analog grain film editor",
+      "accentHex": "#F59E0B",
+      "secondaryHex": "#FB7185",
+      "components": ["com.fueled.afterlight/com.fueled.afterlight.MainActivity"]
+    },
+    {
+      "drawable": "ic_figma",
+      "label": "Figma",
+      "category": "Photography",
+      "keywords": "ui ux design prototype vector",
+      "accentHex": "#F24E1E",
+      "secondaryHex": "#A259FF",
+      "components": ["com.figma.mirror/com.figma.mirror.MainActivity"]
+    },
+    {
+      "drawable": "ic_sketchbook",
+      "label": "Sketchbook",
+      "category": "Photography",
+      "keywords": "drawing paint brush art",
+      "accentHex": "#F97316",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.adsk.sketchbook/com.adsk.sketchbook.MainActivity"]
+    },
+    {
+      "drawable": "ic_infinite_painter",
+      "label": "Painter",
+      "category": "Photography",
+      "keywords": "digital art canvas brush",
+      "accentHex": "#8B5CF6",
+      "secondaryHex": "#EC4899",
+      "components": ["com.brakefield.painter/com.brakefield.painter.ActivityMain"]
+    },
+    {
+      "drawable": "ic_gallery_vault",
+      "label": "Vault",
+      "category": "Photography",
+      "keywords": "private photo lock safe",
+      "accentHex": "#6366F1",
+      "secondaryHex": "#8B5CF6",
+      "components": ["com.thinkyeah.galleryvault/com.thinkyeah.galleryvault.MainActivity"]
+    },
+    {
+      "drawable": "ic_b612",
+      "label": "B612 Camera",
+      "category": "Photography",
+      "keywords": "selfie filter beauty camera",
+      "accentHex": "#14B8A6",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.linecorp.b612.android/com.linecorp.b612.android.activity.ActivityCamera"]
+    },
+    {
+      "drawable": "ic_amazon",
+      "label": "Amazon",
+      "category": "Shopping",
+      "keywords": "shop prime delivery ecommerce",
+      "accentHex": "#FF9900",
+      "secondaryHex": "#FBBF24",
+      "components": ["in.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"]
+    },
+    {
+      "drawable": "ic_flipkart",
+      "label": "Flipkart",
+      "category": "Shopping",
+      "keywords": "india shopping ecommerce deal",
+      "accentHex": "#2874F0",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.flipkart.android/com.flipkart.android.SplashActivity"]
+    },
+    {
+      "drawable": "ic_myntra",
+      "label": "Myntra",
+      "category": "Shopping",
+      "keywords": "fashion clothes style shop",
+      "accentHex": "#FF3F6C",
+      "secondaryHex": "#FB923C",
+      "components": ["com.myntra.android/com.myntra.android.SplashActivity"]
+    },
+    {
+      "drawable": "ic_ajio",
+      "label": "AJIO",
+      "category": "Shopping",
+      "keywords": "fashion apparel style india",
+      "accentHex": "#334155",
+      "secondaryHex": "#64748B",
+      "components": ["com.ril.ajio/com.ril.ajio.launch.activity.SplashScreenActivity"]
+    },
+    {
+      "drawable": "ic_meesho",
+      "label": "Meesho",
+      "category": "Shopping",
+      "keywords": "resell shop budget india",
+      "accentHex": "#F43397",
+      "secondaryHex": "#A855F7",
+      "components": ["com.meesho.supply/com.meesho.supply.main.MainActivity"]
+    },
+    {
+      "drawable": "ic_nykaa",
+      "label": "Nykaa",
+      "category": "Shopping",
+      "keywords": "beauty makeup skincare shop",
+      "accentHex": "#FC2779",
+      "secondaryHex": "#F472B6",
+      "components": ["com.fsn.nykaa/com.fsn.nykaa.SplashScreenActivity"]
+    },
+    {
+      "drawable": "ic_blinkit",
+      "label": "Blinkit",
+      "category": "Shopping",
+      "keywords": "grocery quick delivery minutes",
+      "accentHex": "#F8CB46",
+      "secondaryHex": "#22C55E",
+      "components": ["com.grofers.customerapp/com.grofers.customerapp.activities.SplashActivity"]
+    },
+    {
+      "drawable": "ic_zepto",
+      "label": "Zepto",
+      "category": "Shopping",
+      "keywords": "grocery 10min fast delivery",
+      "accentHex": "#6E1B9B",
+      "secondaryHex": "#EC4899",
+      "components": ["com.zeptoconsumerapp/com.zeptoconsumerapp.MainActivity"]
+    },
+    {
+      "drawable": "ic_swiggy",
+      "label": "Swiggy",
+      "category": "Shopping",
+      "keywords": "food delivery instamart order",
+      "accentHex": "#FC8019",
+      "secondaryHex": "#F97316",
+      "components": ["in.swiggy.android/in.swiggy.android.activities.HomeActivity"]
+    },
+    {
+      "drawable": "ic_zomato",
+      "label": "Zomato",
+      "category": "Shopping",
+      "keywords": "food delivery restaurant dining",
+      "accentHex": "#E23744",
+      "secondaryHex": "#FB7185",
+      "components": ["com.application.zomato/com.application.zomato.activities.Splash"]
+    },
+    {
+      "drawable": "ic_bigbasket",
+      "label": "BigBasket",
+      "category": "Shopping",
+      "keywords": "grocery supermarket tata",
+      "accentHex": "#689F38",
+      "secondaryHex": "#84CC16",
+      "components": ["com.bigbasket.mobileapp/com.bigbasket.mobileapp.activity.SplashActivity"]
+    },
+    {
+      "drawable": "ic_ebay",
+      "label": "eBay",
+      "category": "Shopping",
+      "keywords": "auction buy sell marketplace",
+      "accentHex": "#E53238",
+      "secondaryHex": "#0064D2",
+      "components": ["com.ebay.mobile/com.ebay.mobile.activities.MainActivity"]
+    },
+    {
+      "drawable": "ic_aliexpress",
+      "label": "AliExpress",
+      "category": "Shopping",
+      "keywords": "global shopping wholesale deals",
+      "accentHex": "#FF4747",
+      "secondaryHex": "#FB923C",
+      "components": ["com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.home.ui.MainActivity"]
+    },
+    {
+      "drawable": "ic_etsy",
+      "label": "Etsy",
+      "category": "Shopping",
+      "keywords": "handmade vintage craft market",
+      "accentHex": "#F1641E",
+      "secondaryHex": "#FB923C",
+      "components": ["com.etsy.android/com.etsy.android.ui.homescreen.HomescreenTabsActivity"]
+    },
+    {
+      "drawable": "ic_shopify",
+      "label": "Shop",
+      "category": "Shopping",
+      "keywords": "shopify track package orders",
+      "accentHex": "#5A31F4",
+      "secondaryHex": "#8B5CF6",
+      "components": ["com.shopify.arrive/com.shopify.arrive.MainActivity"]
+    },
+    {
+      "drawable": "ic_ikea",
+      "label": "IKEA",
+      "category": "Shopping",
+      "keywords": "furniture home decor interior",
+      "accentHex": "#0058A3",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.ingka.ikea.app/com.ingka.ikea.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_nike",
+      "label": "Nike",
+      "category": "Shopping",
+      "keywords": "shoes sports running apparel",
+      "accentHex": "#334155",
+      "secondaryHex": "#64748B",
+      "components": ["com.nike.omega/com.nike.omega.MainActivity"]
+    },
+    {
+      "drawable": "ic_adidas",
+      "label": "Adidas",
+      "category": "Shopping",
+      "keywords": "sneakers sports fitness shop",
+      "accentHex": "#1E293B",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.adidas.app/com.adidas.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_tata_cliq",
+      "label": "Tata CLiQ",
+      "category": "Shopping",
+      "keywords": "luxury fashion shopping india",
+      "accentHex": "#DA1C5C",
+      "secondaryHex": "#FB7185",
+      "components": ["com.tul.tatacliq/com.tul.tatacliq.activities.SplashActivity"]
+    },
+    {
+      "drawable": "ic_jiomart",
+      "label": "JioMart",
+      "category": "Shopping",
+      "keywords": "grocery reliance shopping",
+      "accentHex": "#0078AD",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.jpl.jiomart/com.jpl.jiomart.MainActivity"]
+    },
+    {
+      "drawable": "ic_olx",
+      "label": "OLX",
+      "category": "Shopping",
+      "keywords": "classifieds second hand buy sell",
+      "accentHex": "#002F34",
+      "secondaryHex": "#23E5DB",
+      "components": ["com.olx.southasia/com.olx.southasia.MainActivity"]
+    },
+    {
+      "drawable": "ic_offers",
+      "label": "Coupons",
+      "category": "Shopping",
+      "keywords": "deals discount cashback promo",
+      "accentHex": "#F97316",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.magicpin.local/com.magicpin.local.MainActivity"]
+    },
+    {
+      "drawable": "ic_phonepe",
+      "label": "PhonePe",
+      "category": "Finance",
+      "keywords": "upi payments india wallet",
+      "accentHex": "#5F259F",
+      "secondaryHex": "#9333EA",
+      "components": ["com.phonepe.app/com.phonepe.app.ui.activity.Navigator_MainActivity"]
+    },
+    {
+      "drawable": "ic_paytm",
+      "label": "Paytm",
+      "category": "Finance",
+      "keywords": "upi wallet recharge india",
+      "accentHex": "#00BAF2",
+      "secondaryHex": "#002970",
+      "components": ["net.one97.paytm/net.one97.paytm.landingpage.activity.AJRMainActivity"]
+    },
+    {
+      "drawable": "ic_bhim",
+      "label": "BHIM",
+      "category": "Finance",
+      "keywords": "npci upi india bank transfer",
+      "accentHex": "#F47920",
+      "secondaryHex": "#22C55E",
+      "components": ["in.org.npci.upiapp/in.org.npci.upiapp.HomeActivity"]
+    },
+    {
+      "drawable": "ic_cred",
+      "label": "CRED",
+      "category": "Finance",
+      "keywords": "credit card rewards bills",
+      "accentHex": "#334155",
+      "secondaryHex": "#64748B",
+      "components": ["com.dreamplug.androidapp/com.dreamplug.androidapp.MainActivity"]
+    },
+    {
+      "drawable": "ic_razorpay",
+      "label": "Razorpay",
+      "category": "Finance",
+      "keywords": "payments merchant banking",
+      "accentHex": "#072654",
+      "secondaryHex": "#3395FF",
+      "components": ["com.razorpay.payments.app/com.razorpay.payments.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_paypal",
+      "label": "PayPal",
+      "category": "Finance",
+      "keywords": "global payments send money",
+      "accentHex": "#003087",
+      "secondaryHex": "#009CDE",
+      "components": ["com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity"]
+    },
+    {
+      "drawable": "ic_wise",
+      "label": "Wise",
+      "category": "Finance",
+      "keywords": "transferwise forex remittance",
+      "accentHex": "#9FE870",
+      "secondaryHex": "#10B981",
+      "components": ["com.transferwise.android/com.transferwise.android.MainActivity"]
+    },
+    {
+      "drawable": "ic_revolut",
+      "label": "Revolut",
+      "category": "Finance",
+      "keywords": "neobank card crypto travel",
+      "accentHex": "#191C1F",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity"]
+    },
+    {
+      "drawable": "ic_stripe",
+      "label": "Stripe",
+      "category": "Finance",
+      "keywords": "billing payments dashboard",
+      "accentHex": "#635BFF",
+      "secondaryHex": "#A855F7",
+      "components": ["com.stripe.android.dashboard/com.stripe.android.dashboard.MainActivity"]
+    },
+    {
+      "drawable": "ic_hdfc",
+      "label": "HDFC Bank",
+      "category": "Finance",
+      "keywords": "india banking netbanking upi",
+      "accentHex": "#004C8F",
+      "secondaryHex": "#ED232A",
+      "components": ["com.snapwork.hdfc/com.snapwork.hdfc.HDFCBank"]
+    },
+    {
+      "drawable": "ic_icici",
+      "label": "iMobile Pay",
+      "category": "Finance",
+      "keywords": "icici bank india account",
+      "accentHex": "#F37021",
+      "secondaryHex": "#9B1B30",
+      "components": ["com.csam.icici.bank.imobile/com.csam.icici.bank.imobile.IMOBILE"]
+    },
+    {
+      "drawable": "ic_sbi",
+      "label": "YONO SBI",
+      "category": "Finance",
+      "keywords": "state bank india banking",
+      "accentHex": "#280071",
+      "secondaryHex": "#00B5EF",
+      "components": ["com.sbi.lotusintouch/com.sbi.lotusintouch.MainActivity"]
+    },
+    {
+      "drawable": "ic_axis",
+      "label": "Axis Mobile",
+      "category": "Finance",
+      "keywords": "axis bank india upi",
+      "accentHex": "#97144D",
+      "secondaryHex": "#EC4899",
+      "components": ["com.axis.mobile/com.axis.mobile.MainActivity"]
+    },
+    {
+      "drawable": "ic_kotak",
+      "label": "Kotak811",
+      "category": "Finance",
+      "keywords": "kotak bank digital account",
+      "accentHex": "#ED1C24",
+      "secondaryHex": "#003366",
+      "components": ["com.msf.kbank.mobile/com.msf.kbank.mobile.MainActivity"]
+    },
+    {
+      "drawable": "ic_chase",
+      "label": "Chase",
+      "category": "Finance",
+      "keywords": "us banking credit card",
+      "accentHex": "#117ACA",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.chase.sig.android/com.chase.sig.android.activity.HomeActivity"]
+    },
+    {
+      "drawable": "ic_bofa",
+      "label": "Bank of America",
+      "category": "Finance",
+      "keywords": "us bank account card",
+      "accentHex": "#012169",
+      "secondaryHex": "#E31837",
+      "components": ["com.infonow.bofa/com.infonow.bofa.Launcher"]
+    },
+    {
+      "drawable": "ic_cashapp",
+      "label": "Cash App",
+      "category": "Finance",
+      "keywords": "money send bitcoin card",
+      "accentHex": "#00D632",
+      "secondaryHex": "#22C55E",
+      "components": ["com.squareup.cash/com.squareup.cash.ui.MainActivity"]
+    },
+    {
+      "drawable": "ic_venmo",
+      "label": "Venmo",
+      "category": "Finance",
+      "keywords": "social payments split bills",
+      "accentHex": "#008CFF",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.venmo/com.venmo.controller.SplashActivity"]
+    },
+    {
+      "drawable": "ic_robinhood",
+      "label": "Robinhood",
+      "category": "Finance",
+      "keywords": "stocks invest trading",
+      "accentHex": "#00C805",
+      "secondaryHex": "#34D399",
+      "components": ["com.robinhood.android/com.robinhood.android.ui.splash.SplashActivity"]
+    },
+    {
+      "drawable": "ic_kite",
+      "label": "Zerodha Kite",
+      "category": "Finance",
+      "keywords": "stocks trading nse bse india",
+      "accentHex": "#FF5722",
+      "secondaryHex": "#F97316",
+      "components": ["com.zerodha.kite3/com.zerodha.kite3.MainActivity"]
+    },
+    {
+      "drawable": "ic_groww",
+      "label": "Groww",
+      "category": "Finance",
+      "keywords": "mutual funds stocks sip india",
+      "accentHex": "#00D09C",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.nextbillion.groww/com.nextbillion.groww.MainActivity"]
+    },
+    {
+      "drawable": "ic_upstox",
+      "label": "Upstox",
+      "category": "Finance",
+      "keywords": "trading demat stocks india",
+      "accentHex": "#5A298B",
+      "secondaryHex": "#A855F7",
+      "components": ["in.upstox.app/in.upstox.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_binance",
+      "label": "Binance",
+      "category": "Finance",
+      "keywords": "crypto bitcoin exchange",
+      "accentHex": "#F3BA2F",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.binance.dev/com.binance.dev.LauncherActivity"]
+    },
+    {
+      "drawable": "ic_coinbase",
+      "label": "Coinbase",
+      "category": "Finance",
+      "keywords": "crypto wallet bitcoin eth",
+      "accentHex": "#0052FF",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.coinbase.android/com.coinbase.android.MainActivity"]
+    },
+    {
+      "drawable": "ic_splitwise",
+      "label": "Splitwise",
+      "category": "Finance",
+      "keywords": "expenses split group bills",
+      "accentHex": "#1CC29F",
+      "secondaryHex": "#34D399",
+      "components": ["com.Splitwise.SplitwiseMobile/com.Splitwise.SplitwiseMobile.MainActivity"]
+    },
+    {
+      "drawable": "ic_piggybank",
+      "label": "Money Manager",
+      "category": "Finance",
+      "keywords": "budget money savings vault coin expense",
+      "accentHex": "#FBBF24",
+      "secondaryHex": "#F59E0B",
+      "components": ["com.realbyteapps.moneymanagerfree/com.realbyteapps.moneymanagerfree.MainActivity"]
+    },
+    {
+      "drawable": "ic_uber",
+      "label": "Uber",
+      "category": "Travel",
+      "keywords": "cab taxi ride share trip",
+      "accentHex": "#334155",
+      "secondaryHex": "#64748B",
+      "components": ["com.ubercab/com.ubercab.presidio.app.core.root.RootActivity"]
+    },
+    {
+      "drawable": "ic_ola",
+      "label": "Ola",
+      "category": "Travel",
+      "keywords": "cab auto taxi india ride",
+      "accentHex": "#A4C639",
+      "secondaryHex": "#22C55E",
+      "components": ["com.olacabs.customer/com.olacabs.customer.ui.SplashActivity"]
+    },
+    {
+      "drawable": "ic_rapido",
+      "label": "Rapido",
+      "category": "Travel",
+      "keywords": "bike taxi auto india commute",
+      "accentHex": "#F9D815",
+      "secondaryHex": "#F59E0B",
+      "components": ["com.rapido.passenger/com.rapido.passenger.DefaultAlias"]
+    },
+    {
+      "drawable": "ic_lyft",
+      "label": "Lyft",
+      "category": "Travel",
+      "keywords": "rideshare cab pink car",
+      "accentHex": "#FF00BF",
+      "secondaryHex": "#F472B6",
+      "components": ["me.lyft.android/me.lyft.android.ui.MainActivity"]
+    },
+    {
+      "drawable": "ic_grab",
+      "label": "Grab",
+      "category": "Travel",
+      "keywords": "ride food pay southeast asia",
+      "accentHex": "#00B14F",
+      "secondaryHex": "#34D399",
+      "components": ["com.grabtaxi.passenger/com.grab.pax.newface.presentation.newface.NewFace"]
+    },
+    {
+      "drawable": "ic_google_earth",
+      "label": "Google Earth",
+      "category": "Travel",
+      "keywords": "globe 3d satellite map",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#34A853",
+      "components": ["com.google.earth/com.google.earth.EarthActivity"]
+    },
+    {
+      "drawable": "ic_waze",
+      "label": "Waze",
+      "category": "Travel",
+      "keywords": "gps traffic radar navigation",
+      "accentHex": "#33CCFF",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.waze/com.waze.FreeMapAppActivity"]
+    },
+    {
+      "drawable": "ic_moovit",
+      "label": "Moovit",
+      "category": "Travel",
+      "keywords": "bus metro transit schedule",
+      "accentHex": "#FF6400",
+      "secondaryHex": "#FB923C",
+      "components": ["com.tranzmate/com.moovit.app.home.HomeActivity"]
+    },
+    {
+      "drawable": "ic_citymapper",
+      "label": "Citymapper",
+      "category": "Travel",
+      "keywords": "transit metro bus directions",
+      "accentHex": "#2DC937",
+      "secondaryHex": "#10B981",
+      "components": ["com.citymapper.app.release/com.citymapper.app.release.MainActivity"]
+    },
+    {
+      "drawable": "ic_irctc",
+      "label": "IRCTC Rail",
+      "category": "Travel",
+      "keywords": "india train ticket booking",
+      "accentHex": "#213D77",
+      "secondaryHex": "#3B82F6",
+      "components": ["cris.org.in.prs.ima/cris.org.in.ima.activities.IRCTCConnectActivity"]
+    },
+    {
+      "drawable": "ic_where_train",
+      "label": "Train Status",
+      "category": "Travel",
+      "keywords": "live pnr running india rail",
+      "accentHex": "#10B981",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.whereismytrain.android/com.whereismytrain.view.activities.MainPagerActivity"]
+    },
+    {
+      "drawable": "ic_makemytrip",
+      "label": "MakeMyTrip",
+      "category": "Travel",
+      "keywords": "flights hotels india travel",
+      "accentHex": "#E72E2E",
+      "secondaryHex": "#FB7185",
+      "components": ["com.makemytrip/com.mmt.travel.app.home.ui.SplashActivity"]
+    },
+    {
+      "drawable": "ic_goibibo",
+      "label": "Goibibo",
+      "category": "Travel",
+      "keywords": "flights hotels bus booking",
+      "accentHex": "#EC5B24",
+      "secondaryHex": "#FB923C",
+      "components": ["com.goibibo/com.goibibo.common.HomeActivity"]
+    },
+    {
+      "drawable": "ic_booking",
+      "label": "Booking.com",
+      "category": "Travel",
+      "keywords": "hotels stays flights travel",
+      "accentHex": "#003580",
+      "secondaryHex": "#3B82F6",
+      "components": ["com.booking/com.booking.startup.HomeActivity"]
+    },
+    {
+      "drawable": "ic_airbnb",
+      "label": "Airbnb",
+      "category": "Travel",
+      "keywords": "homes stays vacation host",
+      "accentHex": "#FF5A5F",
+      "secondaryHex": "#FB7185",
+      "components": ["com.airbnb.android/com.airbnb.android.feat.homescreen.HomeActivity"]
+    },
+    {
+      "drawable": "ic_expedia",
+      "label": "Expedia",
+      "category": "Travel",
+      "keywords": "flights hotels trip vacation",
+      "accentHex": "#00355F",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.expedia.bookings/com.expedia.bookings.activity.SearchActivity"]
+    },
+    {
+      "drawable": "ic_skyscanner",
+      "label": "Skyscanner",
+      "category": "Travel",
+      "keywords": "cheap flights compare travel",
+      "accentHex": "#0770E3",
+      "secondaryHex": "#38BDF8",
+      "components": ["net.skyscanner.android.main/net.skyscanner.shell.splash.SplashActivity"]
+    },
+    {
+      "drawable": "ic_flightradar",
+      "label": "Flightradar24",
+      "category": "Travel",
+      "keywords": "live flight tracker radar",
+      "accentHex": "#0066B3",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.flightradar24free/com.flightradar24free.MainActivity"]
+    },
+    {
+      "drawable": "ic_tripadvisor",
+      "label": "TripAdvisor",
+      "category": "Travel",
+      "keywords": "reviews restaurants guide",
+      "accentHex": "#34E0A1",
+      "secondaryHex": "#10B981",
+      "components": ["com.tripadvisor.tripadvisor/com.tripadvisor.tripadvisor.TripAdvisorTripActivity"]
+    },
+    {
+      "drawable": "ic_komoot",
+      "label": "komoot",
+      "category": "Travel",
+      "keywords": "hiking cycling trail map",
+      "accentHex": "#6AA127",
+      "secondaryHex": "#84CC16",
+      "components": ["de.komoot.android/de.komoot.android.app.SplashActivity"]
+    },
+    {
+      "drawable": "ic_alltrails",
+      "label": "AllTrails",
+      "category": "Travel",
+      "keywords": "hiking nature trails gps",
+      "accentHex": "#428A13",
+      "secondaryHex": "#22C55E",
+      "components": ["com.alltrails.alltrails/com.alltrails.alltrails.ui.MainActivity"]
+    },
+    {
+      "drawable": "ic_maps",
+      "label": "Maps",
+      "category": "Travel",
+      "keywords": "navigation gps pin directions",
+      "accentHex": "#E03BE0",
+      "secondaryHex": "#8C3DFF",
+      "components": ["com.vivo.map/com.vivo.map.MainActivity"]
+    },
+    {
+      "drawable": "ic_steam",
+      "label": "Steam",
+      "category": "Gaming",
+      "keywords": "pc games store library valve",
+      "accentHex": "#1B2838",
+      "secondaryHex": "#66C0F4",
+      "components": ["com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity"]
+    },
+    {
+      "drawable": "ic_epic",
+      "label": "Epic Games",
+      "category": "Gaming",
+      "keywords": "fortnite store launcher games",
+      "accentHex": "#334155",
+      "secondaryHex": "#64748B",
+      "components": ["com.epicgames.portal/com.epicgames.portal.MainActivity"]
+    },
+    {
+      "drawable": "ic_xbox",
+      "label": "Xbox",
+      "category": "Gaming",
+      "keywords": "microsoft game pass console",
+      "accentHex": "#107C10",
+      "secondaryHex": "#22C55E",
+      "components": ["com.microsoft.xboxone.smartglass/com.microsoft.xle.app.activity.MainActivity"]
+    },
+    {
+      "drawable": "ic_playstation",
+      "label": "PlayStation",
+      "category": "Gaming",
+      "keywords": "sony ps5 console remote",
+      "accentHex": "#003791",
+      "secondaryHex": "#3B82F6",
+      "components": ["com.scee.psxandroid/com.scee.psxandroid.activity.TopActivity"]
+    },
+    {
+      "drawable": "ic_nintendo",
+      "label": "Nintendo",
+      "category": "Gaming",
+      "keywords": "switch mario gaming online",
+      "accentHex": "#E60012",
+      "secondaryHex": "#FB7185",
+      "components": ["com.nintendo.znca/com.nintendo.znca.MainActivity"]
+    },
+    {
+      "drawable": "ic_bgmi",
+      "label": "BGMI",
+      "category": "Gaming",
+      "keywords": "pubg battle royale fps game",
+      "accentHex": "#F59E0B",
+      "secondaryHex": "#F97316",
+      "components": ["com.pubg.imobile/com.epicgames.ue4.SplashActivity"]
+    },
+    {
+      "drawable": "ic_codm",
+      "label": "COD Mobile",
+      "category": "Gaming",
+      "keywords": "call of duty shooter fps",
+      "accentHex": "#475569",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.activision.callofduty.shooter/com.tencent.tmgp.cod.CODMainActivity"]
+    },
+    {
+      "drawable": "ic_freefire",
+      "label": "Free Fire",
+      "category": "Gaming",
+      "keywords": "garena battle royale game",
+      "accentHex": "#FF5722",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.dts.freefiremax/com.dts.freefireth.FFMainActivity"]
+    },
+    {
+      "drawable": "ic_genshin",
+      "label": "Genshin Impact",
+      "category": "Gaming",
+      "keywords": "rpg anime open world",
+      "accentHex": "#6366F1",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.miHoYo.GenshinImpact/com.miHoYo.GetMobileInfo.MainActivity"]
+    },
+    {
+      "drawable": "ic_honkai",
+      "label": "Star Rail",
+      "category": "Gaming",
+      "keywords": "honkai rpg sci-fi space",
+      "accentHex": "#4F46E5",
+      "secondaryHex": "#C084FC",
+      "components": ["com.HoYoverse.hkrpgoversea/com.miHoYo.ComboSDK.UnityPlayerActivity"]
+    },
+    {
+      "drawable": "ic_minecraft",
+      "label": "Minecraft",
+      "category": "Gaming",
+      "keywords": "blocks sandbox craft survival",
+      "accentHex": "#52A535",
+      "secondaryHex": "#84CC16",
+      "components": ["com.mojang.minecraftpe/com.mojang.minecraftpe.MainActivity"]
+    },
+    {
+      "drawable": "ic_roblox",
+      "label": "Roblox",
+      "category": "Gaming",
+      "keywords": "games avatar metaverse",
+      "accentHex": "#334155",
+      "secondaryHex": "#94A3B8",
+      "components": ["com.roblox.client/com.roblox.client.startup.ActivitySplash"]
+    },
+    {
+      "drawable": "ic_clash_clans",
+      "label": "Clash of Clans",
+      "category": "Gaming",
+      "keywords": "strategy supercell village",
+      "accentHex": "#FBBF24",
+      "secondaryHex": "#F97316",
+      "components": ["com.supercell.clashofclans/com.supercell.titan.GameApp"]
+    },
+    {
+      "drawable": "ic_clash_royale",
+      "label": "Clash Royale",
+      "category": "Gaming",
+      "keywords": "cards arena supercell",
+      "accentHex": "#2563EB",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.supercell.clashroyale/com.supercell.titan.GameApp"]
+    },
+    {
+      "drawable": "ic_brawl_stars",
+      "label": "Brawl Stars",
+      "category": "Gaming",
+      "keywords": "supercell action multiplayer",
+      "accentHex": "#F59E0B",
+      "secondaryHex": "#EF4444",
+      "components": ["com.supercell.brawlstars/com.supercell.titan.GameApp"]
+    },
+    {
+      "drawable": "ic_chess",
+      "label": "Chess.com",
+      "category": "Gaming",
+      "keywords": "chess board strategy puzzles",
+      "accentHex": "#769656",
+      "secondaryHex": "#84CC16",
+      "components": ["com.chess/com.chess.splash.SplashActivity"]
+    },
+    {
+      "drawable": "ic_lichess",
+      "label": "lichess",
+      "category": "Gaming",
+      "keywords": "open source chess free",
+      "accentHex": "#475569",
+      "secondaryHex": "#94A3B8",
+      "components": ["org.lichess.mobileapp/org.lichess.mobileapp.MainActivity"]
+    },
+    {
+      "drawable": "ic_among_us",
+      "label": "Among Us",
+      "category": "Gaming",
+      "keywords": "social deduction space game",
+      "accentHex": "#EF4444",
+      "secondaryHex": "#FB7185",
+      "components": ["com.innersloth.spacemafia/com.innersloth.spacemafia.EosUnityPlayerActivity"]
+    },
+    {
+      "drawable": "ic_subway",
+      "label": "Subway Surfers",
+      "category": "Gaming",
+      "keywords": "runner arcade coins train",
+      "accentHex": "#06B6D4",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.kiloo.subwaysurf/com.sybogames.chili.multidex.ChiliMultidexSupportActivity"]
+    },
+    {
+      "drawable": "ic_temple_run",
+      "label": "Temple Run",
+      "category": "Gaming",
+      "keywords": "runner jungle game",
+      "accentHex": "#D97706",
+      "secondaryHex": "#F59E0B",
+      "components": ["com.imangi.templerun2/com.imangi.templerun2.MainActivity"]
+    },
+    {
+      "drawable": "ic_candy_crush",
+      "label": "Candy Crush",
+      "category": "Gaming",
+      "keywords": "puzzle match3 king sweet",
+      "accentHex": "#F472B6",
+      "secondaryHex": "#FB923C",
+      "components": ["com.king.candycrushsaga/com.king.candycrushsaga.CandyCrushSagaActivity"]
+    },
+    {
+      "drawable": "ic_pokemon_go",
+      "label": "Pokémon GO",
+      "category": "Gaming",
+      "keywords": "ar game catch monsters map",
+      "accentHex": "#EF4444",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.nianticlabs.pokemongo/com.nianticproject.holoholo.libholoholo.unity.UnityMainActivity"]
+    },
+    {
+      "drawable": "ic_asphalt",
+      "label": "Asphalt Legends",
+      "category": "Gaming",
+      "keywords": "racing cars drift speed",
+      "accentHex": "#EC4899",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.gameloft.android.ANMP.GloftA9HM/com.gameloft.android.ANMP.GloftA9HM.MainActivity"]
+    },
+    {
+      "drawable": "ic_gamepad",
+      "label": "Game Space",
+      "category": "Gaming",
+      "keywords": "vivo game mode turbo launcher",
+      "accentHex": "#EC4899",
+      "secondaryHex": "#8B5CF6",
+      "components": ["com.vivo.gamecube/com.vivo.gamecube.MainActivity"]
+    },
+    {
+      "drawable": "ic_bitwarden",
+      "label": "Bitwarden",
+      "category": "Security",
+      "keywords": "password manager vault oss",
+      "accentHex": "#175DDC",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.x8bit.bitwarden/com.bitwarden.android.MainActivity"]
+    },
+    {
+      "drawable": "ic_1password",
+      "label": "1Password",
+      "category": "Security",
+      "keywords": "password vault passkey safe",
+      "accentHex": "#0572EC",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.onepassword.android/com.onepassword.android.MainActivity"]
+    },
+    {
+      "drawable": "ic_keepassdx",
+      "label": "KeePassDX",
+      "category": "Security",
+      "keywords": "offline password database",
+      "accentHex": "#10B981",
+      "secondaryHex": "#34D399",
+      "components": ["com.kunzisoft.keepass.free/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity"]
+    },
+    {
+      "drawable": "ic_lastpass",
+      "label": "LastPass",
+      "category": "Security",
+      "keywords": "password manager autofill",
+      "accentHex": "#D32D27",
+      "secondaryHex": "#FB7185",
+      "components": ["com.lastpass.lpandroid/com.lastpass.lpandroid.activity.LoginActivity"]
+    },
+    {
+      "drawable": "ic_dashlane",
+      "label": "Dashlane",
+      "category": "Security",
+      "keywords": "password vault dark web",
+      "accentHex": "#0E353D",
+      "secondaryHex": "#14B8A6",
+      "components": ["com.dashlane/com.dashlane.MainActivity"]
+    },
+    {
+      "drawable": "ic_authy",
+      "label": "Authy",
+      "category": "Security",
+      "keywords": "2fa totp twilio otp token",
+      "accentHex": "#EC1C24",
+      "secondaryHex": "#FB7185",
+      "components": ["com.authy.authy/com.authy.authy.activities.InitializationActivity"]
+    },
+    {
+      "drawable": "ic_aegis",
+      "label": "Aegis 2FA",
+      "category": "Security",
+      "keywords": "totp authenticator oss encrypted",
+      "accentHex": "#1976D2",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity"]
+    },
+    {
+      "drawable": "ic_proton_vpn",
+      "label": "Proton VPN",
+      "category": "Security",
+      "keywords": "vpn privacy encrypted tunnel",
+      "accentHex": "#6D4AFF",
+      "secondaryHex": "#22C55E",
+      "components": ["ch.protonvpn.android/ch.protonvpn.android.ui.login.SplashActivity"]
+    },
+    {
+      "drawable": "ic_wireguard",
+      "label": "WireGuard",
+      "category": "Security",
+      "keywords": "vpn kernel fast tunnel oss",
+      "accentHex": "#88171A",
+      "secondaryHex": "#F43F5E",
+      "components": ["com.wireguard.android/com.wireguard.android.activity.MainActivity"]
+    },
+    {
+      "drawable": "ic_nordvpn",
+      "label": "NordVPN",
+      "category": "Security",
+      "keywords": "vpn privacy secure tunnel",
+      "accentHex": "#4687FF",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.nordvpn.android/com.nordvpn.android.MainActivity"]
+    },
+    {
+      "drawable": "ic_expressvpn",
+      "label": "ExpressVPN",
+      "category": "Security",
+      "keywords": "vpn fast privacy global",
+      "accentHex": "#DA3940",
+      "secondaryHex": "#FB7185",
+      "components": ["com.expressvpn.vpn/com.expressvpn.vpn.ui.HomeActivity"]
+    },
+    {
+      "drawable": "ic_mullvad",
+      "label": "Mullvad VPN",
+      "category": "Security",
+      "keywords": "anonymous vpn privacy",
+      "accentHex": "#294D73",
+      "secondaryHex": "#FBBF24",
+      "components": ["net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.ui.MainActivity"]
+    },
+    {
+      "drawable": "ic_surfshark",
+      "label": "Surfshark",
+      "category": "Security",
+      "keywords": "vpn privacy unlimited",
+      "accentHex": "#178A9E",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.surfshark.vpnclient.android/com.surfshark.vpnclient.android.app.feature.main.MainActivity"]
+    },
+    {
+      "drawable": "ic_tailscale",
+      "label": "Tailscale",
+      "category": "Security",
+      "keywords": "mesh vpn wireguard network",
+      "accentHex": "#334155",
+      "secondaryHex": "#6366F1",
+      "components": ["com.tailscale.ipn/com.tailscale.ipn.MainActivity"]
+    },
+    {
+      "drawable": "ic_cloudflare",
+      "label": "1.1.1.1",
+      "category": "Security",
+      "keywords": "warp dns privacy cloudflare",
+      "accentHex": "#F6821F",
+      "secondaryHex": "#FB7185",
+      "components": ["com.cloudflare.onedotonedotonedotone/com.cloudflare.app.presentation.main.SplashActivity"]
+    },
+    {
+      "drawable": "ic_malwarebytes",
+      "label": "Malwarebytes",
+      "category": "Security",
+      "keywords": "antivirus malware protection",
+      "accentHex": "#0C479D",
+      "secondaryHex": "#38BDF8",
+      "components": ["org.malwarebytes.antimalware/org.malwarebytes.antimalware.activity.MainActivity"]
+    },
+    {
+      "drawable": "ic_bitdefender",
+      "label": "Bitdefender",
+      "category": "Security",
+      "keywords": "antivirus security scan",
+      "accentHex": "#ED1C24",
+      "secondaryHex": "#F43F5E",
+      "components": ["com.bitdefender.security/com.bitdefender.security.MainActivity"]
+    },
+    {
+      "drawable": "ic_norton",
+      "label": "Norton 360",
+      "category": "Security",
+      "keywords": "antivirus vpn identity",
+      "accentHex": "#FFCC00",
+      "secondaryHex": "#F59E0B",
+      "components": ["com.symantec.mobilesecurity/com.symantec.mobilesecurity.ui.StartScreen"]
+    },
+    {
+      "drawable": "ic_kaspersky",
+      "label": "Kaspersky",
+      "category": "Security",
+      "keywords": "antivirus security safe",
+      "accentHex": "#006D5C",
+      "secondaryHex": "#10B981",
+      "components": ["com.kms.free/com.kms.free.MainActivity"]
+    },
+    {
+      "drawable": "ic_avast",
+      "label": "Avast",
+      "category": "Security",
+      "keywords": "antivirus wifi shield",
+      "accentHex": "#FF7800",
+      "secondaryHex": "#FB923C",
+      "components": ["com.avast.android.mobilesecurity/com.avast.android.mobilesecurity.app.home.HomeActivity"]
+    },
+    {
+      "drawable": "ic_find_device",
+      "label": "Find Hub",
+      "category": "Security",
+      "keywords": "locate lost phone tracker",
+      "accentHex": "#10B981",
+      "secondaryHex": "#3B82F6",
+      "components": ["com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity"]
+    },
+    {
+      "drawable": "ic_private_space",
+      "label": "App Lock",
+      "category": "Security",
+      "keywords": "privacy lock fingerprint hide",
+      "accentHex": "#4F46E5",
+      "secondaryHex": "#A855F7",
+      "components": ["com.android.settings/com.android.settings.privacy.PrivacyDashboardActivity"]
+    },
+    {
+      "drawable": "ic_firefox",
+      "label": "Firefox",
+      "category": "Utility",
+      "keywords": "mozilla browser web privacy",
+      "accentHex": "#FF7139",
+      "secondaryHex": "#9059FF",
+      "components": ["org.mozilla.firefox/org.mozilla.firefox.App"]
+    },
+    {
+      "drawable": "ic_brave",
+      "label": "Brave",
+      "category": "Utility",
+      "keywords": "browser adblock privacy crypto",
+      "accentHex": "#FB542B",
+      "secondaryHex": "#F97316",
+      "components": ["com.brave.browser/com.google.android.apps.chrome.Main"]
+    },
+    {
+      "drawable": "ic_opera",
+      "label": "Opera",
+      "category": "Utility",
+      "keywords": "browser vpn speed dial",
+      "accentHex": "#FF1B2D",
+      "secondaryHex": "#FB7185",
+      "components": ["com.opera.browser/com.opera.Opera"]
+    },
+    {
+      "drawable": "ic_edge",
+      "label": "Edge",
+      "category": "Utility",
+      "keywords": "microsoft browser ai copilot",
+      "accentHex": "#0078D4",
+      "secondaryHex": "#22C55E",
+      "components": ["com.microsoft.emmx/com.microsoft.ruby.Main"]
+    },
+    {
+      "drawable": "ic_duckduckgo",
+      "label": "DuckDuckGo",
+      "category": "Utility",
+      "keywords": "private search browser",
+      "accentHex": "#DE5833",
+      "secondaryHex": "#FB923C",
+      "components": ["com.duckduckgo.mobile.android/com.duckduckgo.app.browser.BrowserActivity"]
+    },
+    {
+      "drawable": "ic_vivaldi",
+      "label": "Vivaldi",
+      "category": "Utility",
+      "keywords": "power browser tabs customize",
+      "accentHex": "#EF3939",
+      "secondaryHex": "#FB7185",
+      "components": ["com.vivaldi.browser/com.google.android.apps.chrome.Main"]
+    },
+    {
+      "drawable": "ic_samsung_net",
+      "label": "Samsung Internet",
+      "category": "Utility",
+      "keywords": "browser web adblock dark",
+      "accentHex": "#6741D9",
+      "secondaryHex": "#8B5CF6",
+      "components": ["com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity"]
+    },
+    {
+      "drawable": "ic_tor",
+      "label": "Tor Browser",
+      "category": "Utility",
+      "keywords": "onion privacy anonymous web",
+      "accentHex": "#7D4698",
+      "secondaryHex": "#C084FC",
+      "components": ["org.torproject.torbrowser/org.torproject.torbrowser.App"]
+    },
+    {
+      "drawable": "ic_solid_explorer",
+      "label": "Solid Explorer",
+      "category": "Utility",
+      "keywords": "dual pane file manager ftp",
+      "accentHex": "#3B82F6",
+      "secondaryHex": "#0EA5E9",
+      "components": ["pl.solidexplorer2/pl.solidexplorer.SolidExplorer"]
+    },
+    {
+      "drawable": "ic_mixplorer",
+      "label": "MiXplorer",
+      "category": "Utility",
+      "keywords": "file manager archive root",
+      "accentHex": "#FF9800",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.mixplorer/com.mixplorer.activities.BrowseActivity"]
+    },
+    {
+      "drawable": "ic_zarchiver",
+      "label": "ZArchiver",
+      "category": "Utility",
+      "keywords": "zip rar 7z extract archive",
+      "accentHex": "#2196F3",
+      "secondaryHex": "#10B981",
+      "components": ["ru.zdevs.zarchiver/ru.zdevs.zarchiver.ZArchiver"]
+    },
+    {
+      "drawable": "ic_rar",
+      "label": "RAR",
+      "category": "Utility",
+      "keywords": "winrar extract zip archive",
+      "accentHex": "#8B5CF6",
+      "secondaryHex": "#3B82F6",
+      "components": ["com.rarlab.rar/com.rarlab.rar.MainActivity"]
+    },
+    {
+      "drawable": "ic_sdmaid",
+      "label": "SD Maid SE",
+      "category": "Utility",
+      "keywords": "cleaner storage junk system",
+      "accentHex": "#0EA5E9",
+      "secondaryHex": "#38BDF8",
+      "components": ["eu.darken.sdmse/eu.darken.sdmse.main.ui.MainActivity"]
+    },
+    {
+      "drawable": "ic_diskusage",
+      "label": "DiskUsage",
+      "category": "Utility",
+      "keywords": "storage analyzer space map",
+      "accentHex": "#14B8A6",
+      "secondaryHex": "#34D399",
+      "components": ["com.google.android.diskusage/com.google.android.diskusage.SelectActivity"]
+    },
+    {
+      "drawable": "ic_cpuz",
+      "label": "CPU-Z",
+      "category": "Utility",
+      "keywords": "hardware soc sensors specs",
+      "accentHex": "#8B5CF6",
+      "secondaryHex": "#6366F1",
+      "components": ["com.cpuid.cpu_z/com.cpuid.cpu_z.MainActivity"]
+    },
+    {
+      "drawable": "ic_speedtest",
+      "label": "Speedtest",
+      "category": "Utility",
+      "keywords": "ookla internet mbps ping",
+      "accentHex": "#141526",
+      "secondaryHex": "#26C6DA",
+      "components": ["org.zwanoo.android.speedtest/com.ookla.mobile4.screens.main.MainActivity"]
+    },
+    {
+      "drawable": "ic_net_analyzer",
+      "label": "Net Analyzer",
+      "category": "Utility",
+      "keywords": "wifi scanner lan ping",
+      "accentHex": "#06B6D4",
+      "secondaryHex": "#3B82F6",
+      "components": ["net.techet.netanalyzerlite.an/net.techet.netanalyzerlite.an.MainActivity"]
+    },
+    {
+      "drawable": "ic_shizuku",
+      "label": "Shizuku",
+      "category": "Utility",
+      "keywords": "adb api system permissions",
+      "accentHex": "#3F51B5",
+      "secondaryHex": "#60A5FA",
+      "components": ["moe.shizuku.privileged.api/moe.shizuku.manager.MainActivity"]
+    },
+    {
+      "drawable": "ic_tasker",
+      "label": "Tasker",
+      "category": "Utility",
+      "keywords": "automation scripts routines",
+      "accentHex": "#F59E0B",
+      "secondaryHex": "#3B82F6",
+      "components": ["net.dinglisch.android.taskerm/net.dinglisch.android.taskerm.Tasker"]
+    },
+    {
+      "drawable": "ic_macrodroid",
+      "label": "MacroDroid",
+      "category": "Utility",
+      "keywords": "automation triggers actions",
+      "accentHex": "#22C55E",
+      "secondaryHex": "#0EA5E9",
+      "components": ["com.arlosoft.macrodroid/com.arlosoft.macrodroid.homescreen.NewHomeScreenActivity"]
+    },
+    {
+      "drawable": "ic_gboard",
+      "label": "Gboard",
+      "category": "Utility",
+      "keywords": "google keyboard typing emoji",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#34A853",
+      "components": ["com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.latin.preference.SettingsActivity"]
+    },
+    {
+      "drawable": "ic_swiftkey",
+      "label": "SwiftKey",
+      "category": "Utility",
+      "keywords": "microsoft keyboard swipe ai",
+      "accentHex": "#00A4EF",
+      "secondaryHex": "#6366F1",
+      "components": ["com.touchtype.swiftkey/com.touchtype.LauncherActivity"]
+    },
+    {
+      "drawable": "ic_accuweather",
+      "label": "AccuWeather",
+      "category": "Utility",
+      "keywords": "forecast radar storm alert",
+      "accentHex": "#F05514",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.accuweather.android/com.accuweather.android.MainActivity"]
+    },
+    {
+      "drawable": "ic_qr_scanner",
+      "label": "QR Scanner",
+      "category": "Utility",
+      "keywords": "barcode qr code reader",
+      "accentHex": "#0EA5E9",
+      "secondaryHex": "#6366F1",
+      "components": ["com.gamma.scan/com.gamma.barcodeapp.ui.BarcodeCaptureActivity"]
+    }
+  ]
+}
