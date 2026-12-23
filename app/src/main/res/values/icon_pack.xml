@@ -392,6 +392,19 @@
         <item>ic_orion_store</item>
         <item>ic_banza</item>
         <item>ic_save8</item>
+        <item>ic_glassicon</item>
+        <item>ic_facet</item>
+        <item>ic_firebase_studio</item>
+        <item>ic_glassy_widgets</item>
+        <item>ic_google_cloud_docs</item>
+        <item>ic_maven</item>
+        <item>ic_moonshine</item>
+        <item>ic_oditly</item>
+        <item>ic_renkin</item>
+        <item>ic_renkin_pack</item>
+        <item>ic_renkin_pack_alt</item>
+        <item>ic_simple_view</item>
+        <item>ic_skymute</item>
     </string-array>
 
     <string-array name="icon_filters" translatable="false">

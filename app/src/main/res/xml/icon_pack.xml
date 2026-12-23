@@ -37,6 +37,7 @@
     <item drawable="ic_vivo_lock" />
     <item drawable="ic_vivo_health" />
     <item drawable="ic_vivo_feedback" />
+    <item drawable="ic_simple_view" />
     <category title="Communication" />
     <item drawable="ic_whatsapp" />
     <item drawable="ic_whatsapp_business" />
@@ -129,6 +130,8 @@
     <item drawable="ic_ai_studio" />
     <item drawable="ic_edge_gallery" />
     <item drawable="ic_firebase" />
+    <item drawable="ic_firebase_studio" />
+    <item drawable="ic_google_cloud_docs" />
     <category title="Productivity" />
     <item drawable="ic_notion" />
     <item drawable="ic_obsidian" />
@@ -168,6 +171,8 @@
     <item drawable="ic_replit" />
     <item drawable="ic_termux_api" />
     <item drawable="ic_termux_x11" />
+    <item drawable="ic_maven" />
+    <item drawable="ic_oditly" />
     <category title="Entertainment" />
     <item drawable="ic_spotify" />
     <item drawable="ic_apple_music" />
@@ -405,4 +410,12 @@
     <item drawable="ic_adaptive_theme" />
     <item drawable="ic_frost_files" />
     <item drawable="ic_orion_store" />
+    <item drawable="ic_glassicon" />
+    <item drawable="ic_facet" />
+    <item drawable="ic_glassy_widgets" />
+    <item drawable="ic_moonshine" />
+    <item drawable="ic_renkin" />
+    <item drawable="ic_renkin_pack" />
+    <item drawable="ic_renkin_pack_alt" />
+    <item drawable="ic_skymute" />
 </resources>

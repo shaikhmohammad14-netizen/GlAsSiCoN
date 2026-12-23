@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <appmap>
     <item class="com.android.dialer.main.impl.MainActivity" name="ic_phone" />
+    <item class="com.android.dialer.DialtactsActivity" name="ic_phone" />
     <item class="com.google.android.dialer.extensions.GoogleDialtactsActivity" name="ic_phone" />
     <item class="com.android.contacts.activities.DialtactsActivity" name="ic_phone" />
     <item class="com.android.contacts.activities.TwelveKeyDialer" name="ic_phone" />
+    <item class="com.android.dialer.DialtactsActivity" name="ic_phone" />
+    <item class="com.vivo.dialer.DialtactsActivity" name="ic_phone" />
+    <item class="com.android.contacts.DialtactsActivity" name="ic_phone" />
     <item class="com.vivo.dialer.DialerActivity" name="ic_phone" />
+    <item class="com.vivo.dialer.MainActivity" name="ic_phone" />
     <item class="com.samsung.android.dialer.DialtactsActivity" name="ic_phone" />
     <item class="com.android.mms.ui.ConversationList" name="ic_messages" />
     <item class="com.google.android.apps.messaging.ui.ConversationListActivity" name="ic_messages" />
     <item class="com.vivo.mms.ui.ConversationList" name="ic_messages" />
     <item class="com.android.contacts.activities.PeopleActivity" name="ic_contacts" />
+    <item class="com.android.contacts.DialtactsContactsEntryActivity" name="ic_contacts" />
+    <item class="com.vivo.contacts.activities.PeopleActivity" name="ic_contacts" />
+    <item class="com.android.contacts.activities.ContactsActivity" name="ic_contacts" />
     <item class="com.android.contacts.activities.PeopleActivity" name="ic_contacts" />
     <item class="com.android.settings.Settings" name="ic_settings" />
     <item class="com.android.settings.homepage.SettingsHomepageActivity" name="ic_settings" />
@@ -71,6 +79,7 @@
     <item class="com.iqoo.secure.MainGuideActivity" name="ic_vivo_manager" />
     <item class="com.iqoo.secure.SplashActivity" name="ic_vivo_manager" />
     <item class="com.iqoo.secure.ui.phoneoptimize.PhoneOptimizeActivity" name="ic_vivo_manager" />
+    <item class="com.iqoo.secure.safeguard.SafeGuardActivity" name="ic_vivo_manager" />
     <item class="com.vivo.imanager.MainActivity" name="ic_vivo_manager" />
     <item class="com.bbk.theme.Theme" name="ic_vivo_themes" />
     <item class="com.bbk.theme.main.ThemeMainActivity" name="ic_vivo_themes" />
@@ -120,6 +129,11 @@
     <item class="com.facebook.katana.LoginActivity" name="ic_facebook" />
     <item class="com.facebook.lite.MainActivity" name="ic_facebook_lite" />
     <item class="com.twitter.android.StartActivity" name="ic_x" />
+    <item class="com.twitter.android.Default" name="ic_x" />
+    <item class="com.twitter.android.LoginActivity" name="ic_x" />
+    <item class="com.twitter.app.main.MainActivity" name="ic_x" />
+    <item class="com.twitter.android.MainActivity" name="ic_x" />
+    <item class="com.x.android.StartActivity" name="ic_x" />
     <item class="com.ss.android.ugc.aweme.splash.SplashActivity" name="ic_tiktok" />
     <item class="com.snapchat.android.LandingPageActivity" name="ic_snapchat" />
     <item class="com.reddit.frontpage.StartActivity" name="ic_reddit" />
@@ -163,6 +177,9 @@
     <item class="com.google.android.apps.chromecast.app.DiscoveryActivity" name="ic_google_home" />
     <item class="com.google.android.apps.wallet.main.MainActivity" name="ic_google_wallet" />
     <item class="com.google.android.apps.nbu.paisa.user.launcher.LauncherActivity" name="ic_google_pay" />
+    <item class="com.google.nbu.paisa.flutter.gpay.app.LauncherActivity" name="ic_google_pay" />
+    <item class="com.google.nbu.paisa.flutter.gpay.app.MainActivity" name="ic_google_pay" />
+    <item class="com.google.android.apps.nbu.paisa.user.MainActivity" name="ic_google_pay" />
     <item class="com.android.vending.AssetBrowserActivity" name="ic_play_store" />
     <item class="com.google.android.gms.games.ui.destination.main.MainActivity" name="ic_play_games" />
     <item class="com.google.android.apps.books.app.BooksActivity" name="ic_play_books" />
@@ -394,6 +411,9 @@
     <item class="com.android.browser.BrowserActivity" name="ic_vivo_browser" />
     <item class="com.vivo.appstore.ui.MainTabActivity" name="ic_vivo_appstore" />
     <item class="com.vivo.appstore.MainActivity" name="ic_vivo_appstore" />
+    <item class="com.vivo.appstore.activity.MainActivity" name="ic_vivo_appstore" />
+    <item class="com.vivo.appstore.SplashActivity" name="ic_vivo_appstore" />
+    <item class="com.bbk.appstore.ui.MainTabActivity" name="ic_vivo_appstore" />
     <item class="com.bbk.appstore.ui.MainTabActivity" name="ic_vivo_appstore" />
     <item class="com.android.VideoPlayer.VideoPlayer" name="ic_vivo_video" />
     <item class="com.android.VideoPlayer.MainActivity" name="ic_vivo_video" />
@@ -403,12 +423,16 @@
     <item class="com.vivo.space.MainActivity" name="ic_vivo_store" />
     <item class="com.vivo.game.ui.MainActivity" name="ic_vivo_gamecenter" />
     <item class="com.vivo.game.MainActivity" name="ic_vivo_gamecenter" />
+    <item class="com.vivo.game.ui.SplashActivity" name="ic_vivo_gamecenter" />
+    <item class="com.vivo.game.ui.LogoActivity" name="ic_vivo_gamecenter" />
     <item class="com.vivo.gamecenter.MainActivity" name="ic_vivo_gamecenter" />
     <item class="com.vivo.lockscreen.LockScreenActivity" name="ic_vivo_lock" />
     <item class="com.bbk.lockscreen.MainActivity" name="ic_vivo_lock" />
     <item class="com.android.keyguard.LockActivity" name="ic_vivo_lock" />
     <item class="com.vivo.health.MainActivity" name="ic_vivo_health" />
     <item class="com.vivo.health.ui.MainActivity" name="ic_vivo_health" />
+    <item class="com.vivo.health.splash.SplashActivity" name="ic_vivo_health" />
+    <item class="com.vivo.health.home.HomeActivity" name="ic_vivo_health" />
     <item class="com.vivo.feedback.MainActivity" name="ic_vivo_feedback" />
     <item class="com.bbk.iqoo.feedback.MainActivity" name="ic_vivo_feedback" />
     <item class="com.vivo.smartremote.MainActivity" name="ic_smart_remote" />
@@ -431,13 +455,19 @@
     <item class="com.jio.myjio.dashboard.activities.DashboardActivity" name="ic_myjio" />
     <item class="com.jio.myjio.dashboard.SplashActivity" name="ic_myjio" />
     <item class="com.jio.finance.MainActivity" name="ic_jio_finance" />
+    <item class="com.jio.finance.SplashActivity" name="ic_jio_finance" />
     <item class="com.jio.jfs.MainActivity" name="ic_jio_finance" />
+    <item class="com.jio.jfs.app.MainActivity" name="ic_jio_finance" />
+    <item class="com.jiopay.consumer.MainActivity" name="ic_jio_finance" />
     <item class="in.gov.uidai.mAadhaarPlus.MainActivity" name="ic_aadhaar" />
     <item class="in.gov.umang.negd.g2c.MainActivity" name="ic_umang" />
     <item class="app.zophop.ui.activities.HomeActivity" name="ic_chalo" />
     <item class="app.zophop.MainActivity" name="ic_chalo" />
     <item class="com.mobond.mindicator.ui.HomeActivity" name="ic_mindicator" />
     <item class="com.mobond.mindicator.MainActivity" name="ic_mindicator" />
+    <item class="com.mobond.mindicator.ui.MulticityMainActivity" name="ic_mindicator" />
+    <item class="com.mobond.mindicator.ui.SplashActivity" name="ic_mindicator" />
+    <item class="com.mobond.mindicator3.MainActivity" name="ic_mindicator" />
     <item class="org.cris.aikyam.MainActivity" name="ic_railone" />
     <item class="in.gov.indianrail.railone.MainActivity" name="ic_railone" />
     <item class="com.theporter.android.customerapp.MainActivity" name="ic_porter" />
@@ -450,6 +480,9 @@
     <item class="com.shein.india.MainActivity" name="ic_shein" />
     <item class="indwin.c3.shareapp.MainActivity" name="ic_slice" />
     <item class="com.zee5.MainActivity" name="ic_zee5" />
+    <item class="com.zee5.presentation.splash.SplashActivity" name="ic_zee5" />
+    <item class="com.zee5.splash.SplashActivity" name="ic_zee5" />
+    <item class="com.graymatrix.did.SplashActivity" name="ic_zee5" />
     <item class="com.graymatrix.did.MainActivity" name="ic_zee5" />
     <item class="com.zeelabpharmacy.app.MainActivity" name="ic_zeelab" />
     <item class="com.buyhatke.assistant.MainActivity" name="ic_buyhatke" />
@@ -460,6 +493,10 @@
     <item class="com.benefitsyou.app.MainActivity" name="ic_benefitsyou" />
     <item class="com.toing.app.MainActivity" name="ic_toing" />
     <item class="com.utorrent.client.Main" name="ic_utorrent" />
+    <item class="com.utorrent.client.MainActivity" name="ic_utorrent" />
+    <item class="com.utorrent.client.ui.MainActivity" name="ic_utorrent" />
+    <item class="com.utorrent.client.main.MainActivity" name="ic_utorrent" />
+    <item class="com.bittorrent.app.MainActivity" name="ic_utorrent" />
     <item class="com.adobe.scan.android.SplashActivity" name="ic_adobe_scan" />
     <item class="org.chromium.chrome.browser.ChromeTabbedActivity" name="ic_cromite" />
     <item class="org.localsend.localsend_app.MainActivity" name="ic_localsend" />
@@ -471,7 +508,10 @@
     <item class="com.google.android.apps.labs.notebooklm.MainActivity" name="ic_notebook" />
     <item class="com.replit.app.MainActivity" name="ic_replit" />
     <item class="com.termux.api.activities.TermuxAPIMainActivity" name="ic_termux_api" />
+    <item class="com.termux.api.activities.TermuxAPILauncherActivity" name="ic_termux_api" />
+    <item class="com.termux.api.MainActivity" name="ic_termux_api" />
     <item class="com.termux.x11.MainActivity" name="ic_termux_x11" />
+    <item class="com.termux.x11.LoriePreferences" name="ic_termux_x11" />
     <item class="ui.MainActivity" name="ic_blockads" />
     <item class="com.blockads.app.MainActivity" name="ic_blockads" />
     <item class="com.adaptivetheme.app.MainActivity" name="ic_adaptive_theme" />
@@ -485,4 +525,26 @@
     <item class="com.orion.store.MainActivity" name="ic_orion_store" />
     <item class="com.banza.app.MainActivity" name="ic_banza" />
     <item class="com.save8.app.MainActivity" name="ic_save8" />
+    <item class="com.glassicon.pack.MainActivity" name="ic_glassicon" />
+    <item class="com.facet.app.MainActivity" name="ic_facet" />
+    <item class="com.facet.iconpack.MainActivity" name="ic_facet" />
+    <item class="com.google.firebase.studio.MainActivity" name="ic_firebase_studio" />
+    <item class="dev.idx.studio.MainActivity" name="ic_firebase_studio" />
+    <item class="com.glassy.widgets.MainActivity" name="ic_glassy_widgets" />
+    <item class="com.glassywidgets.app.MainActivity" name="ic_glassy_widgets" />
+    <item class="com.google.cloud.docs.MainActivity" name="ic_google_cloud_docs" />
+    <item class="com.maven.app.MainActivity" name="ic_maven" />
+    <item class="nexbit.icons.moonshine.MainActivity" name="ic_moonshine" />
+    <item class="com.moonshine.app.MainActivity" name="ic_moonshine" />
+    <item class="com.oditly.app.MainActivity" name="ic_oditly" />
+    <item class="com.oditly.MainActivity" name="ic_oditly" />
+    <item class="com.renkin.app.MainActivity" name="ic_renkin" />
+    <item class="dev.renkin.app.MainActivity" name="ic_renkin" />
+    <item class="com.renkin.pack.MainActivity" name="ic_renkin_pack" />
+    <item class="com.renkin.iconpack.MainActivity" name="ic_renkin_pack" />
+    <item class="com.renkin.pack.floral.MainActivity" name="ic_renkin_pack_alt" />
+    <item class="com.vivo.simplelauncher.Launcher" name="ic_simple_view" />
+    <item class="com.bbk.simplelauncher.Launcher" name="ic_simple_view" />
+    <item class="com.vivo.easymode.MainActivity" name="ic_simple_view" />
+    <item class="com.skymute.app.MainActivity" name="ic_skymute" />
 </appmap>

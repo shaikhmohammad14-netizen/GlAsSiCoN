@@ -8,15 +8,23 @@
     <ThemePreviewMenu image="ic_launcher" />
     <DockMenuAppIcon selector="drawer" />
     <AppIcon name="com.android.dialer/com.android.dialer.main.impl.MainActivity" image="ic_phone" />
+    <AppIcon name="com.android.dialer/com.android.dialer.DialtactsActivity" image="ic_phone" />
     <AppIcon name="com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity" image="ic_phone" />
     <AppIcon name="com.android.contacts/com.android.contacts.activities.DialtactsActivity" image="ic_phone" />
     <AppIcon name="com.android.contacts/com.android.contacts.activities.TwelveKeyDialer" image="ic_phone" />
+    <AppIcon name="com.android.contacts/com.android.dialer.DialtactsActivity" image="ic_phone" />
+    <AppIcon name="com.android.contacts/com.vivo.dialer.DialtactsActivity" image="ic_phone" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsActivity" image="ic_phone" />
     <AppIcon name="com.vivo.dialer/com.vivo.dialer.DialerActivity" image="ic_phone" />
+    <AppIcon name="com.vivo.dialer/com.vivo.dialer.MainActivity" image="ic_phone" />
     <AppIcon name="com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity" image="ic_phone" />
     <AppIcon name="com.android.mms/com.android.mms.ui.ConversationList" image="ic_messages" />
     <AppIcon name="com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity" image="ic_messages" />
     <AppIcon name="com.vivo.mms/com.vivo.mms.ui.ConversationList" image="ic_messages" />
     <AppIcon name="com.android.contacts/com.android.contacts.activities.PeopleActivity" image="ic_contacts" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity" image="ic_contacts" />
+    <AppIcon name="com.android.contacts/com.vivo.contacts.activities.PeopleActivity" image="ic_contacts" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.ContactsActivity" image="ic_contacts" />
     <AppIcon name="com.google.android.contacts/com.android.contacts.activities.PeopleActivity" image="ic_contacts" />
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />
     <AppIcon name="com.android.settings/com.android.settings.homepage.SettingsHomepageActivity" image="ic_settings" />
@@ -78,6 +86,7 @@
     <AppIcon name="com.iqoo.secure/com.iqoo.secure.MainGuideActivity" image="ic_vivo_manager" />
     <AppIcon name="com.iqoo.secure/com.iqoo.secure.SplashActivity" image="ic_vivo_manager" />
     <AppIcon name="com.iqoo.secure/com.iqoo.secure.ui.phoneoptimize.PhoneOptimizeActivity" image="ic_vivo_manager" />
+    <AppIcon name="com.iqoo.secure/com.iqoo.secure.safeguard.SafeGuardActivity" image="ic_vivo_manager" />
     <AppIcon name="com.vivo.imanager/com.vivo.imanager.MainActivity" image="ic_vivo_manager" />
     <AppIcon name="com.bbk.theme/com.bbk.theme.Theme" image="ic_vivo_themes" />
     <AppIcon name="com.bbk.theme/com.bbk.theme.main.ThemeMainActivity" image="ic_vivo_themes" />
@@ -127,6 +136,11 @@
     <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity" image="ic_facebook" />
     <AppIcon name="com.facebook.lite/com.facebook.lite.MainActivity" image="ic_facebook_lite" />
     <AppIcon name="com.twitter.android/com.twitter.android.StartActivity" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.android.Default" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.android.LoginActivity" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.app.main.MainActivity" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.android.MainActivity" image="ic_x" />
+    <AppIcon name="com.x.android/com.x.android.StartActivity" image="ic_x" />
     <AppIcon name="com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity" image="ic_tiktok" />
     <AppIcon name="com.snapchat.android/com.snapchat.android.LandingPageActivity" image="ic_snapchat" />
     <AppIcon name="com.reddit.frontpage/com.reddit.frontpage.StartActivity" image="ic_reddit" />
@@ -170,6 +184,9 @@
     <AppIcon name="com.google.android.apps.chromecast.app/com.google.android.apps.chromecast.app.DiscoveryActivity" image="ic_google_home" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.main.MainActivity" image="ic_google_wallet" />
     <AppIcon name="com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.launcher.LauncherActivity" image="ic_google_pay" />
+    <AppIcon name="com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.LauncherActivity" image="ic_google_pay" />
+    <AppIcon name="com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.MainActivity" image="ic_google_pay" />
+    <AppIcon name="com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.MainActivity" image="ic_google_pay" />
     <AppIcon name="com.android.vending/com.android.vending.AssetBrowserActivity" image="ic_play_store" />
     <AppIcon name="com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity" image="ic_play_games" />
     <AppIcon name="com.google.android.apps.books/com.google.android.apps.books.app.BooksActivity" image="ic_play_books" />
@@ -401,6 +418,9 @@
     <AppIcon name="com.android.browser/com.android.browser.BrowserActivity" image="ic_vivo_browser" />
     <AppIcon name="com.vivo.appstore/com.vivo.appstore.ui.MainTabActivity" image="ic_vivo_appstore" />
     <AppIcon name="com.vivo.appstore/com.vivo.appstore.MainActivity" image="ic_vivo_appstore" />
+    <AppIcon name="com.vivo.appstore/com.vivo.appstore.activity.MainActivity" image="ic_vivo_appstore" />
+    <AppIcon name="com.vivo.appstore/com.vivo.appstore.SplashActivity" image="ic_vivo_appstore" />
+    <AppIcon name="com.vivo.appstore/com.bbk.appstore.ui.MainTabActivity" image="ic_vivo_appstore" />
     <AppIcon name="com.bbk.appstore/com.bbk.appstore.ui.MainTabActivity" image="ic_vivo_appstore" />
     <AppIcon name="com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer" image="ic_vivo_video" />
     <AppIcon name="com.android.VideoPlayer/com.android.VideoPlayer.MainActivity" image="ic_vivo_video" />
@@ -410,12 +430,16 @@
     <AppIcon name="com.vivo.space/com.vivo.space.MainActivity" image="ic_vivo_store" />
     <AppIcon name="com.vivo.game/com.vivo.game.ui.MainActivity" image="ic_vivo_gamecenter" />
     <AppIcon name="com.vivo.game/com.vivo.game.MainActivity" image="ic_vivo_gamecenter" />
+    <AppIcon name="com.vivo.game/com.vivo.game.ui.SplashActivity" image="ic_vivo_gamecenter" />
+    <AppIcon name="com.vivo.game/com.vivo.game.ui.LogoActivity" image="ic_vivo_gamecenter" />
     <AppIcon name="com.vivo.gamecenter/com.vivo.gamecenter.MainActivity" image="ic_vivo_gamecenter" />
     <AppIcon name="com.vivo.lockscreen/com.vivo.lockscreen.LockScreenActivity" image="ic_vivo_lock" />
     <AppIcon name="com.bbk.lockscreen/com.bbk.lockscreen.MainActivity" image="ic_vivo_lock" />
     <AppIcon name="com.android.keyguard/com.android.keyguard.LockActivity" image="ic_vivo_lock" />
     <AppIcon name="com.vivo.health/com.vivo.health.MainActivity" image="ic_vivo_health" />
     <AppIcon name="com.vivo.health/com.vivo.health.ui.MainActivity" image="ic_vivo_health" />
+    <AppIcon name="com.vivo.health/com.vivo.health.splash.SplashActivity" image="ic_vivo_health" />
+    <AppIcon name="com.vivo.health/com.vivo.health.home.HomeActivity" image="ic_vivo_health" />
     <AppIcon name="com.vivo.feedback/com.vivo.feedback.MainActivity" image="ic_vivo_feedback" />
     <AppIcon name="com.bbk.iqoo.feedback/com.bbk.iqoo.feedback.MainActivity" image="ic_vivo_feedback" />
     <AppIcon name="com.vivo.smartremote/com.vivo.smartremote.MainActivity" image="ic_smart_remote" />
@@ -438,13 +462,19 @@
     <AppIcon name="com.jio.myjio/com.jio.myjio.dashboard.activities.DashboardActivity" image="ic_myjio" />
     <AppIcon name="com.jio.myjio/com.jio.myjio.dashboard.SplashActivity" image="ic_myjio" />
     <AppIcon name="com.jio.finance/com.jio.finance.MainActivity" image="ic_jio_finance" />
+    <AppIcon name="com.jio.finance/com.jio.finance.SplashActivity" image="ic_jio_finance" />
     <AppIcon name="com.jio.jfs/com.jio.jfs.MainActivity" image="ic_jio_finance" />
+    <AppIcon name="com.jio.jfs.app/com.jio.jfs.app.MainActivity" image="ic_jio_finance" />
+    <AppIcon name="com.jiopay.consumer/com.jiopay.consumer.MainActivity" image="ic_jio_finance" />
     <AppIcon name="in.gov.uidai.mAadhaarPlus/in.gov.uidai.mAadhaarPlus.MainActivity" image="ic_aadhaar" />
     <AppIcon name="in.gov.umang.negd.g2c/in.gov.umang.negd.g2c.MainActivity" image="ic_umang" />
     <AppIcon name="app.zophop/app.zophop.ui.activities.HomeActivity" image="ic_chalo" />
     <AppIcon name="app.zophop/app.zophop.MainActivity" image="ic_chalo" />
     <AppIcon name="com.mobond.mindicator/com.mobond.mindicator.ui.HomeActivity" image="ic_mindicator" />
     <AppIcon name="com.mobond.mindicator/com.mobond.mindicator.MainActivity" image="ic_mindicator" />
+    <AppIcon name="com.mobond.mindicator/com.mobond.mindicator.ui.MulticityMainActivity" image="ic_mindicator" />
+    <AppIcon name="com.mobond.mindicator/com.mobond.mindicator.ui.SplashActivity" image="ic_mindicator" />
+    <AppIcon name="com.mobond.mindicator3/com.mobond.mindicator3.MainActivity" image="ic_mindicator" />
     <AppIcon name="org.cris.aikyam/org.cris.aikyam.MainActivity" image="ic_railone" />
     <AppIcon name="in.gov.indianrail.railone/in.gov.indianrail.railone.MainActivity" image="ic_railone" />
     <AppIcon name="com.theporter.android.customerapp/com.theporter.android.customerapp.MainActivity" image="ic_porter" />
@@ -457,6 +487,9 @@
     <AppIcon name="com.shein.india/com.shein.india.MainActivity" image="ic_shein" />
     <AppIcon name="indwin.c3.shareapp/indwin.c3.shareapp.MainActivity" image="ic_slice" />
     <AppIcon name="com.graymatrix.did/com.zee5.MainActivity" image="ic_zee5" />
+    <AppIcon name="com.graymatrix.did/com.zee5.presentation.splash.SplashActivity" image="ic_zee5" />
+    <AppIcon name="com.graymatrix.did/com.zee5.splash.SplashActivity" image="ic_zee5" />
+    <AppIcon name="com.graymatrix.did/com.graymatrix.did.SplashActivity" image="ic_zee5" />
     <AppIcon name="com.graymatrix.did/com.graymatrix.did.MainActivity" image="ic_zee5" />
     <AppIcon name="com.zeelabpharmacy.app/com.zeelabpharmacy.app.MainActivity" image="ic_zeelab" />
     <AppIcon name="com.buyhatke.assistant/com.buyhatke.assistant.MainActivity" image="ic_buyhatke" />
@@ -467,6 +500,10 @@
     <AppIcon name="com.benefitsyou.app/com.benefitsyou.app.MainActivity" image="ic_benefitsyou" />
     <AppIcon name="com.toing.app/com.toing.app.MainActivity" image="ic_toing" />
     <AppIcon name="com.utorrent.client/com.utorrent.client.Main" image="ic_utorrent" />
+    <AppIcon name="com.utorrent.client/com.utorrent.client.MainActivity" image="ic_utorrent" />
+    <AppIcon name="com.utorrent.client/com.utorrent.client.ui.MainActivity" image="ic_utorrent" />
+    <AppIcon name="com.utorrent.client/com.utorrent.client.main.MainActivity" image="ic_utorrent" />
+    <AppIcon name="com.utorrent.client/com.bittorrent.app.MainActivity" image="ic_utorrent" />
     <AppIcon name="com.adobe.scan.android/com.adobe.scan.android.SplashActivity" image="ic_adobe_scan" />
     <AppIcon name="org.cromite.cromite/org.chromium.chrome.browser.ChromeTabbedActivity" image="ic_cromite" />
     <AppIcon name="org.localsend.localsend_app/org.localsend.localsend_app.MainActivity" image="ic_localsend" />
@@ -478,7 +515,10 @@
     <AppIcon name="com.google.android.apps.labs.notebooklm/com.google.android.apps.labs.notebooklm.MainActivity" image="ic_notebook" />
     <AppIcon name="com.replit.app/com.replit.app.MainActivity" image="ic_replit" />
     <AppIcon name="com.termux.api/com.termux.api.activities.TermuxAPIMainActivity" image="ic_termux_api" />
+    <AppIcon name="com.termux.api/com.termux.api.activities.TermuxAPILauncherActivity" image="ic_termux_api" />
+    <AppIcon name="com.termux.api/com.termux.api.MainActivity" image="ic_termux_api" />
     <AppIcon name="com.termux.x11/com.termux.x11.MainActivity" image="ic_termux_x11" />
+    <AppIcon name="com.termux.x11/com.termux.x11.LoriePreferences" image="ic_termux_x11" />
     <AppIcon name="org.blokada.origin.alarm/ui.MainActivity" image="ic_blockads" />
     <AppIcon name="com.blockads.app/com.blockads.app.MainActivity" image="ic_blockads" />
     <AppIcon name="com.adaptivetheme.app/com.adaptivetheme.app.MainActivity" image="ic_adaptive_theme" />
@@ -492,4 +532,26 @@
     <AppIcon name="com.orion.store/com.orion.store.MainActivity" image="ic_orion_store" />
     <AppIcon name="com.banza.app/com.banza.app.MainActivity" image="ic_banza" />
     <AppIcon name="com.save8.app/com.save8.app.MainActivity" image="ic_save8" />
+    <AppIcon name="com.glassicon.pack/com.glassicon.pack.MainActivity" image="ic_glassicon" />
+    <AppIcon name="com.facet.app/com.facet.app.MainActivity" image="ic_facet" />
+    <AppIcon name="com.facet.iconpack/com.facet.iconpack.MainActivity" image="ic_facet" />
+    <AppIcon name="com.google.firebase.studio/com.google.firebase.studio.MainActivity" image="ic_firebase_studio" />
+    <AppIcon name="dev.idx.studio/dev.idx.studio.MainActivity" image="ic_firebase_studio" />
+    <AppIcon name="com.glassy.widgets/com.glassy.widgets.MainActivity" image="ic_glassy_widgets" />
+    <AppIcon name="com.glassywidgets.app/com.glassywidgets.app.MainActivity" image="ic_glassy_widgets" />
+    <AppIcon name="com.google.cloud.docs/com.google.cloud.docs.MainActivity" image="ic_google_cloud_docs" />
+    <AppIcon name="com.maven.app/com.maven.app.MainActivity" image="ic_maven" />
+    <AppIcon name="nexbit.icons.moonshine/nexbit.icons.moonshine.MainActivity" image="ic_moonshine" />
+    <AppIcon name="com.moonshine.app/com.moonshine.app.MainActivity" image="ic_moonshine" />
+    <AppIcon name="com.oditly.app/com.oditly.app.MainActivity" image="ic_oditly" />
+    <AppIcon name="com.oditly/com.oditly.MainActivity" image="ic_oditly" />
+    <AppIcon name="com.renkin.app/com.renkin.app.MainActivity" image="ic_renkin" />
+    <AppIcon name="dev.renkin.app/dev.renkin.app.MainActivity" image="ic_renkin" />
+    <AppIcon name="com.renkin.pack/com.renkin.pack.MainActivity" image="ic_renkin_pack" />
+    <AppIcon name="com.renkin.iconpack/com.renkin.iconpack.MainActivity" image="ic_renkin_pack" />
+    <AppIcon name="com.renkin.pack.floral/com.renkin.pack.floral.MainActivity" image="ic_renkin_pack_alt" />
+    <AppIcon name="com.vivo.simplelauncher/com.vivo.simplelauncher.Launcher" image="ic_simple_view" />
+    <AppIcon name="com.bbk.simplelauncher/com.bbk.simplelauncher.Launcher" image="ic_simple_view" />
+    <AppIcon name="com.vivo.easymode/com.vivo.easymode.MainActivity" image="ic_simple_view" />
+    <AppIcon name="com.skymute.app/com.skymute.app.MainActivity" image="ic_skymute" />
 </Theme>

@@ -42,10 +42,15 @@ public final class IconCatalog {
         // ===================== 1. SYSTEM (28) =====================
         add(list, "ic_phone", "Phone", "System", "dialer call telecom vivo phone", "pill_pair", 0x34D399, 0x10B981, "phone", 0,
             "com.android.dialer/com.android.dialer.main.impl.MainActivity",
+            "com.android.dialer/com.android.dialer.DialtactsActivity",
             "com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity",
             "com.android.contacts/com.android.contacts.activities.DialtactsActivity",
             "com.android.contacts/com.android.contacts.activities.TwelveKeyDialer",
+            "com.android.contacts/com.android.dialer.DialtactsActivity",
+            "com.android.contacts/com.vivo.dialer.DialtactsActivity",
+            "com.android.contacts/com.android.contacts.DialtactsActivity",
             "com.vivo.dialer/com.vivo.dialer.DialerActivity",
+            "com.vivo.dialer/com.vivo.dialer.MainActivity",
             "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity");
         add(list, "ic_messages", "Messages", "System", "sms mms chat text vivo messages", "bubbles_left", 0xC23BFF, 0x8B2BFF, "dots", 0,
             "com.android.mms/com.android.mms.ui.ConversationList",
@@ -53,6 +58,9 @@ public final class IconCatalog {
             "com.vivo.mms/com.vivo.mms.ui.ConversationList");
         add(list, "ic_contacts", "Contacts", "System", "people address book phonebook", "dual_person", 0x2CA3FF, 0x4E7BFF, "none", 0,
             "com.android.contacts/com.android.contacts.activities.PeopleActivity",
+            "com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity",
+            "com.android.contacts/com.vivo.contacts.activities.PeopleActivity",
+            "com.android.contacts/com.android.contacts.activities.ContactsActivity",
             "com.google.android.contacts/com.android.contacts.activities.PeopleActivity");
         add(list, "ic_settings", "Settings", "System", "system preferences gear config vivo", "dual_gear", 0xFFB347, 0xFF6B35, "none", 0,
             "com.android.settings/com.android.settings.Settings",
@@ -130,6 +138,7 @@ public final class IconCatalog {
             "com.iqoo.secure/com.iqoo.secure.MainGuideActivity",
             "com.iqoo.secure/com.iqoo.secure.SplashActivity",
             "com.iqoo.secure/com.iqoo.secure.ui.phoneoptimize.PhoneOptimizeActivity",
+            "com.iqoo.secure/com.iqoo.secure.safeguard.SafeGuardActivity",
             "com.vivo.imanager/com.vivo.imanager.MainActivity");
         add(list, "ic_vivo_themes", "Themes", "System", "vivo theme store wallpaper fonts icon itheme", "palette_orb", 0xEC4899, 0x8B5CF6, "sparkle", 0,
             "com.bbk.theme/com.bbk.theme.Theme",
@@ -223,7 +232,12 @@ public final class IconCatalog {
         add(list, "ic_facebook_lite", "FB Lite", "Social", "facebook lightweight social", "orb_overlap", 0x3B82F6, 0x38BDF8, "txt:f", 1,
             "com.facebook.lite/com.facebook.lite.MainActivity");
         add(list, "ic_x", "X", "Social", "twitter microblog news feed", "diamond_orb", 0x475569, 0x64748B, "cross", 0,
-            "com.twitter.android/com.twitter.android.StartActivity");
+            "com.twitter.android/com.twitter.android.StartActivity",
+            "com.twitter.android/com.twitter.android.Default",
+            "com.twitter.android/com.twitter.android.LoginActivity",
+            "com.twitter.android/com.twitter.app.main.MainActivity",
+            "com.twitter.android/com.twitter.android.MainActivity",
+            "com.x.android/com.x.android.StartActivity");
         add(list, "ic_tiktok", "TikTok", "Social", "short video music reels viral", "disc_stack", 0xFE2C55, 0x25F4EE, "note", 0,
             "com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity");
         add(list, "ic_snapchat", "Snapchat", "Social", "camera streaks snap chat", "cloud_front", 0xFFFC00, 0xFBBF24, "sparkle", 0,
@@ -308,7 +322,10 @@ public final class IconCatalog {
         add(list, "ic_google_wallet", "Google Wallet", "Google", "nfc tap pay cards pass", "wallet", 0x4285F4, 0x34A853, "wallet_line", 0,
             "com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.main.MainActivity");
         add(list, "ic_google_pay", "Google Pay", "Google", "gpay upi money transfer bank", "wallet", 0x1A73E8, 0x06B6D4, "txt:G", 1,
-            "com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.launcher.LauncherActivity");
+            "com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.launcher.LauncherActivity",
+            "com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.LauncherActivity",
+            "com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.MainActivity",
+            "com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.MainActivity");
         add(list, "ic_play_store", "Play Store", "Google", "apps games download market", "play_card", 0x34A853, 0x4285F4, "play", 2,
             "com.android.vending/com.android.vending.AssetBrowserActivity");
         add(list, "ic_play_games", "Play Games", "Google", "google achievements gaming", "controller", 0x34A853, 0x10B981, "dpad", 0,
@@ -788,6 +805,9 @@ public final class IconCatalog {
         add(list, "ic_vivo_appstore", "V-Appstore", "System", "vivo app store market download", "shopping_bag", 0x8B5CF6, 0x38BDF8, "bag_handle", 2,
             "com.vivo.appstore/com.vivo.appstore.ui.MainTabActivity",
             "com.vivo.appstore/com.vivo.appstore.MainActivity",
+            "com.vivo.appstore/com.vivo.appstore.activity.MainActivity",
+            "com.vivo.appstore/com.vivo.appstore.SplashActivity",
+            "com.vivo.appstore/com.bbk.appstore.ui.MainTabActivity",
             "com.bbk.appstore/com.bbk.appstore.ui.MainTabActivity");
         add(list, "ic_vivo_video", "Video", "System", "vivo video player movie media", "play_card", 0xC026D3, 0xEC4899, "play", 3,
             "com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer",
@@ -800,6 +820,8 @@ public final class IconCatalog {
         add(list, "ic_vivo_gamecenter", "Game Center", "Gaming", "vivo game center store arcade", "badge_ribbon", 0xEC4899, 0xFBBF24, "crown", 2,
             "com.vivo.game/com.vivo.game.ui.MainActivity",
             "com.vivo.game/com.vivo.game.MainActivity",
+            "com.vivo.game/com.vivo.game.ui.SplashActivity",
+            "com.vivo.game/com.vivo.game.ui.LogoActivity",
             "com.vivo.gamecenter/com.vivo.gamecenter.MainActivity");
         add(list, "ic_vivo_lock", "Lock", "System", "lock screen shortcut vivo sleep", "lock_orb", 0x06B6D4, 0x22D3EE, "keyhole", 2,
             "com.vivo.lockscreen/com.vivo.lockscreen.LockScreenActivity",
@@ -807,7 +829,9 @@ public final class IconCatalog {
             "com.android.keyguard/com.android.keyguard.LockActivity");
         add(list, "ic_vivo_health", "Origin Health", "System", "vivo health fitness steps heart", "pill_pair", 0x10B981, 0x2DD4BF, "heart", 2,
             "com.vivo.health/com.vivo.health.MainActivity",
-            "com.vivo.health/com.vivo.health.ui.MainActivity");
+            "com.vivo.health/com.vivo.health.ui.MainActivity",
+            "com.vivo.health/com.vivo.health.splash.SplashActivity",
+            "com.vivo.health/com.vivo.health.home.HomeActivity");
         add(list, "ic_vivo_feedback", "Feedback", "System", "vivo support report bug help", "bubbles_right", 0x3B82F6, 0x60A5FA, "dots", 4,
             "com.vivo.feedback/com.vivo.feedback.MainActivity",
             "com.bbk.iqoo.feedback/com.bbk.iqoo.feedback.MainActivity");
@@ -850,7 +874,10 @@ public final class IconCatalog {
             "com.jio.myjio/com.jio.myjio.dashboard.SplashActivity");
         add(list, "ic_jio_finance", "JioFinance", "Finance", "jio bank upi loan invest", "droplet_orb", 0xF59E0B, 0xD97706, "txt:₹", 1,
             "com.jio.finance/com.jio.finance.MainActivity",
-            "com.jio.jfs/com.jio.jfs.MainActivity");
+            "com.jio.finance/com.jio.finance.SplashActivity",
+            "com.jio.jfs/com.jio.jfs.MainActivity",
+            "com.jio.jfs.app/com.jio.jfs.app.MainActivity",
+            "com.jiopay.consumer/com.jiopay.consumer.MainActivity");
         add(list, "ic_aadhaar", "Aadhaar", "Utility", "uidai maadhaar id india gov", "card_tilt", 0xF59E0B, 0xEF4444, "fingerprint", 1,
             "in.gov.uidai.mAadhaarPlus/in.gov.uidai.mAadhaarPlus.MainActivity");
         add(list, "ic_umang", "UMANG", "Utility", "india government services digi", "card_soft", 0xF97316, 0x2563EB, "txt:U", 1,
@@ -860,7 +887,10 @@ public final class IconCatalog {
             "app.zophop/app.zophop.MainActivity");
         add(list, "ic_mindicator", "mIndicator", "Travel", "mumbai local train metro bus", "card_soft", 0xDC2626, 0x1E293B, "train", 3,
             "com.mobond.mindicator/com.mobond.mindicator.ui.HomeActivity",
-            "com.mobond.mindicator/com.mobond.mindicator.MainActivity");
+            "com.mobond.mindicator/com.mobond.mindicator.MainActivity",
+            "com.mobond.mindicator/com.mobond.mindicator.ui.MulticityMainActivity",
+            "com.mobond.mindicator/com.mobond.mindicator.ui.SplashActivity",
+            "com.mobond.mindicator3/com.mobond.mindicator3.MainActivity");
         add(list, "ic_railone", "RailOne", "Travel", "indian railways irctc superapp", "card_tilt", 0x0066FF, 0x38BDF8, "train", 4,
             "org.cris.aikyam/org.cris.aikyam.MainActivity",
             "in.gov.indianrail.railone/in.gov.indianrail.railone.MainActivity");
@@ -881,6 +911,9 @@ public final class IconCatalog {
             "indwin.c3.shareapp/indwin.c3.shareapp.MainActivity");
         add(list, "ic_zee5", "ZEE5", "Entertainment", "movies webseries ott india", "play_card", 0x1E293B, 0x8B5CF6, "txt:Z5", 0,
             "com.graymatrix.did/com.zee5.MainActivity",
+            "com.graymatrix.did/com.zee5.presentation.splash.SplashActivity",
+            "com.graymatrix.did/com.zee5.splash.SplashActivity",
+            "com.graymatrix.did/com.graymatrix.did.SplashActivity",
             "com.graymatrix.did/com.graymatrix.did.MainActivity");
         add(list, "ic_zeelab", "Zeelab Pharmacy", "Shopping", "medicine health pharmacy store", "pill_vertical", 0x0052CC, 0x38BDF8, "txt:Z", 2,
             "com.zeelabpharmacy.app/com.zeelabpharmacy.app.MainActivity");
@@ -901,7 +934,11 @@ public final class IconCatalog {
 
         // Utilities, Media, Dev & User Apps from screenshots
         add(list, "ic_utorrent", "µTorrent", "Utility", "torrent download p2p magnet", "droplet_orb", 0x4BB543, 0x84CC16, "download", 2,
-            "com.utorrent.client/com.utorrent.client.Main");
+            "com.utorrent.client/com.utorrent.client.Main",
+            "com.utorrent.client/com.utorrent.client.MainActivity",
+            "com.utorrent.client/com.utorrent.client.ui.MainActivity",
+            "com.utorrent.client/com.utorrent.client.main.MainActivity",
+            "com.utorrent.client/com.bittorrent.app.MainActivity");
         add(list, "ic_adobe_scan", "Adobe Scan", "Productivity", "ocr pdf document scanner", "double_doc", 0x0891B2, 0x22D3EE, "qr", 1,
             "com.adobe.scan.android/com.adobe.scan.android.SplashActivity");
         add(list, "ic_cromite", "Cromite", "Utility", "privacy browser chromium adblock", "orb_ring", 0x10B981, 0x34D399, "magnifier", 1,
@@ -921,9 +958,12 @@ public final class IconCatalog {
         add(list, "ic_replit", "Replit", "Productivity", "cloud ide coding ai dev", "card_soft", 0xF26207, 0xFB923C, "code", 3,
             "com.replit.app/com.replit.app.MainActivity");
         add(list, "ic_termux_api", "Termux:API", "Productivity", "linux terminal api plugin", "card_soft", 0x1E293B, 0x38BDF8, "terminal", 1,
-            "com.termux.api/com.termux.api.activities.TermuxAPIMainActivity");
+            "com.termux.api/com.termux.api.activities.TermuxAPIMainActivity",
+            "com.termux.api/com.termux.api.activities.TermuxAPILauncherActivity",
+            "com.termux.api/com.termux.api.MainActivity");
         add(list, "ic_termux_x11", "Termux:X11", "Productivity", "linux desktop x11 display", "card_tilt", 0x0F172A, 0x6366F1, "txt:X", 1,
-            "com.termux.x11/com.termux.x11.MainActivity");
+            "com.termux.x11/com.termux.x11.MainActivity",
+            "com.termux.x11/com.termux.x11.LoriePreferences");
         add(list, "ic_blockads", "BlockAds", "Security", "adblock dns firewall privacy", "shield", 0x22C55E, 0x10B981, "check", 2,
             "org.blokada.origin.alarm/ui.MainActivity",
             "com.blockads.app/com.blockads.app.MainActivity");
@@ -949,6 +989,43 @@ public final class IconCatalog {
             "com.banza.app/com.banza.app.MainActivity");
         add(list, "ic_save8", "Save8", "Finance", "savings vault cashback invest", "orb_pair", 0x16A34A, 0xF97316, "infinity", 2,
             "com.save8.app/com.save8.app.MainActivity");
+
+        // ===================== 15. RENKIN MISSING SCREENSHOT BATCH (+13 = 404 TOTAL) =====================
+        add(list, "ic_glassicon", "GlAsSiCoN", "Utility", "glassicon frosted glass icon pack", "card_soft", 0x7C4DFF, 0x38BDF8, "sparkle_pair", 3,
+            "com.glassicon.pack/com.glassicon.pack.MainActivity");
+        add(list, "ic_facet", "Facet", "Utility", "facet icon pack theme studio", "hex_orb", 0x7C3AED, 0xF59E0B, "diamond", 3,
+            "com.facet.app/com.facet.app.MainActivity",
+            "com.facet.iconpack/com.facet.iconpack.MainActivity");
+        add(list, "ic_firebase_studio", "Firebase Studio", "Google", "firebase project idx web ide", "droplet_orb", 0xF43F5E, 0xFBBF24, "bolt", 3,
+            "com.google.firebase.studio/com.google.firebase.studio.MainActivity",
+            "dev.idx.studio/dev.idx.studio.MainActivity");
+        add(list, "ic_glassy_widgets", "Glassy Widgets", "Utility", "widgets glass kwgt homescreen", "card_tilt", 0x334155, 0x94A3B8, "grid", 4,
+            "com.glassy.widgets/com.glassy.widgets.MainActivity",
+            "com.glassywidgets.app/com.glassywidgets.app.MainActivity");
+        add(list, "ic_google_cloud_docs", "Google Cloud Docs", "Google", "gcp documentation cloud guides", "cloud_front", 0x4285F4, 0x34A853, "lines", 4,
+            "com.google.cloud.docs/com.google.cloud.docs.MainActivity");
+        add(list, "ic_maven", "MAven", "Productivity", "maven app hr community", "orb_diag", 0xDC2626, 0xFB7185, "txt:M", 7,
+            "com.maven.app/com.maven.app.MainActivity");
+        add(list, "ic_moonshine", "Moonshine", "Utility", "moonshine theme icons night", "orb_ring", 0x2563EB, 0x60A5FA, "sparkle", 6,
+            "nexbit.icons.moonshine/nexbit.icons.moonshine.MainActivity",
+            "com.moonshine.app/com.moonshine.app.MainActivity");
+        add(list, "ic_oditly", "Oditly", "Productivity", "audit checklist cloud ops", "cloud_sun", 0x0EA5E9, 0x38BDF8, "check", 3,
+            "com.oditly.app/com.oditly.app.MainActivity",
+            "com.oditly/com.oditly.MainActivity");
+        add(list, "ic_renkin", "Renkin", "Utility", "renkin launcher icon studio theme", "disc_stack", 0xD97706, 0xFBBF24, "note", 1,
+            "com.renkin.app/com.renkin.app.MainActivity",
+            "dev.renkin.app/dev.renkin.app.MainActivity");
+        add(list, "ic_renkin_pack", "Renkin Pack", "Utility", "renkin icon pack theme", "badge_ribbon", 0xB45309, 0xFDE047, "star", 2,
+            "com.renkin.pack/com.renkin.pack.MainActivity",
+            "com.renkin.iconpack/com.renkin.iconpack.MainActivity");
+        add(list, "ic_renkin_pack_alt", "Renkin Pack Floral", "Utility", "renkin pack lotus icon pack", "palette_orb", 0xCA8A04, 0xFDE047, "sparkle_pair", 4,
+            "com.renkin.pack.floral/com.renkin.pack.floral.MainActivity");
+        add(list, "ic_simple_view", "Simple View", "System", "vivo easy mode simple launcher", "home_card", 0x06B6D4, 0x38BDF8, "home", 1,
+            "com.vivo.simplelauncher/com.vivo.simplelauncher.Launcher",
+            "com.bbk.simplelauncher/com.bbk.simplelauncher.Launcher",
+            "com.vivo.easymode/com.vivo.easymode.MainActivity");
+        add(list, "ic_skymute", "Skymute", "Utility", "skymute ringtone mute audio", "orb_ring", 0x2563EB, 0x3B82F6, "ring_dot", 4,
+            "com.skymute.app/com.skymute.app.MainActivity");
 
         return list;
     }

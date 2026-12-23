@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "targetDevice": "Vivo V70 Elite (V2548) • Android 17 • OriginOS 7",
   "iconSizePx": 256,
-  "count": 391,
+  "count": 404,
   "icons": [
     {
       "drawable": "ic_phone",
@@ -12,7 +12,7 @@
       "keywords": "dialer call telecom vivo phone",
       "accentHex": "#34D399",
       "secondaryHex": "#10B981",
-      "components": ["com.android.dialer/com.android.dialer.main.impl.MainActivity", "com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity", "com.android.contacts/com.android.contacts.activities.DialtactsActivity", "com.android.contacts/com.android.contacts.activities.TwelveKeyDialer", "com.vivo.dialer/com.vivo.dialer.DialerActivity", "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity"]
+      "components": ["com.android.dialer/com.android.dialer.main.impl.MainActivity", "com.android.dialer/com.android.dialer.DialtactsActivity", "com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity", "com.android.contacts/com.android.contacts.activities.DialtactsActivity", "com.android.contacts/com.android.contacts.activities.TwelveKeyDialer", "com.android.contacts/com.android.dialer.DialtactsActivity", "com.android.contacts/com.vivo.dialer.DialtactsActivity", "com.android.contacts/com.android.contacts.DialtactsActivity", "com.vivo.dialer/com.vivo.dialer.DialerActivity", "com.vivo.dialer/com.vivo.dialer.MainActivity", "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity"]
     },
     {
       "drawable": "ic_messages",
@@ -30,7 +30,7 @@
       "keywords": "people address book phonebook",
       "accentHex": "#2CA3FF",
       "secondaryHex": "#4E7BFF",
-      "components": ["com.android.contacts/com.android.contacts.activities.PeopleActivity", "com.google.android.contacts/com.android.contacts.activities.PeopleActivity"]
+      "components": ["com.android.contacts/com.android.contacts.activities.PeopleActivity", "com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity", "com.android.contacts/com.vivo.contacts.activities.PeopleActivity", "com.android.contacts/com.android.contacts.activities.ContactsActivity", "com.google.android.contacts/com.android.contacts.activities.PeopleActivity"]
     },
     {
       "drawable": "ic_settings",
@@ -174,7 +174,7 @@
       "keywords": "vivo security optimizer cleaner imanager",
       "accentHex": "#22C55E",
       "secondaryHex": "#0EA5E9",
-      "components": ["com.iqoo.secure/com.iqoo.secure.MainActivity", "com.iqoo.secure/com.iqoo.secure.MainGuideActivity", "com.iqoo.secure/com.iqoo.secure.SplashActivity", "com.iqoo.secure/com.iqoo.secure.ui.phoneoptimize.PhoneOptimizeActivity", "com.vivo.imanager/com.vivo.imanager.MainActivity"]
+      "components": ["com.iqoo.secure/com.iqoo.secure.MainActivity", "com.iqoo.secure/com.iqoo.secure.MainGuideActivity", "com.iqoo.secure/com.iqoo.secure.SplashActivity", "com.iqoo.secure/com.iqoo.secure.ui.phoneoptimize.PhoneOptimizeActivity", "com.iqoo.secure/com.iqoo.secure.safeguard.SafeGuardActivity", "com.vivo.imanager/com.vivo.imanager.MainActivity"]
     },
     {
       "drawable": "ic_vivo_themes",
@@ -543,7 +543,7 @@
       "keywords": "twitter microblog news feed",
       "accentHex": "#475569",
       "secondaryHex": "#64748B",
-      "components": ["com.twitter.android/com.twitter.android.StartActivity"]
+      "components": ["com.twitter.android/com.twitter.android.StartActivity", "com.twitter.android/com.twitter.android.Default", "com.twitter.android/com.twitter.android.LoginActivity", "com.twitter.android/com.twitter.app.main.MainActivity", "com.twitter.android/com.twitter.android.MainActivity", "com.x.android/com.x.android.StartActivity"]
     },
     {
       "drawable": "ic_tiktok",
@@ -903,7 +903,7 @@
       "keywords": "gpay upi money transfer bank",
       "accentHex": "#1A73E8",
       "secondaryHex": "#06B6D4",
-      "components": ["com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.launcher.LauncherActivity"]
+      "components": ["com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.launcher.LauncherActivity", "com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.LauncherActivity", "com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.MainActivity", "com.google.android.apps.nbu.paisa.user/com.google.android.apps.nbu.paisa.user.MainActivity"]
     },
     {
       "drawable": "ic_play_store",
@@ -2946,7 +2946,7 @@
       "keywords": "vivo app store market download",
       "accentHex": "#8B5CF6",
       "secondaryHex": "#38BDF8",
-      "components": ["com.vivo.appstore/com.vivo.appstore.ui.MainTabActivity", "com.vivo.appstore/com.vivo.appstore.MainActivity", "com.bbk.appstore/com.bbk.appstore.ui.MainTabActivity"]
+      "components": ["com.vivo.appstore/com.vivo.appstore.ui.MainTabActivity", "com.vivo.appstore/com.vivo.appstore.MainActivity", "com.vivo.appstore/com.vivo.appstore.activity.MainActivity", "com.vivo.appstore/com.vivo.appstore.SplashActivity", "com.vivo.appstore/com.bbk.appstore.ui.MainTabActivity", "com.bbk.appstore/com.bbk.appstore.ui.MainTabActivity"]
     },
     {
       "drawable": "ic_vivo_video",
@@ -2973,7 +2973,7 @@
       "keywords": "vivo game center store arcade",
       "accentHex": "#EC4899",
       "secondaryHex": "#FBBF24",
-      "components": ["com.vivo.game/com.vivo.game.ui.MainActivity", "com.vivo.game/com.vivo.game.MainActivity", "com.vivo.gamecenter/com.vivo.gamecenter.MainActivity"]
+      "components": ["com.vivo.game/com.vivo.game.ui.MainActivity", "com.vivo.game/com.vivo.game.MainActivity", "com.vivo.game/com.vivo.game.ui.SplashActivity", "com.vivo.game/com.vivo.game.ui.LogoActivity", "com.vivo.gamecenter/com.vivo.gamecenter.MainActivity"]
     },
     {
       "drawable": "ic_vivo_lock",
@@ -2991,7 +2991,7 @@
       "keywords": "vivo health fitness steps heart",
       "accentHex": "#10B981",
       "secondaryHex": "#2DD4BF",
-      "components": ["com.vivo.health/com.vivo.health.MainActivity", "com.vivo.health/com.vivo.health.ui.MainActivity"]
+      "components": ["com.vivo.health/com.vivo.health.MainActivity", "com.vivo.health/com.vivo.health.ui.MainActivity", "com.vivo.health/com.vivo.health.splash.SplashActivity", "com.vivo.health/com.vivo.health.home.HomeActivity"]
     },
     {
       "drawable": "ic_vivo_feedback",
@@ -3135,7 +3135,7 @@
       "keywords": "jio bank upi loan invest",
       "accentHex": "#F59E0B",
       "secondaryHex": "#D97706",
-      "components": ["com.jio.finance/com.jio.finance.MainActivity", "com.jio.jfs/com.jio.jfs.MainActivity"]
+      "components": ["com.jio.finance/com.jio.finance.MainActivity", "com.jio.finance/com.jio.finance.SplashActivity", "com.jio.jfs/com.jio.jfs.MainActivity", "com.jio.jfs.app/com.jio.jfs.app.MainActivity", "com.jiopay.consumer/com.jiopay.consumer.MainActivity"]
     },
     {
       "drawable": "ic_aadhaar",
@@ -3171,7 +3171,7 @@
       "keywords": "mumbai local train metro bus",
       "accentHex": "#DC2626",
       "secondaryHex": "#1E293B",
-      "components": ["com.mobond.mindicator/com.mobond.mindicator.ui.HomeActivity", "com.mobond.mindicator/com.mobond.mindicator.MainActivity"]
+      "components": ["com.mobond.mindicator/com.mobond.mindicator.ui.HomeActivity", "com.mobond.mindicator/com.mobond.mindicator.MainActivity", "com.mobond.mindicator/com.mobond.mindicator.ui.MulticityMainActivity", "com.mobond.mindicator/com.mobond.mindicator.ui.SplashActivity", "com.mobond.mindicator3/com.mobond.mindicator3.MainActivity"]
     },
     {
       "drawable": "ic_railone",
@@ -3243,7 +3243,7 @@
       "keywords": "movies webseries ott india",
       "accentHex": "#1E293B",
       "secondaryHex": "#8B5CF6",
-      "components": ["com.graymatrix.did/com.zee5.MainActivity", "com.graymatrix.did/com.graymatrix.did.MainActivity"]
+      "components": ["com.graymatrix.did/com.zee5.MainActivity", "com.graymatrix.did/com.zee5.presentation.splash.SplashActivity", "com.graymatrix.did/com.zee5.splash.SplashActivity", "com.graymatrix.did/com.graymatrix.did.SplashActivity", "com.graymatrix.did/com.graymatrix.did.MainActivity"]
     },
     {
       "drawable": "ic_zeelab",
@@ -3324,7 +3324,7 @@
       "keywords": "torrent download p2p magnet",
       "accentHex": "#4BB543",
       "secondaryHex": "#84CC16",
-      "components": ["com.utorrent.client/com.utorrent.client.Main"]
+      "components": ["com.utorrent.client/com.utorrent.client.Main", "com.utorrent.client/com.utorrent.client.MainActivity", "com.utorrent.client/com.utorrent.client.ui.MainActivity", "com.utorrent.client/com.utorrent.client.main.MainActivity", "com.utorrent.client/com.bittorrent.app.MainActivity"]
     },
     {
       "drawable": "ic_adobe_scan",
@@ -3405,7 +3405,7 @@
       "keywords": "linux terminal api plugin",
       "accentHex": "#1E293B",
       "secondaryHex": "#38BDF8",
-      "components": ["com.termux.api/com.termux.api.activities.TermuxAPIMainActivity"]
+      "components": ["com.termux.api/com.termux.api.activities.TermuxAPIMainActivity", "com.termux.api/com.termux.api.activities.TermuxAPILauncherActivity", "com.termux.api/com.termux.api.MainActivity"]
     },
     {
       "drawable": "ic_termux_x11",
@@ -3414,7 +3414,7 @@
       "keywords": "linux desktop x11 display",
       "accentHex": "#0F172A",
       "secondaryHex": "#6366F1",
-      "components": ["com.termux.x11/com.termux.x11.MainActivity"]
+      "components": ["com.termux.x11/com.termux.x11.MainActivity", "com.termux.x11/com.termux.x11.LoriePreferences"]
     },
     {
       "drawable": "ic_blockads",
@@ -3523,6 +3523,123 @@
       "accentHex": "#16A34A",
       "secondaryHex": "#F97316",
       "components": ["com.save8.app/com.save8.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_glassicon",
+      "label": "GlAsSiCoN",
+      "category": "Utility",
+      "keywords": "glassicon frosted glass icon pack",
+      "accentHex": "#7C4DFF",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.glassicon.pack/com.glassicon.pack.MainActivity"]
+    },
+    {
+      "drawable": "ic_facet",
+      "label": "Facet",
+      "category": "Utility",
+      "keywords": "facet icon pack theme studio",
+      "accentHex": "#7C3AED",
+      "secondaryHex": "#F59E0B",
+      "components": ["com.facet.app/com.facet.app.MainActivity", "com.facet.iconpack/com.facet.iconpack.MainActivity"]
+    },
+    {
+      "drawable": "ic_firebase_studio",
+      "label": "Firebase Studio",
+      "category": "Google",
+      "keywords": "firebase project idx web ide",
+      "accentHex": "#F43F5E",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.google.firebase.studio/com.google.firebase.studio.MainActivity", "dev.idx.studio/dev.idx.studio.MainActivity"]
+    },
+    {
+      "drawable": "ic_glassy_widgets",
+      "label": "Glassy Widgets",
+      "category": "Utility",
+      "keywords": "widgets glass kwgt homescreen",
+      "accentHex": "#334155",
+      "secondaryHex": "#94A3B8",
+      "components": ["com.glassy.widgets/com.glassy.widgets.MainActivity", "com.glassywidgets.app/com.glassywidgets.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_google_cloud_docs",
+      "label": "Google Cloud Docs",
+      "category": "Google",
+      "keywords": "gcp documentation cloud guides",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#34A853",
+      "components": ["com.google.cloud.docs/com.google.cloud.docs.MainActivity"]
+    },
+    {
+      "drawable": "ic_maven",
+      "label": "MAven",
+      "category": "Productivity",
+      "keywords": "maven app hr community",
+      "accentHex": "#DC2626",
+      "secondaryHex": "#FB7185",
+      "components": ["com.maven.app/com.maven.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_moonshine",
+      "label": "Moonshine",
+      "category": "Utility",
+      "keywords": "moonshine theme icons night",
+      "accentHex": "#2563EB",
+      "secondaryHex": "#60A5FA",
+      "components": ["nexbit.icons.moonshine/nexbit.icons.moonshine.MainActivity", "com.moonshine.app/com.moonshine.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_oditly",
+      "label": "Oditly",
+      "category": "Productivity",
+      "keywords": "audit checklist cloud ops",
+      "accentHex": "#0EA5E9",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.oditly.app/com.oditly.app.MainActivity", "com.oditly/com.oditly.MainActivity"]
+    },
+    {
+      "drawable": "ic_renkin",
+      "label": "Renkin",
+      "category": "Utility",
+      "keywords": "renkin launcher icon studio theme",
+      "accentHex": "#D97706",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.renkin.app/com.renkin.app.MainActivity", "dev.renkin.app/dev.renkin.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_renkin_pack",
+      "label": "Renkin Pack",
+      "category": "Utility",
+      "keywords": "renkin icon pack theme",
+      "accentHex": "#B45309",
+      "secondaryHex": "#FDE047",
+      "components": ["com.renkin.pack/com.renkin.pack.MainActivity", "com.renkin.iconpack/com.renkin.iconpack.MainActivity"]
+    },
+    {
+      "drawable": "ic_renkin_pack_alt",
+      "label": "Renkin Pack Floral",
+      "category": "Utility",
+      "keywords": "renkin pack lotus icon pack",
+      "accentHex": "#CA8A04",
+      "secondaryHex": "#FDE047",
+      "components": ["com.renkin.pack.floral/com.renkin.pack.floral.MainActivity"]
+    },
+    {
+      "drawable": "ic_simple_view",
+      "label": "Simple View",
+      "category": "System",
+      "keywords": "vivo easy mode simple launcher",
+      "accentHex": "#06B6D4",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.vivo.simplelauncher/com.vivo.simplelauncher.Launcher", "com.bbk.simplelauncher/com.bbk.simplelauncher.Launcher", "com.vivo.easymode/com.vivo.easymode.MainActivity"]
+    },
+    {
+      "drawable": "ic_skymute",
+      "label": "Skymute",
+      "category": "Utility",
+      "keywords": "skymute ringtone mute audio",
+      "accentHex": "#2563EB",
+      "secondaryHex": "#3B82F6",
+      "components": ["com.skymute.app/com.skymute.app.MainActivity"]
     }
   ]
 }

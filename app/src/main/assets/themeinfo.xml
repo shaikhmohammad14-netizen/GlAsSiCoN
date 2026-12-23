@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <themeInfo>
     <packageName>com.glassicon.pack</packageName>
-    <versionName>1.1.0</versionName>
-    <versionCode>3</versionCode>
+    <versionName>1.2.0</versionName>
+    <versionCode>4</versionCode>
     <themeName>GlAsSiCoN</themeName>
     <themePoint>Milky frosted 3D glass icons for Vivo OriginOS 7</themePoint>
     <themeAuthor>GlAsSiCoN Studio</themeAuthor>
     <themeType>icon</themeType>
     <preview img1="ic_camera" img2="ic_gallery" img3="ic_music" />
-    <iconCount>391</iconCount>
+    <iconCount>404</iconCount>
 </themeInfo>
