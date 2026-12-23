@@ -326,6 +326,72 @@
         <item>ic_swiftkey</item>
         <item>ic_accuweather</item>
         <item>ic_qr_scanner</item>
+        <item>ic_vivo_browser</item>
+        <item>ic_vivo_appstore</item>
+        <item>ic_vivo_video</item>
+        <item>ic_vivo_store</item>
+        <item>ic_vivo_gamecenter</item>
+        <item>ic_vivo_lock</item>
+        <item>ic_vivo_health</item>
+        <item>ic_vivo_feedback</item>
+        <item>ic_smart_remote</item>
+        <item>ic_google_chat</item>
+        <item>ic_google_assistant</item>
+        <item>ic_google_safety</item>
+        <item>ic_google_cloud</item>
+        <item>ic_ai_studio</item>
+        <item>ic_edge_gallery</item>
+        <item>ic_firebase</item>
+        <item>ic_claude</item>
+        <item>ic_claude_platform</item>
+        <item>ic_grok</item>
+        <item>ic_meta_ai</item>
+        <item>ic_antigem</item>
+        <item>ic_myjio</item>
+        <item>ic_jio_finance</item>
+        <item>ic_aadhaar</item>
+        <item>ic_umang</item>
+        <item>ic_chalo</item>
+        <item>ic_mindicator</item>
+        <item>ic_railone</item>
+        <item>ic_porter</item>
+        <item>ic_lenskart</item>
+        <item>ic_snapdeal</item>
+        <item>ic_snapmint</item>
+        <item>ic_shein</item>
+        <item>ic_slice</item>
+        <item>ic_zee5</item>
+        <item>ic_zeelab</item>
+        <item>ic_buyhatke</item>
+        <item>ic_shiprocket</item>
+        <item>ic_jackjones</item>
+        <item>ic_omuni</item>
+        <item>ic_peoplestrong</item>
+        <item>ic_benefitsyou</item>
+        <item>ic_toing</item>
+        <item>ic_utorrent</item>
+        <item>ic_adobe_scan</item>
+        <item>ic_cromite</item>
+        <item>ic_localsend</item>
+        <item>ic_heymelody</item>
+        <item>ic_icon_pack_studio</item>
+        <item>ic_image_toolbox</item>
+        <item>ic_notebook</item>
+        <item>ic_replit</item>
+        <item>ic_termux_api</item>
+        <item>ic_termux_x11</item>
+        <item>ic_blockads</item>
+        <item>ic_adaptive_theme</item>
+        <item>ic_wallpapered</item>
+        <item>ic_opos_calling</item>
+        <item>ic_redube</item>
+        <item>ic_apollo_music</item>
+        <item>ic_flixfox</item>
+        <item>ic_flow</item>
+        <item>ic_frost_files</item>
+        <item>ic_orion_store</item>
+        <item>ic_banza</item>
+        <item>ic_save8</item>
     </string-array>
 
     <string-array name="icon_filters" translatable="false">

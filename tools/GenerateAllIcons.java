@@ -851,8 +851,8 @@ public final class GenerateAllIcons {
         sb.append("<?xml version=\"1.0\" encoding=\"utf-8\"?>\n");
         sb.append("<themeInfo>\n");
         sb.append("    <packageName>com.glassicon.pack</packageName>\n");
-        sb.append("    <versionName>1.0.1</versionName>\n");
-        sb.append("    <versionCode>2</versionCode>\n");
+        sb.append("    <versionName>1.1.0</versionName>\n");
+        sb.append("    <versionCode>3</versionCode>\n");
         sb.append("    <themeName>GlAsSiCoN</themeName>\n");
         sb.append("    <themePoint>Milky frosted 3D glass icons for Vivo OriginOS 7</themePoint>\n");
         sb.append("    <themeAuthor>GlAsSiCoN Studio</themeAuthor>\n");

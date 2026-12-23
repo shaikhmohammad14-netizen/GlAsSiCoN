@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "targetDevice": "Vivo V70 Elite (V2548) • Android 17 • OriginOS 7",
   "iconSizePx": 256,
-  "count": 325,
+  "count": 391,
   "icons": [
     {
       "drawable": "ic_phone",
@@ -12,7 +12,7 @@
       "keywords": "dialer call telecom vivo phone",
       "accentHex": "#34D399",
       "secondaryHex": "#10B981",
-      "components": ["com.android.dialer/com.android.dialer.main.impl.MainActivity", "com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity", "com.vivo.dialer/com.vivo.dialer.DialerActivity", "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity"]
+      "components": ["com.android.dialer/com.android.dialer.main.impl.MainActivity", "com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity", "com.android.contacts/com.android.contacts.activities.DialtactsActivity", "com.android.contacts/com.android.contacts.activities.TwelveKeyDialer", "com.vivo.dialer/com.vivo.dialer.DialerActivity", "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity"]
     },
     {
       "drawable": "ic_messages",
@@ -75,7 +75,7 @@
       "keywords": "math compute numbers vivo calc",
       "accentHex": "#38BDF8",
       "secondaryHex": "#6366F1",
-      "components": ["com.android.calculator2/com.android.calculator2.Calculator", "com.google.android.calculator/com.android.calculator2.Calculator", "com.android.bbkcalculator/com.android.bbkcalculator.Calculator"]
+      "components": ["com.android.calculator2/com.android.calculator2.Calculator", "com.google.android.calculator/com.android.calculator2.Calculator", "com.android.bbkcalculator/com.android.bbkcalculator.Calculator", "com.android.bbkcalculator/com.android.bbkcalculator.CalculatorActivity", "com.vivo.calculator/com.vivo.calculator.Calculator", "com.vivo.calculator/com.android.bbkcalculator.Calculator", "com.bbk.calculator/com.bbk.calculator.Calculator"]
     },
     {
       "drawable": "ic_files",
@@ -171,10 +171,10 @@
       "drawable": "ic_vivo_manager",
       "label": "iManager",
       "category": "System",
-      "keywords": "vivo security optimizer cleaner",
+      "keywords": "vivo security optimizer cleaner imanager",
       "accentHex": "#22C55E",
       "secondaryHex": "#0EA5E9",
-      "components": ["com.iqoo.secure/com.iqoo.secure.MainActivity"]
+      "components": ["com.iqoo.secure/com.iqoo.secure.MainActivity", "com.iqoo.secure/com.iqoo.secure.MainGuideActivity", "com.iqoo.secure/com.iqoo.secure.SplashActivity", "com.iqoo.secure/com.iqoo.secure.ui.phoneoptimize.PhoneOptimizeActivity", "com.vivo.imanager/com.vivo.imanager.MainActivity"]
     },
     {
       "drawable": "ic_vivo_themes",
@@ -747,10 +747,10 @@
       "drawable": "ic_chrome",
       "label": "Chrome",
       "category": "Google",
-      "keywords": "browser web internet google",
+      "keywords": "browser web internet google chrome beta",
       "accentHex": "#4285F4",
       "secondaryHex": "#FBBC05",
-      "components": ["com.android.chrome/com.google.android.apps.chrome.Main"]
+      "components": ["com.android.chrome/com.google.android.apps.chrome.Main", "com.chrome.beta/com.google.android.apps.chrome.Main", "com.chrome.dev/com.google.android.apps.chrome.Main"]
     },
     {
       "drawable": "ic_gmail",
@@ -2929,6 +2929,600 @@
       "accentHex": "#0EA5E9",
       "secondaryHex": "#6366F1",
       "components": ["com.gamma.scan/com.gamma.barcodeapp.ui.BarcodeCaptureActivity"]
+    },
+    {
+      "drawable": "ic_vivo_browser",
+      "label": "Browser",
+      "category": "System",
+      "keywords": "vivo browser web internet originos",
+      "accentHex": "#2563EB",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.vivo.browser/com.vivo.browser.BrowserActivity", "com.vivo.browser/com.vivo.browser.MainActivity", "com.android.browser/com.android.browser.BrowserActivity"]
+    },
+    {
+      "drawable": "ic_vivo_appstore",
+      "label": "V-Appstore",
+      "category": "System",
+      "keywords": "vivo app store market download",
+      "accentHex": "#8B5CF6",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.vivo.appstore/com.vivo.appstore.ui.MainTabActivity", "com.vivo.appstore/com.vivo.appstore.MainActivity", "com.bbk.appstore/com.bbk.appstore.ui.MainTabActivity"]
+    },
+    {
+      "drawable": "ic_vivo_video",
+      "label": "Video",
+      "category": "System",
+      "keywords": "vivo video player movie media",
+      "accentHex": "#C026D3",
+      "secondaryHex": "#EC4899",
+      "components": ["com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer", "com.android.VideoPlayer/com.android.VideoPlayer.MainActivity", "com.vivo.video/com.vivo.video.MainActivity"]
+    },
+    {
+      "drawable": "ic_vivo_store",
+      "label": "vivo Store",
+      "category": "Shopping",
+      "keywords": "vivo official store shop phone",
+      "accentHex": "#415FFF",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.vivo.store/com.vivo.store.MainActivity", "in.vivo.store/in.vivo.store.MainActivity", "com.vivo.space/com.vivo.space.MainActivity"]
+    },
+    {
+      "drawable": "ic_vivo_gamecenter",
+      "label": "Game Center",
+      "category": "Gaming",
+      "keywords": "vivo game center store arcade",
+      "accentHex": "#EC4899",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.vivo.game/com.vivo.game.ui.MainActivity", "com.vivo.game/com.vivo.game.MainActivity", "com.vivo.gamecenter/com.vivo.gamecenter.MainActivity"]
+    },
+    {
+      "drawable": "ic_vivo_lock",
+      "label": "Lock",
+      "category": "System",
+      "keywords": "lock screen shortcut vivo sleep",
+      "accentHex": "#06B6D4",
+      "secondaryHex": "#22D3EE",
+      "components": ["com.vivo.lockscreen/com.vivo.lockscreen.LockScreenActivity", "com.bbk.lockscreen/com.bbk.lockscreen.MainActivity", "com.android.keyguard/com.android.keyguard.LockActivity"]
+    },
+    {
+      "drawable": "ic_vivo_health",
+      "label": "Origin Health",
+      "category": "System",
+      "keywords": "vivo health fitness steps heart",
+      "accentHex": "#10B981",
+      "secondaryHex": "#2DD4BF",
+      "components": ["com.vivo.health/com.vivo.health.MainActivity", "com.vivo.health/com.vivo.health.ui.MainActivity"]
+    },
+    {
+      "drawable": "ic_vivo_feedback",
+      "label": "Feedback",
+      "category": "System",
+      "keywords": "vivo support report bug help",
+      "accentHex": "#3B82F6",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.vivo.feedback/com.vivo.feedback.MainActivity", "com.bbk.iqoo.feedback/com.bbk.iqoo.feedback.MainActivity"]
+    },
+    {
+      "drawable": "ic_smart_remote",
+      "label": "Smart Remote",
+      "category": "Utility",
+      "keywords": "ir blaster tv ac remote vivo",
+      "accentHex": "#6366F1",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.vivo.smartremote/com.vivo.smartremote.MainActivity", "com.vivo.remotecontrol/com.vivo.remotecontrol.MainActivity"]
+    },
+    {
+      "drawable": "ic_google_chat",
+      "label": "Chat",
+      "category": "Google",
+      "keywords": "google chat workspace message",
+      "accentHex": "#00AC47",
+      "secondaryHex": "#34D399",
+      "components": ["com.google.android.apps.dynamite/com.google.android.apps.dynamite.startup.StartUpActivity"]
+    },
+    {
+      "drawable": "ic_google_assistant",
+      "label": "Assistant",
+      "category": "Google",
+      "keywords": "google voice assistant ok google",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#EA4335",
+      "components": ["com.google.android.apps.googleassistant/com.google.android.apps.googleassistant.AssistantActivity"]
+    },
+    {
+      "drawable": "ic_google_safety",
+      "label": "Safety",
+      "category": "Google",
+      "keywords": "personal safety emergency sos pixel",
+      "accentHex": "#EA4335",
+      "secondaryHex": "#4285F4",
+      "components": ["com.google.android.apps.safetyhub/com.google.android.apps.safetyhub.LauncherActivity"]
+    },
+    {
+      "drawable": "ic_google_cloud",
+      "label": "Google Cloud",
+      "category": "Google",
+      "keywords": "gcp cloud console server dev",
+      "accentHex": "#4285F4",
+      "secondaryHex": "#FBBC05",
+      "components": ["com.google.android.apps.cloudconsole/com.google.android.apps.cloudconsole.MainActivity"]
+    },
+    {
+      "drawable": "ic_ai_studio",
+      "label": "AI Studio",
+      "category": "Google",
+      "keywords": "google gemini ai studio prompt",
+      "accentHex": "#10B981",
+      "secondaryHex": "#3B82F6",
+      "components": ["com.google.android.apps.aistudio/com.google.android.apps.aistudio.MainActivity"]
+    },
+    {
+      "drawable": "ic_edge_gallery",
+      "label": "Edge Gallery",
+      "category": "Google",
+      "keywords": "google ai edge local llm gallery",
+      "accentHex": "#EA4335",
+      "secondaryHex": "#34A853",
+      "components": ["com.google.ai.edge.gallery/com.google.ai.edge.gallery.MainActivity"]
+    },
+    {
+      "drawable": "ic_firebase",
+      "label": "Firebase",
+      "category": "Google",
+      "keywords": "google backend auth firestore cloud",
+      "accentHex": "#FFCA28",
+      "secondaryHex": "#F57C00",
+      "components": ["com.google.firebase.app/com.google.firebase.app.MainActivity", "com.google.android.apps.firebase/com.google.android.apps.firebase.MainActivity"]
+    },
+    {
+      "drawable": "ic_claude",
+      "label": "Claude",
+      "category": "Productivity",
+      "keywords": "anthropic ai chat assistant llm",
+      "accentHex": "#D97757",
+      "secondaryHex": "#F59E0B",
+      "components": ["com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity", "com.anthropic.claude/com.anthropic.claude.MainActivity"]
+    },
+    {
+      "drawable": "ic_claude_platform",
+      "label": "Claude Platform",
+      "category": "Productivity",
+      "keywords": "anthropic console api dev",
+      "accentHex": "#B45309",
+      "secondaryHex": "#D97757",
+      "components": ["com.anthropic.platform/com.anthropic.platform.MainActivity"]
+    },
+    {
+      "drawable": "ic_grok",
+      "label": "Grok",
+      "category": "Productivity",
+      "keywords": "xai grok ai assistant chat",
+      "accentHex": "#1E293B",
+      "secondaryHex": "#64748B",
+      "components": ["ai.x.grok/ai.x.grok.MainActivity", "ai.x.grok/ai.x.grok.main.MainActivity"]
+    },
+    {
+      "drawable": "ic_meta_ai",
+      "label": "Meta AI",
+      "category": "Social",
+      "keywords": "meta llama ai assistant ring",
+      "accentHex": "#0668E1",
+      "secondaryHex": "#A855F7",
+      "components": ["com.meta.ai/com.meta.ai.MainActivity"]
+    },
+    {
+      "drawable": "ic_antigem",
+      "label": "AntiGem Beta",
+      "category": "Productivity",
+      "keywords": "antigem ai agent coding gem",
+      "accentHex": "#334155",
+      "secondaryHex": "#818CF8",
+      "components": ["ai.antigem/ai.antigem.MainActivity"]
+    },
+    {
+      "drawable": "ic_myjio",
+      "label": "MyJio",
+      "category": "Utility",
+      "keywords": "jio telecom recharge fiber sim",
+      "accentHex": "#D90429",
+      "secondaryHex": "#FB7185",
+      "components": ["com.jio.myjio/com.jio.myjio.dashboard.activities.DashboardActivity", "com.jio.myjio/com.jio.myjio.dashboard.SplashActivity"]
+    },
+    {
+      "drawable": "ic_jio_finance",
+      "label": "JioFinance",
+      "category": "Finance",
+      "keywords": "jio bank upi loan invest",
+      "accentHex": "#F59E0B",
+      "secondaryHex": "#D97706",
+      "components": ["com.jio.finance/com.jio.finance.MainActivity", "com.jio.jfs/com.jio.jfs.MainActivity"]
+    },
+    {
+      "drawable": "ic_aadhaar",
+      "label": "Aadhaar",
+      "category": "Utility",
+      "keywords": "uidai maadhaar id india gov",
+      "accentHex": "#F59E0B",
+      "secondaryHex": "#EF4444",
+      "components": ["in.gov.uidai.mAadhaarPlus/in.gov.uidai.mAadhaarPlus.MainActivity"]
+    },
+    {
+      "drawable": "ic_umang",
+      "label": "UMANG",
+      "category": "Utility",
+      "keywords": "india government services digi",
+      "accentHex": "#F97316",
+      "secondaryHex": "#2563EB",
+      "components": ["in.gov.umang.negd.g2c/in.gov.umang.negd.g2c.MainActivity"]
+    },
+    {
+      "drawable": "ic_chalo",
+      "label": "Chalo",
+      "category": "Travel",
+      "keywords": "bus ticket metro transit india",
+      "accentHex": "#FF6B00",
+      "secondaryHex": "#FBBF24",
+      "components": ["app.zophop/app.zophop.ui.activities.HomeActivity", "app.zophop/app.zophop.MainActivity"]
+    },
+    {
+      "drawable": "ic_mindicator",
+      "label": "mIndicator",
+      "category": "Travel",
+      "keywords": "mumbai local train metro bus",
+      "accentHex": "#DC2626",
+      "secondaryHex": "#1E293B",
+      "components": ["com.mobond.mindicator/com.mobond.mindicator.ui.HomeActivity", "com.mobond.mindicator/com.mobond.mindicator.MainActivity"]
+    },
+    {
+      "drawable": "ic_railone",
+      "label": "RailOne",
+      "category": "Travel",
+      "keywords": "indian railways irctc superapp",
+      "accentHex": "#0066FF",
+      "secondaryHex": "#38BDF8",
+      "components": ["org.cris.aikyam/org.cris.aikyam.MainActivity", "in.gov.indianrail.railone/in.gov.indianrail.railone.MainActivity"]
+    },
+    {
+      "drawable": "ic_porter",
+      "label": "Porter",
+      "category": "Travel",
+      "keywords": "truck delivery tempo logistics",
+      "accentHex": "#0047FF",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.theporter.android.customerapp/com.theporter.android.customerapp.MainActivity"]
+    },
+    {
+      "drawable": "ic_lenskart",
+      "label": "Lenskart",
+      "category": "Shopping",
+      "keywords": "eyewear glasses sunglasses shop",
+      "accentHex": "#1E293B",
+      "secondaryHex": "#14B8A6",
+      "components": ["com.lenskart.app/com.lenskart.app.MainActivity", "com.lenskart.app/com.lenskart.app.SplashActivity"]
+    },
+    {
+      "drawable": "ic_snapdeal",
+      "label": "Snapdeal",
+      "category": "Shopping",
+      "keywords": "online shopping deals india",
+      "accentHex": "#E40046",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.snapdeal.main/com.snapdeal.ui.material.activity.MaterialMainActivityRevamped", "com.snapdeal.main/com.snapdeal.main.MainActivity"]
+    },
+    {
+      "drawable": "ic_snapmint",
+      "label": "Snapmint",
+      "category": "Finance",
+      "keywords": "emi bnpl pay later shopping",
+      "accentHex": "#FF6A00",
+      "secondaryHex": "#FB923C",
+      "components": ["com.snapmint.customerapp/com.snapmint.customerapp.MainActivity"]
+    },
+    {
+      "drawable": "ic_shein",
+      "label": "SHEIN",
+      "category": "Shopping",
+      "keywords": "fashion clothes style shop",
+      "accentHex": "#1E293B",
+      "secondaryHex": "#64748B",
+      "components": ["com.zzkko/com.zzkko.bussiness.splash.SplashActivity", "com.shein.india/com.shein.india.MainActivity"]
+    },
+    {
+      "drawable": "ic_slice",
+      "label": "slice",
+      "category": "Finance",
+      "keywords": "card credit upi savings bank",
+      "accentHex": "#9333EA",
+      "secondaryHex": "#C084FC",
+      "components": ["indwin.c3.shareapp/indwin.c3.shareapp.MainActivity"]
+    },
+    {
+      "drawable": "ic_zee5",
+      "label": "ZEE5",
+      "category": "Entertainment",
+      "keywords": "movies webseries ott india",
+      "accentHex": "#1E293B",
+      "secondaryHex": "#8B5CF6",
+      "components": ["com.graymatrix.did/com.zee5.MainActivity", "com.graymatrix.did/com.graymatrix.did.MainActivity"]
+    },
+    {
+      "drawable": "ic_zeelab",
+      "label": "Zeelab Pharmacy",
+      "category": "Shopping",
+      "keywords": "medicine health pharmacy store",
+      "accentHex": "#0052CC",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.zeelabpharmacy.app/com.zeelabpharmacy.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_buyhatke",
+      "label": "Buyhatke",
+      "category": "Shopping",
+      "keywords": "price tracker coupons deals",
+      "accentHex": "#4F46E5",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.buyhatke.assistant/com.buyhatke.assistant.MainActivity"]
+    },
+    {
+      "drawable": "ic_shiprocket",
+      "label": "myShiprocket",
+      "category": "Shopping",
+      "keywords": "courier parcel shipping track",
+      "accentHex": "#10B981",
+      "secondaryHex": "#8B5CF6",
+      "components": ["com.shiprocket.seller/com.shiprocket.seller.MainActivity"]
+    },
+    {
+      "drawable": "ic_jackjones",
+      "label": "Jack & Jones",
+      "category": "Shopping",
+      "keywords": "menswear fashion denim shop",
+      "accentHex": "#0F3B82",
+      "secondaryHex": "#3B82F6",
+      "components": ["com.jackjones.india/com.jackjones.india.MainActivity"]
+    },
+    {
+      "drawable": "ic_omuni",
+      "label": "omuni.one",
+      "category": "Shopping",
+      "keywords": "retail store omnichannel",
+      "accentHex": "#9D174D",
+      "secondaryHex": "#EC4899",
+      "components": ["com.omuni.one/com.omuni.one.MainActivity"]
+    },
+    {
+      "drawable": "ic_peoplestrong",
+      "label": "PeopleStrong",
+      "category": "Productivity",
+      "keywords": "hr payroll work attendance",
+      "accentHex": "#1D4ED8",
+      "secondaryHex": "#F97316",
+      "components": ["com.peoplestrong.alt/com.peoplestrong.alt.MainActivity"]
+    },
+    {
+      "drawable": "ic_benefitsyou",
+      "label": "BenefitsYou",
+      "category": "Finance",
+      "keywords": "employee rewards perks benefits",
+      "accentHex": "#2563EB",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.benefitsyou.app/com.benefitsyou.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_toing",
+      "label": "toing",
+      "category": "Shopping",
+      "keywords": "food quick commerce deals",
+      "accentHex": "#16A34A",
+      "secondaryHex": "#EC4899",
+      "components": ["com.toing.app/com.toing.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_utorrent",
+      "label": "µTorrent",
+      "category": "Utility",
+      "keywords": "torrent download p2p magnet",
+      "accentHex": "#4BB543",
+      "secondaryHex": "#84CC16",
+      "components": ["com.utorrent.client/com.utorrent.client.Main"]
+    },
+    {
+      "drawable": "ic_adobe_scan",
+      "label": "Adobe Scan",
+      "category": "Productivity",
+      "keywords": "ocr pdf document scanner",
+      "accentHex": "#0891B2",
+      "secondaryHex": "#22D3EE",
+      "components": ["com.adobe.scan.android/com.adobe.scan.android.SplashActivity"]
+    },
+    {
+      "drawable": "ic_cromite",
+      "label": "Cromite",
+      "category": "Utility",
+      "keywords": "privacy browser chromium adblock",
+      "accentHex": "#10B981",
+      "secondaryHex": "#34D399",
+      "components": ["org.cromite.cromite/org.chromium.chrome.browser.ChromeTabbedActivity"]
+    },
+    {
+      "drawable": "ic_localsend",
+      "label": "LocalSend",
+      "category": "Utility",
+      "keywords": "local file share airdrop wifi",
+      "accentHex": "#0D9488",
+      "secondaryHex": "#2DD4BF",
+      "components": ["org.localsend.localsend_app/org.localsend.localsend_app.MainActivity", "org.localsend.localsend_app/com.ryanheise.audioservice.AudioServiceActivity"]
+    },
+    {
+      "drawable": "ic_heymelody",
+      "label": "HeyMelody",
+      "category": "Utility",
+      "keywords": "earbuds oppo oneplus audio",
+      "accentHex": "#1E3A5F",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.heytap.headset/com.heytap.headset.MainActivity"]
+    },
+    {
+      "drawable": "ic_icon_pack_studio",
+      "label": "Icon Pack Studio",
+      "category": "Utility",
+      "keywords": "custom icons theme designer",
+      "accentHex": "#F97316",
+      "secondaryHex": "#EC4899",
+      "components": ["ginlemon.iconpackstudio/ginlemon.iconpackstudio.MainActivity"]
+    },
+    {
+      "drawable": "ic_image_toolbox",
+      "label": "Image Toolbox",
+      "category": "Photography",
+      "keywords": "resize compress crop editor",
+      "accentHex": "#64748B",
+      "secondaryHex": "#94A3B8",
+      "components": ["ru.tech.imageresizershrinker/ru.tech.imageresizershrinker.MainActivity"]
+    },
+    {
+      "drawable": "ic_notebook",
+      "label": "Notebook",
+      "category": "Productivity",
+      "keywords": "notes zoho notebooklm study",
+      "accentHex": "#2563EB",
+      "secondaryHex": "#60A5FA",
+      "components": ["com.zoho.notebook/com.zoho.notebook.MainActivity", "com.google.android.apps.labs.notebooklm/com.google.android.apps.labs.notebooklm.MainActivity"]
+    },
+    {
+      "drawable": "ic_replit",
+      "label": "Replit",
+      "category": "Productivity",
+      "keywords": "cloud ide coding ai dev",
+      "accentHex": "#F26207",
+      "secondaryHex": "#FB923C",
+      "components": ["com.replit.app/com.replit.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_termux_api",
+      "label": "Termux:API",
+      "category": "Productivity",
+      "keywords": "linux terminal api plugin",
+      "accentHex": "#1E293B",
+      "secondaryHex": "#38BDF8",
+      "components": ["com.termux.api/com.termux.api.activities.TermuxAPIMainActivity"]
+    },
+    {
+      "drawable": "ic_termux_x11",
+      "label": "Termux:X11",
+      "category": "Productivity",
+      "keywords": "linux desktop x11 display",
+      "accentHex": "#0F172A",
+      "secondaryHex": "#6366F1",
+      "components": ["com.termux.x11/com.termux.x11.MainActivity"]
+    },
+    {
+      "drawable": "ic_blockads",
+      "label": "BlockAds",
+      "category": "Security",
+      "keywords": "adblock dns firewall privacy",
+      "accentHex": "#22C55E",
+      "secondaryHex": "#10B981",
+      "components": ["org.blokada.origin.alarm/ui.MainActivity", "com.blockads.app/com.blockads.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_adaptive_theme",
+      "label": "Adaptive Theme",
+      "category": "Utility",
+      "keywords": "material you wallpaper colors",
+      "accentHex": "#475569",
+      "secondaryHex": "#A855F7",
+      "components": ["com.adaptivetheme.app/com.adaptivetheme.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_wallpapered",
+      "label": "WallPapered",
+      "category": "Photography",
+      "keywords": "wallpapers 4k amoled backdrops",
+      "accentHex": "#EF4444",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.wallpapered.app/com.wallpapered.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_opos_calling",
+      "label": "OpOs Calling",
+      "category": "Communication",
+      "keywords": "dialer call opos custom app",
+      "accentHex": "#0EA5E9",
+      "secondaryHex": "#6366F1",
+      "components": ["com.opos.calling/com.opos.calling.MainActivity"]
+    },
+    {
+      "drawable": "ic_redube",
+      "label": "Red@ube",
+      "category": "Entertainment",
+      "keywords": "glasstube redube video player",
+      "accentHex": "#EF4444",
+      "secondaryHex": "#F43F5E",
+      "components": ["com.glasstube.app/com.glasstube.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_apollo_music",
+      "label": "Apollo Music",
+      "category": "Entertainment",
+      "keywords": "music player offline audio",
+      "accentHex": "#334155",
+      "secondaryHex": "#64748B",
+      "components": ["com.apollo.music/com.apollo.music.MainActivity"]
+    },
+    {
+      "drawable": "ic_flixfox",
+      "label": "FlixFox",
+      "category": "Entertainment",
+      "keywords": "movies streaming video ott",
+      "accentHex": "#F97316",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.flixfox.app/com.flixfox.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_flow",
+      "label": "Flow",
+      "category": "Photography",
+      "keywords": "creative video ai studio",
+      "accentHex": "#1E293B",
+      "secondaryHex": "#EC4899",
+      "components": ["com.flow.app/com.flow.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_frost_files",
+      "label": "Frost Files",
+      "category": "Utility",
+      "keywords": "file manager frosted storage",
+      "accentHex": "#F97316",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.frost.files/com.frost.files.MainActivity"]
+    },
+    {
+      "drawable": "ic_orion_store",
+      "label": "Orion Store",
+      "category": "Utility",
+      "keywords": "apps store open source apk",
+      "accentHex": "#6366F1",
+      "secondaryHex": "#A855F7",
+      "components": ["com.orion.store/com.orion.store.MainActivity"]
+    },
+    {
+      "drawable": "ic_banza",
+      "label": "Banza",
+      "category": "Finance",
+      "keywords": "data rewards privacy wallet",
+      "accentHex": "#F97316",
+      "secondaryHex": "#FBBF24",
+      "components": ["com.banza.app/com.banza.app.MainActivity"]
+    },
+    {
+      "drawable": "ic_save8",
+      "label": "Save8",
+      "category": "Finance",
+      "keywords": "savings vault cashback invest",
+      "accentHex": "#16A34A",
+      "secondaryHex": "#F97316",
+      "components": ["com.save8.app/com.save8.app.MainActivity"]
     }
   ]
 }

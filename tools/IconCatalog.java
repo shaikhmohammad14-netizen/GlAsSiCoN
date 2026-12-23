@@ -43,6 +43,8 @@ public final class IconCatalog {
         add(list, "ic_phone", "Phone", "System", "dialer call telecom vivo phone", "pill_pair", 0x34D399, 0x10B981, "phone", 0,
             "com.android.dialer/com.android.dialer.main.impl.MainActivity",
             "com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity",
+            "com.android.contacts/com.android.contacts.activities.DialtactsActivity",
+            "com.android.contacts/com.android.contacts.activities.TwelveKeyDialer",
             "com.vivo.dialer/com.vivo.dialer.DialerActivity",
             "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity");
         add(list, "ic_messages", "Messages", "System", "sms mms chat text vivo messages", "bubbles_left", 0xC23BFF, 0x8B2BFF, "dots", 0,
@@ -68,7 +70,11 @@ public final class IconCatalog {
         add(list, "ic_calculator", "Calculator", "System", "math compute numbers vivo calc", "card_tilt", 0x38BDF8, 0x6366F1, "calc", 0,
             "com.android.calculator2/com.android.calculator2.Calculator",
             "com.google.android.calculator/com.android.calculator2.Calculator",
-            "com.android.bbkcalculator/com.android.bbkcalculator.Calculator");
+            "com.android.bbkcalculator/com.android.bbkcalculator.Calculator",
+            "com.android.bbkcalculator/com.android.bbkcalculator.CalculatorActivity",
+            "com.vivo.calculator/com.vivo.calculator.Calculator",
+            "com.vivo.calculator/com.android.bbkcalculator.Calculator",
+            "com.bbk.calculator/com.bbk.calculator.Calculator");
         add(list, "ic_files", "Files", "System", "folder storage manager explorer vivo", "folder", 0x29A3FF, 0x52C2FF, "none", 0,
             "com.android.filemanager/com.android.filemanager.FileManagerActivity",
             "com.android.filemanager/com.android.filemanager.MainActivity",
@@ -119,8 +125,12 @@ public final class IconCatalog {
             "com.android.flashlight/com.android.flashlight.FlashlightActivity");
         add(list, "ic_sim_toolkit", "SIM Toolkit", "System", "carrier network sim card mobile", "wallet", 0x60A5FA, 0x3B82F6, "chip", 0,
             "com.android.stk/com.android.stk.StkMain");
-        add(list, "ic_vivo_manager", "iManager", "System", "vivo security optimizer cleaner", "shield", 0x22C55E, 0x0EA5E9, "check", 0,
-            "com.iqoo.secure/com.iqoo.secure.MainActivity");
+        add(list, "ic_vivo_manager", "iManager", "System", "vivo security optimizer cleaner imanager", "shield", 0x22C55E, 0x0EA5E9, "check", 0,
+            "com.iqoo.secure/com.iqoo.secure.MainActivity",
+            "com.iqoo.secure/com.iqoo.secure.MainGuideActivity",
+            "com.iqoo.secure/com.iqoo.secure.SplashActivity",
+            "com.iqoo.secure/com.iqoo.secure.ui.phoneoptimize.PhoneOptimizeActivity",
+            "com.vivo.imanager/com.vivo.imanager.MainActivity");
         add(list, "ic_vivo_themes", "Themes", "System", "vivo theme store wallpaper fonts icon itheme", "palette_orb", 0xEC4899, 0x8B5CF6, "sparkle", 0,
             "com.bbk.theme/com.bbk.theme.Theme",
             "com.bbk.theme/com.bbk.theme.main.ThemeMainActivity",
@@ -260,8 +270,10 @@ public final class IconCatalog {
         // ===================== 4. GOOGLE (28) =====================
         add(list, "ic_google", "Google", "Google", "search assistant web discover", "orb_overlap", 0x4285F4, 0x34A853, "txt:G", 0,
             "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity");
-        add(list, "ic_chrome", "Chrome", "Google", "browser web internet google", "orb_ring", 0x4285F4, 0xFBBC05, "ring_dot", 0,
-            "com.android.chrome/com.google.android.apps.chrome.Main");
+        add(list, "ic_chrome", "Chrome", "Google", "browser web internet google chrome beta", "orb_ring", 0x4285F4, 0xFBBC05, "ring_dot", 0,
+            "com.android.chrome/com.google.android.apps.chrome.Main",
+            "com.chrome.beta/com.google.android.apps.chrome.Main",
+            "com.chrome.dev/com.google.android.apps.chrome.Main");
         add(list, "ic_gmail", "Gmail", "Google", "google email inbox mail", "envelope_letter", 0xEA4335, 0xFB7185, "mail_v", 0,
             "com.google.android.gm/com.google.android.gm.ConversationListActivityGmail");
         add(list, "ic_youtube", "YouTube", "Google", "video streaming shorts watch", "play_card", 0xFF2D2D, 0xFF6B6B, "play", 0,
@@ -766,6 +778,177 @@ public final class IconCatalog {
             "com.accuweather.android/com.accuweather.android.MainActivity");
         add(list, "ic_qr_scanner", "QR Scanner", "Utility", "barcode qr code reader", "card_soft", 0x0EA5E9, 0x6366F1, "qr", 0,
             "com.gamma.scan/com.gamma.barcodeapp.ui.BarcodeCaptureActivity");
+
+        // ===================== 14. ORIGINOS 7 & SCREENSHOT COVERAGE (+66 = 391 TOTAL) =====================
+        // Missing Vivo / OriginOS 7 system apps
+        add(list, "ic_vivo_browser", "Browser", "System", "vivo browser web internet originos", "orb_overlap", 0x2563EB, 0x38BDF8, "globe", 1,
+            "com.vivo.browser/com.vivo.browser.BrowserActivity",
+            "com.vivo.browser/com.vivo.browser.MainActivity",
+            "com.android.browser/com.android.browser.BrowserActivity");
+        add(list, "ic_vivo_appstore", "V-Appstore", "System", "vivo app store market download", "shopping_bag", 0x8B5CF6, 0x38BDF8, "bag_handle", 2,
+            "com.vivo.appstore/com.vivo.appstore.ui.MainTabActivity",
+            "com.vivo.appstore/com.vivo.appstore.MainActivity",
+            "com.bbk.appstore/com.bbk.appstore.ui.MainTabActivity");
+        add(list, "ic_vivo_video", "Video", "System", "vivo video player movie media", "play_card", 0xC026D3, 0xEC4899, "play", 3,
+            "com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer",
+            "com.android.VideoPlayer/com.android.VideoPlayer.MainActivity",
+            "com.vivo.video/com.vivo.video.MainActivity");
+        add(list, "ic_vivo_store", "vivo Store", "Shopping", "vivo official store shop phone", "card_soft", 0x415FFF, 0x60A5FA, "txt:v", 0,
+            "com.vivo.store/com.vivo.store.MainActivity",
+            "in.vivo.store/in.vivo.store.MainActivity",
+            "com.vivo.space/com.vivo.space.MainActivity");
+        add(list, "ic_vivo_gamecenter", "Game Center", "Gaming", "vivo game center store arcade", "badge_ribbon", 0xEC4899, 0xFBBF24, "crown", 2,
+            "com.vivo.game/com.vivo.game.ui.MainActivity",
+            "com.vivo.game/com.vivo.game.MainActivity",
+            "com.vivo.gamecenter/com.vivo.gamecenter.MainActivity");
+        add(list, "ic_vivo_lock", "Lock", "System", "lock screen shortcut vivo sleep", "lock_orb", 0x06B6D4, 0x22D3EE, "keyhole", 2,
+            "com.vivo.lockscreen/com.vivo.lockscreen.LockScreenActivity",
+            "com.bbk.lockscreen/com.bbk.lockscreen.MainActivity",
+            "com.android.keyguard/com.android.keyguard.LockActivity");
+        add(list, "ic_vivo_health", "Origin Health", "System", "vivo health fitness steps heart", "pill_pair", 0x10B981, 0x2DD4BF, "heart", 2,
+            "com.vivo.health/com.vivo.health.MainActivity",
+            "com.vivo.health/com.vivo.health.ui.MainActivity");
+        add(list, "ic_vivo_feedback", "Feedback", "System", "vivo support report bug help", "bubbles_right", 0x3B82F6, 0x60A5FA, "dots", 4,
+            "com.vivo.feedback/com.vivo.feedback.MainActivity",
+            "com.bbk.iqoo.feedback/com.bbk.iqoo.feedback.MainActivity");
+        add(list, "ic_smart_remote", "Smart Remote", "Utility", "ir blaster tv ac remote vivo", "orb_ring", 0x6366F1, 0x38BDF8, "infinity", 1,
+            "com.vivo.smartremote/com.vivo.smartremote.MainActivity",
+            "com.vivo.remotecontrol/com.vivo.remotecontrol.MainActivity");
+
+        // Google & AI apps from screenshots
+        add(list, "ic_google_chat", "Chat", "Google", "google chat workspace message", "bubbles_left", 0x00AC47, 0x34D399, "dots", 5,
+            "com.google.android.apps.dynamite/com.google.android.apps.dynamite.startup.StartUpActivity");
+        add(list, "ic_google_assistant", "Assistant", "Google", "google voice assistant ok google", "orb_pair", 0x4285F4, 0xEA4335, "sparkle_pair", 1,
+            "com.google.android.apps.googleassistant/com.google.android.apps.googleassistant.AssistantActivity");
+        add(list, "ic_google_safety", "Safety", "Google", "personal safety emergency sos pixel", "hex_orb", 0xEA4335, 0x4285F4, "plus", 1,
+            "com.google.android.apps.safetyhub/com.google.android.apps.safetyhub.LauncherActivity");
+        add(list, "ic_google_cloud", "Google Cloud", "Google", "gcp cloud console server dev", "cloud_front", 0x4285F4, 0xFBBC05, "layers", 2,
+            "com.google.android.apps.cloudconsole/com.google.android.apps.cloudconsole.MainActivity");
+        add(list, "ic_ai_studio", "AI Studio", "Google", "google gemini ai studio prompt", "orb_diag", 0x10B981, 0x3B82F6, "sparkle", 2,
+            "com.google.android.apps.aistudio/com.google.android.apps.aistudio.MainActivity");
+        add(list, "ic_edge_gallery", "Edge Gallery", "Google", "google ai edge local llm gallery", "card_soft", 0xEA4335, 0x34A853, "grid", 1,
+            "com.google.ai.edge.gallery/com.google.ai.edge.gallery.MainActivity");
+        add(list, "ic_firebase", "Firebase", "Google", "google backend auth firestore cloud", "droplet_orb", 0xFFCA28, 0xF57C00, "bolt", 2,
+            "com.google.firebase.app/com.google.firebase.app.MainActivity",
+            "com.google.android.apps.firebase/com.google.android.apps.firebase.MainActivity");
+        add(list, "ic_claude", "Claude", "Productivity", "anthropic ai chat assistant llm", "orb_overlap", 0xD97757, 0xF59E0B, "sparkle", 3,
+            "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity",
+            "com.anthropic.claude/com.anthropic.claude.MainActivity");
+        add(list, "ic_claude_platform", "Claude Platform", "Productivity", "anthropic console api dev", "orb_diag", 0xB45309, 0xD97757, "code", 2,
+            "com.anthropic.platform/com.anthropic.platform.MainActivity");
+        add(list, "ic_grok", "Grok", "Productivity", "xai grok ai assistant chat", "orb_ring", 0x1E293B, 0x64748B, "sparkle_pair", 2,
+            "ai.x.grok/ai.x.grok.MainActivity",
+            "ai.x.grok/ai.x.grok.main.MainActivity");
+        add(list, "ic_meta_ai", "Meta AI", "Social", "meta llama ai assistant ring", "orb_ring", 0x0668E1, 0xA855F7, "ring_dot", 2,
+            "com.meta.ai/com.meta.ai.MainActivity");
+        add(list, "ic_antigem", "AntiGem Beta", "Productivity", "antigem ai agent coding gem", "diamond_orb", 0x334155, 0x818CF8, "diamond", 2,
+            "ai.antigem/ai.antigem.MainActivity");
+
+        // India Daily / Finance / Shopping / Transit apps from screenshots
+        add(list, "ic_myjio", "MyJio", "Utility", "jio telecom recharge fiber sim", "orb_overlap", 0xD90429, 0xFB7185, "txt:J", 0,
+            "com.jio.myjio/com.jio.myjio.dashboard.activities.DashboardActivity",
+            "com.jio.myjio/com.jio.myjio.dashboard.SplashActivity");
+        add(list, "ic_jio_finance", "JioFinance", "Finance", "jio bank upi loan invest", "droplet_orb", 0xF59E0B, 0xD97706, "txt:₹", 1,
+            "com.jio.finance/com.jio.finance.MainActivity",
+            "com.jio.jfs/com.jio.jfs.MainActivity");
+        add(list, "ic_aadhaar", "Aadhaar", "Utility", "uidai maadhaar id india gov", "card_tilt", 0xF59E0B, 0xEF4444, "fingerprint", 1,
+            "in.gov.uidai.mAadhaarPlus/in.gov.uidai.mAadhaarPlus.MainActivity");
+        add(list, "ic_umang", "UMANG", "Utility", "india government services digi", "card_soft", 0xF97316, 0x2563EB, "txt:U", 1,
+            "in.gov.umang.negd.g2c/in.gov.umang.negd.g2c.MainActivity");
+        add(list, "ic_chalo", "Chalo", "Travel", "bus ticket metro transit india", "pill_pair", 0xFF6B00, 0xFBBF24, "train", 2,
+            "app.zophop/app.zophop.ui.activities.HomeActivity",
+            "app.zophop/app.zophop.MainActivity");
+        add(list, "ic_mindicator", "mIndicator", "Travel", "mumbai local train metro bus", "card_soft", 0xDC2626, 0x1E293B, "train", 3,
+            "com.mobond.mindicator/com.mobond.mindicator.ui.HomeActivity",
+            "com.mobond.mindicator/com.mobond.mindicator.MainActivity");
+        add(list, "ic_railone", "RailOne", "Travel", "indian railways irctc superapp", "card_tilt", 0x0066FF, 0x38BDF8, "train", 4,
+            "org.cris.aikyam/org.cris.aikyam.MainActivity",
+            "in.gov.indianrail.railone/in.gov.indianrail.railone.MainActivity");
+        add(list, "ic_porter", "Porter", "Travel", "truck delivery tempo logistics", "orb_pair", 0x0047FF, 0x38BDF8, "txt:P", 5,
+            "com.theporter.android.customerapp/com.theporter.android.customerapp.MainActivity");
+        add(list, "ic_lenskart", "Lenskart", "Shopping", "eyewear glasses sunglasses shop", "pill_pair", 0x1E293B, 0x14B8A6, "eye", 1,
+            "com.lenskart.app/com.lenskart.app.MainActivity",
+            "com.lenskart.app/com.lenskart.app.SplashActivity");
+        add(list, "ic_snapdeal", "Snapdeal", "Shopping", "online shopping deals india", "shopping_bag", 0xE40046, 0xFBBF24, "tag", 2,
+            "com.snapdeal.main/com.snapdeal.ui.material.activity.MaterialMainActivityRevamped",
+            "com.snapdeal.main/com.snapdeal.main.MainActivity");
+        add(list, "ic_snapmint", "Snapmint", "Finance", "emi bnpl pay later shopping", "card_soft", 0xFF6A00, 0xFB923C, "tag", 3,
+            "com.snapmint.customerapp/com.snapmint.customerapp.MainActivity");
+        add(list, "ic_shein", "SHEIN", "Shopping", "fashion clothes style shop", "shopping_bag", 0x1E293B, 0x64748B, "txt:S", 3,
+            "com.zzkko/com.zzkko.bussiness.splash.SplashActivity",
+            "com.shein.india/com.shein.india.MainActivity");
+        add(list, "ic_slice", "slice", "Finance", "card credit upi savings bank", "card_tilt", 0x9333EA, 0xC084FC, "txt:s", 0,
+            "indwin.c3.shareapp/indwin.c3.shareapp.MainActivity");
+        add(list, "ic_zee5", "ZEE5", "Entertainment", "movies webseries ott india", "play_card", 0x1E293B, 0x8B5CF6, "txt:Z5", 0,
+            "com.graymatrix.did/com.zee5.MainActivity",
+            "com.graymatrix.did/com.graymatrix.did.MainActivity");
+        add(list, "ic_zeelab", "Zeelab Pharmacy", "Shopping", "medicine health pharmacy store", "pill_vertical", 0x0052CC, 0x38BDF8, "txt:Z", 2,
+            "com.zeelabpharmacy.app/com.zeelabpharmacy.app.MainActivity");
+        add(list, "ic_buyhatke", "Buyhatke", "Shopping", "price tracker coupons deals", "shopping_bag", 0x4F46E5, 0xFBBF24, "txt:b", 1,
+            "com.buyhatke.assistant/com.buyhatke.assistant.MainActivity");
+        add(list, "ic_shiprocket", "myShiprocket", "Shopping", "courier parcel shipping track", "diamond_orb", 0x10B981, 0x8B5CF6, "swap", 2,
+            "com.shiprocket.seller/com.shiprocket.seller.MainActivity");
+        add(list, "ic_jackjones", "Jack & Jones", "Shopping", "menswear fashion denim shop", "card_soft", 0x0F3B82, 0x3B82F6, "txt:JJ", 0,
+            "com.jackjones.india/com.jackjones.india.MainActivity");
+        add(list, "ic_omuni", "omuni.one", "Shopping", "retail store omnichannel", "orb_ring", 0x9D174D, 0xEC4899, "ring_dot", 3,
+            "com.omuni.one/com.omuni.one.MainActivity");
+        add(list, "ic_peoplestrong", "PeopleStrong", "Productivity", "hr payroll work attendance", "card_soft", 0x1D4ED8, 0xF97316, "bars", 2,
+            "com.peoplestrong.alt/com.peoplestrong.alt.MainActivity");
+        add(list, "ic_benefitsyou", "BenefitsYou", "Finance", "employee rewards perks benefits", "dual_person", 0x2563EB, 0x38BDF8, "heart", 2,
+            "com.benefitsyou.app/com.benefitsyou.app.MainActivity");
+        add(list, "ic_toing", "toing", "Shopping", "food quick commerce deals", "card_tilt", 0x16A34A, 0xEC4899, "sparkle", 4,
+            "com.toing.app/com.toing.app.MainActivity");
+
+        // Utilities, Media, Dev & User Apps from screenshots
+        add(list, "ic_utorrent", "µTorrent", "Utility", "torrent download p2p magnet", "droplet_orb", 0x4BB543, 0x84CC16, "download", 2,
+            "com.utorrent.client/com.utorrent.client.Main");
+        add(list, "ic_adobe_scan", "Adobe Scan", "Productivity", "ocr pdf document scanner", "double_doc", 0x0891B2, 0x22D3EE, "qr", 1,
+            "com.adobe.scan.android/com.adobe.scan.android.SplashActivity");
+        add(list, "ic_cromite", "Cromite", "Utility", "privacy browser chromium adblock", "orb_ring", 0x10B981, 0x34D399, "magnifier", 1,
+            "org.cromite.cromite/org.chromium.chrome.browser.ChromeTabbedActivity");
+        add(list, "ic_localsend", "LocalSend", "Utility", "local file share airdrop wifi", "orb_ring", 0x0D9488, 0x2DD4BF, "swap", 3,
+            "org.localsend.localsend_app/org.localsend.localsend_app.MainActivity",
+            "org.localsend.localsend_app/com.ryanheise.audioservice.AudioServiceActivity");
+        add(list, "ic_heymelody", "HeyMelody", "Utility", "earbuds oppo oneplus audio", "pill_vertical", 0x1E3A5F, 0x60A5FA, "speaker", 1,
+            "com.heytap.headset/com.heytap.headset.MainActivity");
+        add(list, "ic_icon_pack_studio", "Icon Pack Studio", "Utility", "custom icons theme designer", "palette_orb", 0xF97316, 0xEC4899, "grid", 2,
+            "ginlemon.iconpackstudio/ginlemon.iconpackstudio.MainActivity");
+        add(list, "ic_image_toolbox", "Image Toolbox", "Photography", "resize compress crop editor", "gallery_alt", 0x64748B, 0x94A3B8, "sliders", 1,
+            "ru.tech.imageresizershrinker/ru.tech.imageresizershrinker.MainActivity");
+        add(list, "ic_notebook", "Notebook", "Productivity", "notes zoho notebooklm study", "bookmark", 0x2563EB, 0x60A5FA, "lines", 3,
+            "com.zoho.notebook/com.zoho.notebook.MainActivity",
+            "com.google.android.apps.labs.notebooklm/com.google.android.apps.labs.notebooklm.MainActivity");
+        add(list, "ic_replit", "Replit", "Productivity", "cloud ide coding ai dev", "card_soft", 0xF26207, 0xFB923C, "code", 3,
+            "com.replit.app/com.replit.app.MainActivity");
+        add(list, "ic_termux_api", "Termux:API", "Productivity", "linux terminal api plugin", "card_soft", 0x1E293B, 0x38BDF8, "terminal", 1,
+            "com.termux.api/com.termux.api.activities.TermuxAPIMainActivity");
+        add(list, "ic_termux_x11", "Termux:X11", "Productivity", "linux desktop x11 display", "card_tilt", 0x0F172A, 0x6366F1, "txt:X", 1,
+            "com.termux.x11/com.termux.x11.MainActivity");
+        add(list, "ic_blockads", "BlockAds", "Security", "adblock dns firewall privacy", "shield", 0x22C55E, 0x10B981, "check", 2,
+            "org.blokada.origin.alarm/ui.MainActivity",
+            "com.blockads.app/com.blockads.app.MainActivity");
+        add(list, "ic_adaptive_theme", "Adaptive Theme", "Utility", "material you wallpaper colors", "palette_orb", 0x475569, 0xA855F7, "bars", 3,
+            "com.adaptivetheme.app/com.adaptivetheme.app.MainActivity");
+        add(list, "ic_wallpapered", "WallPapered", "Photography", "wallpapers 4k amoled backdrops", "mountain_sun", 0xEF4444, 0xFBBF24, "layers", 3,
+            "com.wallpapered.app/com.wallpapered.app.MainActivity");
+        add(list, "ic_opos_calling", "OpOs Calling", "Communication", "dialer call opos custom app", "orb_overlap", 0x0EA5E9, 0x6366F1, "phone", 3,
+            "com.opos.calling/com.opos.calling.MainActivity");
+        add(list, "ic_redube", "Red@ube", "Entertainment", "glasstube redube video player", "play_card", 0xEF4444, 0xF43F5E, "txt:d", 0,
+            "com.glasstube.app/com.glasstube.app.MainActivity");
+        add(list, "ic_apollo_music", "Apollo Music", "Entertainment", "music player offline audio", "disc_stack", 0x334155, 0x64748B, "waves", 2,
+            "com.apollo.music/com.apollo.music.MainActivity");
+        add(list, "ic_flixfox", "FlixFox", "Entertainment", "movies streaming video ott", "play_card", 0xF97316, 0xFBBF24, "film", 1,
+            "com.flixfox.app/com.flixfox.app.MainActivity");
+        add(list, "ic_flow", "Flow", "Photography", "creative video ai studio", "card_soft", 0x1E293B, 0xEC4899, "fast_fwd", 1,
+            "com.flow.app/com.flow.app.MainActivity");
+        add(list, "ic_frost_files", "Frost Files", "Utility", "file manager frosted storage", "folder", 0xF97316, 0xFBBF24, "none", 1,
+            "com.frost.files/com.frost.files.MainActivity");
+        add(list, "ic_orion_store", "Orion Store", "Utility", "apps store open source apk", "hex_orb", 0x6366F1, 0xA855F7, "grid", 3,
+            "com.orion.store/com.orion.store.MainActivity");
+        add(list, "ic_banza", "Banza", "Finance", "data rewards privacy wallet", "droplet_orb", 0xF97316, 0xFBBF24, "sparkle", 5,
+            "com.banza.app/com.banza.app.MainActivity");
+        add(list, "ic_save8", "Save8", "Finance", "savings vault cashback invest", "orb_pair", 0x16A34A, 0xF97316, "infinity", 2,
+            "com.save8.app/com.save8.app.MainActivity");
 
         return list;
     }
