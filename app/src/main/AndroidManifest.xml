@@ -37,16 +37,34 @@
         android:theme="@style/Theme.GlAsSiCoN"
         android:enableOnBackInvokedCallback="true">
 
-        <!-- Standard Icon-Pack Metadata for launcher discovery -->
+        <!-- Standard Icon-Pack Metadata for launcher & OEM discovery -->
         <meta-data
             android:name="com.novalauncher.THEME"
+            android:resource="@xml/appfilter" />
+        <meta-data
+            android:name="com.teslacoilsw.launcher.THEME"
+            android:resource="@xml/appfilter" />
+        <meta-data
+            android:name="com.anddoes.launcher.THEME"
             android:resource="@xml/appfilter" />
         <meta-data
             android:name="org.adw.launcher.THEMES"
             android:value="GlAsSiCoN" />
         <meta-data
+            android:name="app.lawnchair.ICONPACK"
+            android:resource="@xml/appfilter" />
+        <meta-data
+            android:name="theme_name"
+            android:value="@string/app_name" />
+        <meta-data
+            android:name="theme_author"
+            android:value="@string/theme_author" />
+        <meta-data
+            android:name="theme_info"
+            android:resource="@xml/themeinfo" />
+        <meta-data
             android:name="com.glassicon.pack.version"
-            android:value="1.0.0" />
+            android:value="1.0.1" />
 
         <activity
             android:name=".MainActivity"
@@ -80,6 +98,24 @@
             <intent-filter>
                 <action android:name="com.anddoes.launcher.THEME" />
                 <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="com.anddoes.launcher.THEME" />
+            </intent-filter>
+
+            <!-- ADW Icon Picker & Legacy Theme Categories -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="com.fede.launcher.THEME_ICONPACK" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="com.teslacoilsw.launcher.THEME" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="org.adw.launcher.THEMES" />
             </intent-filter>
 
             <!-- Action Launcher -->

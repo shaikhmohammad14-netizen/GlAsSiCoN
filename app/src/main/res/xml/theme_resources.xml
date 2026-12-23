@@ -17,6 +17,8 @@
     <AppIcon name="com.android.contacts/com.android.contacts.activities.PeopleActivity" image="ic_contacts" />
     <AppIcon name="com.google.android.contacts/com.android.contacts.activities.PeopleActivity" image="ic_contacts" />
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.homepage.SettingsHomepageActivity" image="ic_settings" />
+    <AppIcon name="com.vivo.settings/com.vivo.settings.Settings" image="ic_settings" />
     <AppIcon name="com.android.deskclock/com.android.deskclock.DeskClock" image="ic_clock" />
     <AppIcon name="com.google.android.deskclock/com.android.deskclock.DeskClock" image="ic_clock" />
     <AppIcon name="com.BBKClock/com.BBKClock.Timer" image="ic_clock" />
@@ -27,24 +29,51 @@
     <AppIcon name="com.google.android.calculator/com.android.calculator2.Calculator" image="ic_calculator" />
     <AppIcon name="com.android.bbkcalculator/com.android.bbkcalculator.Calculator" image="ic_calculator" />
     <AppIcon name="com.android.filemanager/com.android.filemanager.FileManagerActivity" image="ic_files" />
+    <AppIcon name="com.android.filemanager/com.android.filemanager.MainActivity" image="ic_files" />
+    <AppIcon name="com.android.filemanager/com.android.filemanager.ui.MainActivity" image="ic_files" />
+    <AppIcon name="com.vivo.filemanager/com.vivo.filemanager.FileManagerActivity" image="ic_files" />
+    <AppIcon name="com.vivo.filemanager/com.vivo.filemanager.ui.MainActivity" image="ic_files" />
     <AppIcon name="com.vivo.easyshare/com.vivo.easyshare.activity.SplashScreenActivity" image="ic_files" />
     <AppIcon name="com.vivo.gallery/com.android.gallery3d.vivo.GalleryTabActivity" image="ic_gallery" />
+    <AppIcon name="com.vivo.gallery/com.android.gallery3d.app.Gallery" image="ic_gallery" />
+    <AppIcon name="com.vivo.gallery/com.android.gallery3d.app.GalleryActivity" image="ic_gallery" />
+    <AppIcon name="com.vivo.gallery/com.vivo.gallery.ui.GalleryActivity" image="ic_gallery" />
     <AppIcon name="com.android.gallery3d/com.android.gallery3d.app.GalleryActivity" image="ic_gallery" />
     <AppIcon name="com.android.camera/com.android.camera.Camera" image="ic_camera" />
     <AppIcon name="com.android.camera/com.android.camera.CameraActivity" image="ic_camera" />
+    <AppIcon name="com.android.camera/com.android.camera.CameraEntry" image="ic_camera" />
+    <AppIcon name="com.android.camera/com.android.camera.CameraLauncher" image="ic_camera" />
+    <AppIcon name="com.vivo.camera/com.vivo.camera.Camera" image="ic_camera" />
     <AppIcon name="com.google.android.GoogleCamera/com.android.camera.CameraLauncher" image="ic_camera" />
+    <AppIcon name="com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity" image="ic_music" />
+    <AppIcon name="com.android.bbkmusic/com.android.bbkmusic.app.ui.MusicMainActivity" image="ic_music" />
+    <AppIcon name="com.android.bbkmusic/app.ui.MusicMainActivity" image="ic_music" />
+    <AppIcon name="com.android.bbkmusic/com.android.bbkmusic.MusicBrowserActivity" image="ic_music" />
+    <AppIcon name="com.vivo.music/com.vivo.music.MainActivity" image="ic_music" />
+    <AppIcon name="com.vivo.music/com.vivo.music.ui.MainActivity" image="ic_music" />
+    <AppIcon name="com.android.music/com.android.music.MusicBrowserActivity" image="ic_music" />
     <AppIcon name="com.vivo.compass/com.vivo.compass.CalibrationActivity" image="ic_compass" />
     <AppIcon name="com.vivo.compass/com.vivo.compass.CompassActivity" image="ic_compass" />
     <AppIcon name="com.android.notes/com.android.notes.Notes" image="ic_notes" />
     <AppIcon name="com.vivo.notes/com.vivo.notes.NotesListActivity" image="ic_notes" />
     <AppIcon name="com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorder" image="ic_recorder" />
+    <AppIcon name="com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorderActivity" image="ic_recorder" />
+    <AppIcon name="com.android.bbksoundrecorder/com.android.bbksoundrecorder.ReSoundRecorder" image="ic_recorder" />
+    <AppIcon name="com.vivo.soundrecorder/com.vivo.soundrecorder.SoundRecorder" image="ic_recorder" />
+    <AppIcon name="com.vivo.soundrecorder/com.vivo.soundrecorder.MainActivity" image="ic_recorder" />
     <AppIcon name="com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.MainActivity" image="ic_recorder" />
     <AppIcon name="com.vivo.weather/com.vivo.weather.WeatherMain" image="ic_weather" />
     <AppIcon name="com.vivo.weather/com.vivo.weather.WeatherActivity" image="ic_weather" />
+    <AppIcon name="com.vivo.weather/com.vivo.weather.activity.WeatherMainActivity" image="ic_weather" />
+    <AppIcon name="com.vivo.weather/com.vivo.weather.MainActivity" image="ic_weather" />
     <AppIcon name="com.android.flashlight/com.android.flashlight.FlashlightActivity" image="ic_flashlight" />
     <AppIcon name="com.android.stk/com.android.stk.StkMain" image="ic_sim_toolkit" />
     <AppIcon name="com.iqoo.secure/com.iqoo.secure.MainActivity" image="ic_vivo_manager" />
     <AppIcon name="com.bbk.theme/com.bbk.theme.Theme" image="ic_vivo_themes" />
+    <AppIcon name="com.bbk.theme/com.bbk.theme.main.ThemeMainActivity" image="ic_vivo_themes" />
+    <AppIcon name="com.bbk.theme/com.bbk.theme.ThemeMainActivity" image="ic_vivo_themes" />
+    <AppIcon name="com.vivo.theme/com.vivo.theme.ThemeMainActivity" image="ic_vivo_themes" />
+    <AppIcon name="com.vivo.theme/com.vivo.theme.MainActivity" image="ic_vivo_themes" />
     <AppIcon name="com.bbk.updater/com.bbk.updater.ui.UpdaterActivity" image="ic_vivo_update" />
     <AppIcon name="com.vivo.abe/com.vivo.abe.battery.BatteryMainActivity" image="ic_battery" />
     <AppIcon name="com.android.settings/com.android.settings.DisplaySettings" image="ic_display" />

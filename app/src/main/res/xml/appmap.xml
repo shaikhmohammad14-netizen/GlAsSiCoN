@@ -10,6 +10,8 @@
     <item class="com.android.contacts.activities.PeopleActivity" name="ic_contacts" />
     <item class="com.android.contacts.activities.PeopleActivity" name="ic_contacts" />
     <item class="com.android.settings.Settings" name="ic_settings" />
+    <item class="com.android.settings.homepage.SettingsHomepageActivity" name="ic_settings" />
+    <item class="com.vivo.settings.Settings" name="ic_settings" />
     <item class="com.android.deskclock.DeskClock" name="ic_clock" />
     <item class="com.android.deskclock.DeskClock" name="ic_clock" />
     <item class="com.BBKClock.Timer" name="ic_clock" />
@@ -20,24 +22,51 @@
     <item class="com.android.calculator2.Calculator" name="ic_calculator" />
     <item class="com.android.bbkcalculator.Calculator" name="ic_calculator" />
     <item class="com.android.filemanager.FileManagerActivity" name="ic_files" />
+    <item class="com.android.filemanager.MainActivity" name="ic_files" />
+    <item class="com.android.filemanager.ui.MainActivity" name="ic_files" />
+    <item class="com.vivo.filemanager.FileManagerActivity" name="ic_files" />
+    <item class="com.vivo.filemanager.ui.MainActivity" name="ic_files" />
     <item class="com.vivo.easyshare.activity.SplashScreenActivity" name="ic_files" />
     <item class="com.android.gallery3d.vivo.GalleryTabActivity" name="ic_gallery" />
+    <item class="com.android.gallery3d.app.Gallery" name="ic_gallery" />
+    <item class="com.android.gallery3d.app.GalleryActivity" name="ic_gallery" />
+    <item class="com.vivo.gallery.ui.GalleryActivity" name="ic_gallery" />
     <item class="com.android.gallery3d.app.GalleryActivity" name="ic_gallery" />
     <item class="com.android.camera.Camera" name="ic_camera" />
     <item class="com.android.camera.CameraActivity" name="ic_camera" />
+    <item class="com.android.camera.CameraEntry" name="ic_camera" />
     <item class="com.android.camera.CameraLauncher" name="ic_camera" />
+    <item class="com.vivo.camera.Camera" name="ic_camera" />
+    <item class="com.android.camera.CameraLauncher" name="ic_camera" />
+    <item class="com.android.bbkmusic.WidgetToTrackActivity" name="ic_music" />
+    <item class="com.android.bbkmusic.app.ui.MusicMainActivity" name="ic_music" />
+    <item class="app.ui.MusicMainActivity" name="ic_music" />
+    <item class="com.android.bbkmusic.MusicBrowserActivity" name="ic_music" />
+    <item class="com.vivo.music.MainActivity" name="ic_music" />
+    <item class="com.vivo.music.ui.MainActivity" name="ic_music" />
+    <item class="com.android.music.MusicBrowserActivity" name="ic_music" />
     <item class="com.vivo.compass.CalibrationActivity" name="ic_compass" />
     <item class="com.vivo.compass.CompassActivity" name="ic_compass" />
     <item class="com.android.notes.Notes" name="ic_notes" />
     <item class="com.vivo.notes.NotesListActivity" name="ic_notes" />
     <item class="com.android.bbksoundrecorder.SoundRecorder" name="ic_recorder" />
+    <item class="com.android.bbksoundrecorder.SoundRecorderActivity" name="ic_recorder" />
+    <item class="com.android.bbksoundrecorder.ReSoundRecorder" name="ic_recorder" />
+    <item class="com.vivo.soundrecorder.SoundRecorder" name="ic_recorder" />
+    <item class="com.vivo.soundrecorder.MainActivity" name="ic_recorder" />
     <item class="com.google.android.apps.recorder.ui.recordings.MainActivity" name="ic_recorder" />
     <item class="com.vivo.weather.WeatherMain" name="ic_weather" />
     <item class="com.vivo.weather.WeatherActivity" name="ic_weather" />
+    <item class="com.vivo.weather.activity.WeatherMainActivity" name="ic_weather" />
+    <item class="com.vivo.weather.MainActivity" name="ic_weather" />
     <item class="com.android.flashlight.FlashlightActivity" name="ic_flashlight" />
     <item class="com.android.stk.StkMain" name="ic_sim_toolkit" />
     <item class="com.iqoo.secure.MainActivity" name="ic_vivo_manager" />
     <item class="com.bbk.theme.Theme" name="ic_vivo_themes" />
+    <item class="com.bbk.theme.main.ThemeMainActivity" name="ic_vivo_themes" />
+    <item class="com.bbk.theme.ThemeMainActivity" name="ic_vivo_themes" />
+    <item class="com.vivo.theme.ThemeMainActivity" name="ic_vivo_themes" />
+    <item class="com.vivo.theme.MainActivity" name="ic_vivo_themes" />
     <item class="com.bbk.updater.ui.UpdaterActivity" name="ic_vivo_update" />
     <item class="com.vivo.abe.battery.BatteryMainActivity" name="ic_battery" />
     <item class="com.android.settings.DisplaySettings" name="ic_display" />

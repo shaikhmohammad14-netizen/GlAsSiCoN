@@ -13,6 +13,7 @@
     <item drawable="ic_files" />
     <item drawable="ic_gallery" />
     <item drawable="ic_camera" />
+    <item drawable="ic_music" />
     <item drawable="ic_compass" />
     <item drawable="ic_notes" />
     <item drawable="ic_recorder" />

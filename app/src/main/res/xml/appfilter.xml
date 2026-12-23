@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- GlAsSiCoN: Organic frosted-glass icons without square container masks -->
     <scale factor="1.0" />
-
     <item component="ComponentInfo{com.android.dialer/com.android.dialer.main.impl.MainActivity}" drawable="ic_phone" />
     <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}" drawable="ic_phone" />
     <item component="ComponentInfo{com.vivo.dialer/com.vivo.dialer.DialerActivity}" drawable="ic_phone" />
@@ -13,6 +11,8 @@
     <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts" />
     <item component="ComponentInfo{com.google.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts" />
     <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="ic_settings" />
+    <item component="ComponentInfo{com.android.settings/com.android.settings.homepage.SettingsHomepageActivity}" drawable="ic_settings" />
+    <item component="ComponentInfo{com.vivo.settings/com.vivo.settings.Settings}" drawable="ic_settings" />
     <item component="ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_clock" />
     <item component="ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_clock" />
     <item component="ComponentInfo{com.BBKClock/com.BBKClock.Timer}" drawable="ic_clock" />
@@ -23,24 +23,51 @@
     <item component="ComponentInfo{com.google.android.calculator/com.android.calculator2.Calculator}" drawable="ic_calculator" />
     <item component="ComponentInfo{com.android.bbkcalculator/com.android.bbkcalculator.Calculator}" drawable="ic_calculator" />
     <item component="ComponentInfo{com.android.filemanager/com.android.filemanager.FileManagerActivity}" drawable="ic_files" />
+    <item component="ComponentInfo{com.android.filemanager/com.android.filemanager.MainActivity}" drawable="ic_files" />
+    <item component="ComponentInfo{com.android.filemanager/com.android.filemanager.ui.MainActivity}" drawable="ic_files" />
+    <item component="ComponentInfo{com.vivo.filemanager/com.vivo.filemanager.FileManagerActivity}" drawable="ic_files" />
+    <item component="ComponentInfo{com.vivo.filemanager/com.vivo.filemanager.ui.MainActivity}" drawable="ic_files" />
     <item component="ComponentInfo{com.vivo.easyshare/com.vivo.easyshare.activity.SplashScreenActivity}" drawable="ic_files" />
     <item component="ComponentInfo{com.vivo.gallery/com.android.gallery3d.vivo.GalleryTabActivity}" drawable="ic_gallery" />
+    <item component="ComponentInfo{com.vivo.gallery/com.android.gallery3d.app.Gallery}" drawable="ic_gallery" />
+    <item component="ComponentInfo{com.vivo.gallery/com.android.gallery3d.app.GalleryActivity}" drawable="ic_gallery" />
+    <item component="ComponentInfo{com.vivo.gallery/com.vivo.gallery.ui.GalleryActivity}" drawable="ic_gallery" />
     <item component="ComponentInfo{com.android.gallery3d/com.android.gallery3d.app.GalleryActivity}" drawable="ic_gallery" />
     <item component="ComponentInfo{com.android.camera/com.android.camera.Camera}" drawable="ic_camera" />
     <item component="ComponentInfo{com.android.camera/com.android.camera.CameraActivity}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.android.camera/com.android.camera.CameraEntry}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.android.camera/com.android.camera.CameraLauncher}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.vivo.camera/com.vivo.camera.Camera}" drawable="ic_camera" />
     <item component="ComponentInfo{com.google.android.GoogleCamera/com.android.camera.CameraLauncher}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity}" drawable="ic_music" />
+    <item component="ComponentInfo{com.android.bbkmusic/com.android.bbkmusic.app.ui.MusicMainActivity}" drawable="ic_music" />
+    <item component="ComponentInfo{com.android.bbkmusic/app.ui.MusicMainActivity}" drawable="ic_music" />
+    <item component="ComponentInfo{com.android.bbkmusic/com.android.bbkmusic.MusicBrowserActivity}" drawable="ic_music" />
+    <item component="ComponentInfo{com.vivo.music/com.vivo.music.MainActivity}" drawable="ic_music" />
+    <item component="ComponentInfo{com.vivo.music/com.vivo.music.ui.MainActivity}" drawable="ic_music" />
+    <item component="ComponentInfo{com.android.music/com.android.music.MusicBrowserActivity}" drawable="ic_music" />
     <item component="ComponentInfo{com.vivo.compass/com.vivo.compass.CalibrationActivity}" drawable="ic_compass" />
     <item component="ComponentInfo{com.vivo.compass/com.vivo.compass.CompassActivity}" drawable="ic_compass" />
     <item component="ComponentInfo{com.android.notes/com.android.notes.Notes}" drawable="ic_notes" />
     <item component="ComponentInfo{com.vivo.notes/com.vivo.notes.NotesListActivity}" drawable="ic_notes" />
     <item component="ComponentInfo{com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorder}" drawable="ic_recorder" />
+    <item component="ComponentInfo{com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorderActivity}" drawable="ic_recorder" />
+    <item component="ComponentInfo{com.android.bbksoundrecorder/com.android.bbksoundrecorder.ReSoundRecorder}" drawable="ic_recorder" />
+    <item component="ComponentInfo{com.vivo.soundrecorder/com.vivo.soundrecorder.SoundRecorder}" drawable="ic_recorder" />
+    <item component="ComponentInfo{com.vivo.soundrecorder/com.vivo.soundrecorder.MainActivity}" drawable="ic_recorder" />
     <item component="ComponentInfo{com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.MainActivity}" drawable="ic_recorder" />
     <item component="ComponentInfo{com.vivo.weather/com.vivo.weather.WeatherMain}" drawable="ic_weather" />
     <item component="ComponentInfo{com.vivo.weather/com.vivo.weather.WeatherActivity}" drawable="ic_weather" />
+    <item component="ComponentInfo{com.vivo.weather/com.vivo.weather.activity.WeatherMainActivity}" drawable="ic_weather" />
+    <item component="ComponentInfo{com.vivo.weather/com.vivo.weather.MainActivity}" drawable="ic_weather" />
     <item component="ComponentInfo{com.android.flashlight/com.android.flashlight.FlashlightActivity}" drawable="ic_flashlight" />
     <item component="ComponentInfo{com.android.stk/com.android.stk.StkMain}" drawable="ic_sim_toolkit" />
     <item component="ComponentInfo{com.iqoo.secure/com.iqoo.secure.MainActivity}" drawable="ic_vivo_manager" />
     <item component="ComponentInfo{com.bbk.theme/com.bbk.theme.Theme}" drawable="ic_vivo_themes" />
+    <item component="ComponentInfo{com.bbk.theme/com.bbk.theme.main.ThemeMainActivity}" drawable="ic_vivo_themes" />
+    <item component="ComponentInfo{com.bbk.theme/com.bbk.theme.ThemeMainActivity}" drawable="ic_vivo_themes" />
+    <item component="ComponentInfo{com.vivo.theme/com.vivo.theme.ThemeMainActivity}" drawable="ic_vivo_themes" />
+    <item component="ComponentInfo{com.vivo.theme/com.vivo.theme.MainActivity}" drawable="ic_vivo_themes" />
     <item component="ComponentInfo{com.bbk.updater/com.bbk.updater.ui.UpdaterActivity}" drawable="ic_vivo_update" />
     <item component="ComponentInfo{com.vivo.abe/com.vivo.abe.battery.BatteryMainActivity}" drawable="ic_battery" />
     <item component="ComponentInfo{com.android.settings/com.android.settings.DisplaySettings}" drawable="ic_display" />

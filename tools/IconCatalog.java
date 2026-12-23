@@ -52,8 +52,10 @@ public final class IconCatalog {
         add(list, "ic_contacts", "Contacts", "System", "people address book phonebook", "dual_person", 0x2CA3FF, 0x4E7BFF, "none", 0,
             "com.android.contacts/com.android.contacts.activities.PeopleActivity",
             "com.google.android.contacts/com.android.contacts.activities.PeopleActivity");
-        add(list, "ic_settings", "Settings", "System", "system preferences gear config", "dual_gear", 0xFFB347, 0xFF6B35, "none", 0,
-            "com.android.settings/com.android.settings.Settings");
+        add(list, "ic_settings", "Settings", "System", "system preferences gear config vivo", "dual_gear", 0xFFB347, 0xFF6B35, "none", 0,
+            "com.android.settings/com.android.settings.Settings",
+            "com.android.settings/com.android.settings.homepage.SettingsHomepageActivity",
+            "com.vivo.settings/com.vivo.settings.Settings");
         add(list, "ic_clock", "Clock", "System", "time alarm timer stopwatch world clock", "orb_overlap", 0x6366F1, 0x8B5CF6, "clock", 0,
             "com.android.deskclock/com.android.deskclock.DeskClock",
             "com.google.android.deskclock/com.android.deskclock.DeskClock",
@@ -69,34 +71,62 @@ public final class IconCatalog {
             "com.android.bbkcalculator/com.android.bbkcalculator.Calculator");
         add(list, "ic_files", "Files", "System", "folder storage manager explorer vivo", "folder", 0x29A3FF, 0x52C2FF, "none", 0,
             "com.android.filemanager/com.android.filemanager.FileManagerActivity",
+            "com.android.filemanager/com.android.filemanager.MainActivity",
+            "com.android.filemanager/com.android.filemanager.ui.MainActivity",
+            "com.vivo.filemanager/com.vivo.filemanager.FileManagerActivity",
+            "com.vivo.filemanager/com.vivo.filemanager.ui.MainActivity",
             "com.vivo.easyshare/com.vivo.easyshare.activity.SplashScreenActivity");
         add(list, "ic_gallery", "Gallery", "System", "photos albums pictures vivo images", "mountain_sun", 0xFF9329, 0xFF6A1F, "none", 0,
             "com.vivo.gallery/com.android.gallery3d.vivo.GalleryTabActivity",
+            "com.vivo.gallery/com.android.gallery3d.app.Gallery",
+            "com.vivo.gallery/com.android.gallery3d.app.GalleryActivity",
+            "com.vivo.gallery/com.vivo.gallery.ui.GalleryActivity",
             "com.android.gallery3d/com.android.gallery3d.app.GalleryActivity");
         add(list, "ic_camera", "Camera", "System", "photo video shutter lens vivo camera", "camera", 0xFF8B84, 0xFF566E, "lens", 0,
             "com.android.camera/com.android.camera.Camera",
             "com.android.camera/com.android.camera.CameraActivity",
+            "com.android.camera/com.android.camera.CameraEntry",
+            "com.android.camera/com.android.camera.CameraLauncher",
+            "com.vivo.camera/com.vivo.camera.Camera",
             "com.google.android.GoogleCamera/com.android.camera.CameraLauncher");
+        add(list, "ic_music", "i Music", "System", "music audio songs player vivo imusic", "disc_stack", 0xFA233B, 0xFB7185, "note", 0,
+            "com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity",
+            "com.android.bbkmusic/com.android.bbkmusic.app.ui.MusicMainActivity",
+            "com.android.bbkmusic/app.ui.MusicMainActivity",
+            "com.android.bbkmusic/com.android.bbkmusic.MusicBrowserActivity",
+            "com.vivo.music/com.vivo.music.MainActivity",
+            "com.vivo.music/com.vivo.music.ui.MainActivity",
+            "com.android.music/com.android.music.MusicBrowserActivity");
         add(list, "ic_compass", "Compass", "System", "direction north sensors navigation", "diamond_orb", 0xFB7185, 0xF43F5E, "compass", 0,
             "com.vivo.compass/com.vivo.compass.CalibrationActivity",
             "com.vivo.compass/com.vivo.compass.CompassActivity");
         add(list, "ic_notes", "Notes", "System", "memo text checklist vivo notes", "double_doc", 0xFBBF24, 0xF59E0B, "lines", 0,
             "com.android.notes/com.android.notes.Notes",
             "com.vivo.notes/com.vivo.notes.NotesListActivity");
-        add(list, "ic_recorder", "Recorder", "System", "voice audio mic sound memo", "mic_stage", 0xF43F5E, 0xFB923C, "mic", 0,
+        add(list, "ic_recorder", "Recorder", "System", "voice audio mic sound memo vivo", "mic_stage", 0xF43F5E, 0xFB923C, "mic", 0,
             "com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorder",
+            "com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorderActivity",
+            "com.android.bbksoundrecorder/com.android.bbksoundrecorder.ReSoundRecorder",
+            "com.vivo.soundrecorder/com.vivo.soundrecorder.SoundRecorder",
+            "com.vivo.soundrecorder/com.vivo.soundrecorder.MainActivity",
             "com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.MainActivity");
         add(list, "ic_weather", "Weather", "System", "forecast sun cloud rain vivo weather", "cloud_sun", 0xFFD43B, 0xFF961A, "none", 0,
             "com.vivo.weather/com.vivo.weather.WeatherMain",
-            "com.vivo.weather/com.vivo.weather.WeatherActivity");
+            "com.vivo.weather/com.vivo.weather.WeatherActivity",
+            "com.vivo.weather/com.vivo.weather.activity.WeatherMainActivity",
+            "com.vivo.weather/com.vivo.weather.MainActivity");
         add(list, "ic_flashlight", "Flashlight", "System", "torch light lamp beam", "droplet_orb", 0xFDE047, 0xF59E0B, "bolt", 0,
             "com.android.flashlight/com.android.flashlight.FlashlightActivity");
         add(list, "ic_sim_toolkit", "SIM Toolkit", "System", "carrier network sim card mobile", "wallet", 0x60A5FA, 0x3B82F6, "chip", 0,
             "com.android.stk/com.android.stk.StkMain");
         add(list, "ic_vivo_manager", "iManager", "System", "vivo security optimizer cleaner", "shield", 0x22C55E, 0x0EA5E9, "check", 0,
             "com.iqoo.secure/com.iqoo.secure.MainActivity");
-        add(list, "ic_vivo_themes", "Themes", "System", "vivo theme store wallpaper fonts icon", "palette_orb", 0xEC4899, 0x8B5CF6, "sparkle", 0,
-            "com.bbk.theme/com.bbk.theme.Theme");
+        add(list, "ic_vivo_themes", "Themes", "System", "vivo theme store wallpaper fonts icon itheme", "palette_orb", 0xEC4899, 0x8B5CF6, "sparkle", 0,
+            "com.bbk.theme/com.bbk.theme.Theme",
+            "com.bbk.theme/com.bbk.theme.main.ThemeMainActivity",
+            "com.bbk.theme/com.bbk.theme.ThemeMainActivity",
+            "com.vivo.theme/com.vivo.theme.ThemeMainActivity",
+            "com.vivo.theme/com.vivo.theme.MainActivity");
         add(list, "ic_vivo_update", "System Update", "System", "originos android 17 firmware ota", "hex_orb", 0x38BDF8, 0x2563EB, "download", 0,
             "com.bbk.updater/com.bbk.updater.ui.UpdaterActivity");
         add(list, "ic_battery", "Battery", "System", "power charge energy health", "battery", 0x34D399, 0x22C55E, "battery", 0,

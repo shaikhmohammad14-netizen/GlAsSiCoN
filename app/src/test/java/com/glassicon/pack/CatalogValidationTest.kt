@@ -64,6 +64,11 @@ class CatalogValidationTest {
             seenDrawables.add(drawable)
         }
         assertTrue("Expected >= 300 distinct mapped drawables, found ${seenDrawables.size}", seenDrawables.size >= 300)
+
+        // Ensure plain-text assets/appfilter.xml exists and matches res/xml/appfilter.xml
+        val assetsAppFilter = File(root, "app/src/main/assets/appfilter.xml")
+        assertTrue("assets/appfilter.xml must exist for OEM & third-party icon-pack parsers", assetsAppFilter.isFile)
+        assertEquals("assets/appfilter.xml must stay synced with res/xml/appfilter.xml", text, assetsAppFilter.readText(Charsets.UTF_8))
     }
 
     @Test

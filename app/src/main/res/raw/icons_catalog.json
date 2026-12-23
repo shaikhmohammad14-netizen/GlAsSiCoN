@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "targetDevice": "Vivo V70 Elite (V2548) • Android 17 • OriginOS 7",
   "iconSizePx": 256,
-  "count": 324,
+  "count": 325,
   "icons": [
     {
       "drawable": "ic_phone",
@@ -36,10 +36,10 @@
       "drawable": "ic_settings",
       "label": "Settings",
       "category": "System",
-      "keywords": "system preferences gear config",
+      "keywords": "system preferences gear config vivo",
       "accentHex": "#FFB347",
       "secondaryHex": "#FF6B35",
-      "components": ["com.android.settings/com.android.settings.Settings"]
+      "components": ["com.android.settings/com.android.settings.Settings", "com.android.settings/com.android.settings.homepage.SettingsHomepageActivity", "com.vivo.settings/com.vivo.settings.Settings"]
     },
     {
       "drawable": "ic_clock",
@@ -84,7 +84,7 @@
       "keywords": "folder storage manager explorer vivo",
       "accentHex": "#29A3FF",
       "secondaryHex": "#52C2FF",
-      "components": ["com.android.filemanager/com.android.filemanager.FileManagerActivity", "com.vivo.easyshare/com.vivo.easyshare.activity.SplashScreenActivity"]
+      "components": ["com.android.filemanager/com.android.filemanager.FileManagerActivity", "com.android.filemanager/com.android.filemanager.MainActivity", "com.android.filemanager/com.android.filemanager.ui.MainActivity", "com.vivo.filemanager/com.vivo.filemanager.FileManagerActivity", "com.vivo.filemanager/com.vivo.filemanager.ui.MainActivity", "com.vivo.easyshare/com.vivo.easyshare.activity.SplashScreenActivity"]
     },
     {
       "drawable": "ic_gallery",
@@ -93,7 +93,7 @@
       "keywords": "photos albums pictures vivo images",
       "accentHex": "#FF9329",
       "secondaryHex": "#FF6A1F",
-      "components": ["com.vivo.gallery/com.android.gallery3d.vivo.GalleryTabActivity", "com.android.gallery3d/com.android.gallery3d.app.GalleryActivity"]
+      "components": ["com.vivo.gallery/com.android.gallery3d.vivo.GalleryTabActivity", "com.vivo.gallery/com.android.gallery3d.app.Gallery", "com.vivo.gallery/com.android.gallery3d.app.GalleryActivity", "com.vivo.gallery/com.vivo.gallery.ui.GalleryActivity", "com.android.gallery3d/com.android.gallery3d.app.GalleryActivity"]
     },
     {
       "drawable": "ic_camera",
@@ -102,7 +102,16 @@
       "keywords": "photo video shutter lens vivo camera",
       "accentHex": "#FF8B84",
       "secondaryHex": "#FF566E",
-      "components": ["com.android.camera/com.android.camera.Camera", "com.android.camera/com.android.camera.CameraActivity", "com.google.android.GoogleCamera/com.android.camera.CameraLauncher"]
+      "components": ["com.android.camera/com.android.camera.Camera", "com.android.camera/com.android.camera.CameraActivity", "com.android.camera/com.android.camera.CameraEntry", "com.android.camera/com.android.camera.CameraLauncher", "com.vivo.camera/com.vivo.camera.Camera", "com.google.android.GoogleCamera/com.android.camera.CameraLauncher"]
+    },
+    {
+      "drawable": "ic_music",
+      "label": "i Music",
+      "category": "System",
+      "keywords": "music audio songs player vivo imusic",
+      "accentHex": "#FA233B",
+      "secondaryHex": "#FB7185",
+      "components": ["com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity", "com.android.bbkmusic/com.android.bbkmusic.app.ui.MusicMainActivity", "com.android.bbkmusic/app.ui.MusicMainActivity", "com.android.bbkmusic/com.android.bbkmusic.MusicBrowserActivity", "com.vivo.music/com.vivo.music.MainActivity", "com.vivo.music/com.vivo.music.ui.MainActivity", "com.android.music/com.android.music.MusicBrowserActivity"]
     },
     {
       "drawable": "ic_compass",
@@ -126,10 +135,10 @@
       "drawable": "ic_recorder",
       "label": "Recorder",
       "category": "System",
-      "keywords": "voice audio mic sound memo",
+      "keywords": "voice audio mic sound memo vivo",
       "accentHex": "#F43F5E",
       "secondaryHex": "#FB923C",
-      "components": ["com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorder", "com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.MainActivity"]
+      "components": ["com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorder", "com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorderActivity", "com.android.bbksoundrecorder/com.android.bbksoundrecorder.ReSoundRecorder", "com.vivo.soundrecorder/com.vivo.soundrecorder.SoundRecorder", "com.vivo.soundrecorder/com.vivo.soundrecorder.MainActivity", "com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.MainActivity"]
     },
     {
       "drawable": "ic_weather",
@@ -138,7 +147,7 @@
       "keywords": "forecast sun cloud rain vivo weather",
       "accentHex": "#FFD43B",
       "secondaryHex": "#FF961A",
-      "components": ["com.vivo.weather/com.vivo.weather.WeatherMain", "com.vivo.weather/com.vivo.weather.WeatherActivity"]
+      "components": ["com.vivo.weather/com.vivo.weather.WeatherMain", "com.vivo.weather/com.vivo.weather.WeatherActivity", "com.vivo.weather/com.vivo.weather.activity.WeatherMainActivity", "com.vivo.weather/com.vivo.weather.MainActivity"]
     },
     {
       "drawable": "ic_flashlight",
@@ -171,10 +180,10 @@
       "drawable": "ic_vivo_themes",
       "label": "Themes",
       "category": "System",
-      "keywords": "vivo theme store wallpaper fonts icon",
+      "keywords": "vivo theme store wallpaper fonts icon itheme",
       "accentHex": "#EC4899",
       "secondaryHex": "#8B5CF6",
-      "components": ["com.bbk.theme/com.bbk.theme.Theme"]
+      "components": ["com.bbk.theme/com.bbk.theme.Theme", "com.bbk.theme/com.bbk.theme.main.ThemeMainActivity", "com.bbk.theme/com.bbk.theme.ThemeMainActivity", "com.vivo.theme/com.vivo.theme.ThemeMainActivity", "com.vivo.theme/com.vivo.theme.MainActivity"]
     },
     {
       "drawable": "ic_vivo_update",

@@ -26,10 +26,12 @@ public final class GenerateAllIcons {
     public static void main(String[] args) throws Exception {
         File projectRoot = new File(args.length > 0 ? args[0] : ".");
         File resDir = new File(projectRoot, "app/src/main/res");
+        File assetsDir = new File(projectRoot, "app/src/main/assets");
         File drawableDir = new File(resDir, "drawable-nodpi");
         File xmlDir = new File(resDir, "xml");
         File valuesDir = new File(resDir, "values");
         File rawDir = new File(resDir, "raw");
+        assetsDir.mkdirs();
         drawableDir.mkdirs();
         xmlDir.mkdirs();
         valuesDir.mkdirs();
@@ -113,12 +115,32 @@ public final class GenerateAllIcons {
         generateAppLauncherIcons(resDir);
 
         // Generate XML & JSON metadata files from single source of truth
-        writeAppFilterXml(entries, new File(xmlDir, "appfilter.xml"));
-        writeDrawableXml(entries, new File(xmlDir, "drawable.xml"));
-        writeThemeResourcesXml(entries, new File(xmlDir, "theme_resources.xml"));
-        writeAppMapXml(entries, new File(xmlDir, "appmap.xml"));
+        // Write to BOTH res/xml/ (compiled binary XML) AND assets/ (plain UTF-8 XML)
+        // because OriginOS 7, OxygenOS, ColorOS, Icon Pack Studio, Lawnchair & CandyBar
+        // parsers differ on which location they open.
+        File appFilterXml = new File(xmlDir, "appfilter.xml");
+        File drawableXml = new File(xmlDir, "drawable.xml");
+        File themeResourcesXml = new File(xmlDir, "theme_resources.xml");
+        File appMapXml = new File(xmlDir, "appmap.xml");
+        File themeInfoXml = new File(xmlDir, "themeinfo.xml");
+
+        writeAppFilterXml(entries, appFilterXml);
+        writeDrawableXml(entries, drawableXml);
+        writeThemeResourcesXml(entries, themeResourcesXml);
+        writeAppMapXml(entries, appMapXml);
+        writeThemeInfoXml(entries, themeInfoXml);
         writeIconPackValuesXml(entries, new File(valuesDir, "icon_pack.xml"));
         writeCatalogJson(entries, new File(rawDir, "icons_catalog.json"));
+
+        // Mirror plain-text XMLs into assets/ and res/xml/ aliases
+        Files.copy(appFilterXml.toPath(), new File(assetsDir, "appfilter.xml").toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+        Files.copy(appFilterXml.toPath(), new File(xmlDir, "app_filter.xml").toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+        Files.copy(drawableXml.toPath(), new File(assetsDir, "drawable.xml").toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+        Files.copy(drawableXml.toPath(), new File(assetsDir, "icon_pack.xml").toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+        Files.copy(drawableXml.toPath(), new File(xmlDir, "icon_pack.xml").toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+        Files.copy(themeResourcesXml.toPath(), new File(assetsDir, "theme_resources.xml").toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+        Files.copy(appMapXml.toPath(), new File(assetsDir, "appmap.xml").toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+        Files.copy(themeInfoXml.toPath(), new File(assetsDir, "themeinfo.xml").toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
 
         // Save 24-icon diverse showcase sheets for visual QA
         File showcaseDir = new File(projectRoot, "samples");
@@ -751,15 +773,17 @@ public final class GenerateAllIcons {
         StringBuilder sb = new StringBuilder();
         sb.append("<?xml version=\"1.0\" encoding=\"utf-8\"?>\n");
         sb.append("<resources>\n");
-        sb.append("    <!-- GlAsSiCoN: Organic frosted-glass icons without square container masks -->\n");
-        sb.append("    <scale factor=\"1.0\" />\n\n");
+        sb.append("    <scale factor=\"1.0\" />\n");
+        Set<String> seen = new HashSet<>();
         for (IconCatalog.Entry e : entries) {
             for (String comp : e.components) {
-                sb.append("    <item component=\"ComponentInfo{")
-                  .append(escXml(comp))
-                  .append("}\" drawable=\"")
-                  .append(e.drawable)
-                  .append("\" />\n");
+                if (seen.add(comp)) {
+                    sb.append("    <item component=\"ComponentInfo{")
+                      .append(escXml(comp))
+                      .append("}\" drawable=\"")
+                      .append(e.drawable)
+                      .append("\" />\n");
+                }
             }
         }
         sb.append("</resources>\n");
@@ -819,6 +843,23 @@ public final class GenerateAllIcons {
             }
         }
         sb.append("</appmap>\n");
+        Files.writeString(out.toPath(), sb.toString(), StandardCharsets.UTF_8);
+    }
+
+    private static void writeThemeInfoXml(List<IconCatalog.Entry> entries, File out) throws Exception {
+        StringBuilder sb = new StringBuilder();
+        sb.append("<?xml version=\"1.0\" encoding=\"utf-8\"?>\n");
+        sb.append("<themeInfo>\n");
+        sb.append("    <packageName>com.glassicon.pack</packageName>\n");
+        sb.append("    <versionName>1.0.1</versionName>\n");
+        sb.append("    <versionCode>2</versionCode>\n");
+        sb.append("    <themeName>GlAsSiCoN</themeName>\n");
+        sb.append("    <themePoint>Milky frosted 3D glass icons for Vivo OriginOS 7</themePoint>\n");
+        sb.append("    <themeAuthor>GlAsSiCoN Studio</themeAuthor>\n");
+        sb.append("    <themeType>icon</themeType>\n");
+        sb.append("    <preview img1=\"ic_camera\" img2=\"ic_gallery\" img3=\"ic_music\" />\n");
+        sb.append("    <iconCount>").append(entries.size()).append("</iconCount>\n");
+        sb.append("</themeInfo>\n");
         Files.writeString(out.toPath(), sb.toString(), StandardCharsets.UTF_8);
     }
 
